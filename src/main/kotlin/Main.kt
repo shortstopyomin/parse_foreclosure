@@ -49,18 +49,22 @@ data class BuildingInfo(
 }
 
 /**
- * 權利範圍換算成比例：「全部」→ 1、「10000分之467」→ 0.0467、「1/2」→ 0.5，「公同共有」與括號不影響；
- * 無法換算 (欄位不完整) 時為 null。
+ * 權利範圍換算成比例：「全部」→ 1、「10000分之467」→ 0.0467、「1/2」→ 0.5、「96萬分之462」→ 462/960000，
+ * 「公同共有」與括號不影響；無法換算 (欄位不完整) 時為 null。權利範圍本身仍保留原字串 (「96萬分之462」)，只有換算比例時才把萬換成數字。
  */
 fun scopeRatio(scope: String): BigDecimal? {
     val s = scope.replace(Regex("""公同共有|[()（）\s]"""), "")
     if (s == "全部") return BigDecimal.ONE
-    val (numerator, denominator) = Regex("""^(\d+)分之(\d+)$""").matchEntire(s)?.let { it.groupValues[2] to it.groupValues[1] }
+    val (numerator, denominator) = Regex("""^(\d+萬?)分之(\d+萬?)$""").matchEntire(s)?.let { it.groupValues[2] to it.groupValues[1] }
         ?: Regex("""^(\d+)/(\d+)$""").matchEntire(s)?.let { it.groupValues[1] to it.groupValues[2] }
         ?: return null
-    val d = denominator.toBigDecimal().takeIf { it.signum() > 0 } ?: return null
-    return numerator.toBigDecimal().divide(d, 10, RoundingMode.HALF_UP)
+    val d = scopeNumber(denominator).takeIf { it.signum() > 0 } ?: return null
+    return scopeNumber(numerator).divide(d, 10, RoundingMode.HALF_UP)
 }
+
+/** 權利範圍裡的數字，「萬」= 10000：「96萬」→ 960000、「462」→ 462。 */
+fun scopeNumber(s: String): BigDecimal =
+    if (s.endsWith("萬")) s.dropLast(1).toBigDecimal().multiply(BigDecimal(10000)) else s.toBigDecimal()
 
 // 定義標別結構：一個標別是投標書上填一張的單位，底下有該標的土地、建物與金額
 data class Batch(
@@ -918,7 +922,7 @@ fun extractSplitRightScope(lines: List<String>, rowIndex: Int): String {
     val scope = StringBuilder(lastFragment)
     for (i in rowIndex + 1 until minOf(rowIndex + 4, lines.size)) {
         val lastToken = lines[i].trim().split(Regex("""\s+""")).last()
-        if (!lastToken.matches(Regex("""[\d分之公同共有()（）]+"""))) break
+        if (!lastToken.matches(Regex("""[\d萬分之公同共有()（）]+"""))) break
         // 已完整時，數字開頭的片段只有在上一段寫滿欄寬 (「0000分之1」接「9」) 才是接續，否則是別欄的數字
         if (isCompleteRightScope(scope.toString()) && lastToken.first().isDigit() && lastFragment.length < 6) break
         scope.append(lastToken)
@@ -932,11 +936,11 @@ fun extractSplitRightScope(lines: List<String>, rowIndex: Int): String {
  * 或「公同共有」開頭的「公同共有7」「公同共有」，連「公同共有」本身也可能被截斷 (「公同共」「公」)。
  */
 const val RIGHT_SCOPE_HEAD =
-    """(?<![\d.,])(?:公同共有(?:全部|\d+/\d+|\d+(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)?|公同共|公同|公|(?:全部|\d+/\d+|\d+(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)(?:[(（][公同共有]*[)）]?)?)"""
+    """(?<![\d.,])(?:公同共有(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)?|公同共|公同|公|(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)(?:[(（][公同共有]*[)）]?)?)"""
 
-/** 完整的權利範圍：「全部」「1/2」「X分之Y」，可帶「公同共有」前綴或「(公同共有)」後綴。 */
+/** 完整的權利範圍：「全部」「1/2」「X分之Y」(X 可寫成「96萬」)，可帶「公同共有」前綴或「(公同共有)」後綴。 */
 fun isCompleteRightScope(scope: String): Boolean =
-    scope.matches(Regex("""(?:公同共有)?(?:全部|\d+/\d+|\d+分之\d+)(?:[(（]公同共有[)）])?"""))
+    scope.matches(Regex("""(?:公同共有)?(?:全部|\d+/\d+|\d+萬?分之\d+)(?:[(（]公同共有[)）])?"""))
 
 // 提取最低拍賣價格 (如：717,000元, 3,072,000元, 8,300,000元)
 fun extractMinimalPrice(text: String): String {

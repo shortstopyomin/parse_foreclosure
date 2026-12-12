@@ -21,6 +21,22 @@ class HelpersTest {
     }
 
     @Test
+    fun `scopeRatio reads 萬 as 10000 (96萬分之462 = 462 over 960000)`() {
+        assertEquals(0, dec("462").divide(dec("960000"), 10, java.math.RoundingMode.HALF_UP).compareTo(scopeRatio("96萬分之462")))
+        assertEquals(0, dec("462").divide(dec("370000"), 10, java.math.RoundingMode.HALF_UP).compareTo(scopeRatio("37萬分之462")))
+        assertEquals(0, dec("0.0001").compareTo(scopeRatio("公同共有1萬分之1")))
+        assertTrue(isCompleteRightScope("96萬分之462"))
+        assertTrue(isCompleteRightScope("公同共有37萬分之462"))
+        assertFalse(isCompleteRightScope("96萬分之"))
+    }
+
+    @Test
+    fun `split 萬 scope keeps the original text`() {
+        val lines = listOf("1 新店 555 96萬分之 6,360,000元", "臺北 462")
+        assertEquals("96萬分之462", extractSplitRightScope(lines, 0))
+    }
+
+    @Test
     fun `isCompleteRightScope rejects cells cut off by a line wrap`() {
         assertTrue(isCompleteRightScope("全部"))
         assertTrue(isCompleteRightScope("公同共有91000分之1528"))
