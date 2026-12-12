@@ -194,7 +194,10 @@ fun jsonString(s: String?): String = if (s == null) "null" else "\"${jsonEscape(
  *
  * `report` is the same human-readable text console mode prints for this file.
  */
-fun printJson(notice: Notice, report: String) {
+fun printJson(notice: Notice, report: String) = println(noticeJson(notice, report))
+
+/** The `--json` document for one PDF as a string (see [printJson]); the regression tests compare it against snapshots. */
+fun noticeJson(notice: Notice, report: String): String {
     val sb = StringBuilder()
     sb.append("{")
     sb.append("\"caseNumber\":${jsonString(notice.caseNumber.ifBlank { null })},")
@@ -208,7 +211,7 @@ fun printJson(notice: Notice, report: String) {
     sb.append("\"warnings\":[${notice.warnings.joinToString(",") { jsonString(it) }}],")
     sb.append("\"report\":${jsonString(report)}")
     sb.append("}")
-    println(sb.toString())
+    return sb.toString()
 }
 
 /** One 標別 as a JSON object (see [printJson]). */
@@ -557,12 +560,12 @@ fun main(args: Array<String>) {
     val pdfFiles = if (fileArgs.isNotEmpty()) {
         fileArgs.map { File(it) }.filter { it.exists() && it.name.lowercase().endsWith(".pdf") }
     } else {
-        val projectDir = File(".")
+        val projectDir = File("tests/fixtures")
         projectDir.listFiles { _, name -> name.lowercase().endsWith(".pdf") }?.sortedBy { it.name } ?: emptyList()
     }
 
     if (pdfFiles.isEmpty()) {
-        println("⚠️ 提示 (Notice)：未找到任何 PDF 檔案 (No PDF files found)。請將拍賣公告 PDF 檔放入專案目錄中。")
+        println("⚠️ 提示 (Notice)：未找到任何 PDF 檔案 (No PDF files found)。請將拍賣公告 PDF 檔放入 tests/fixtures 目錄中。")
         return
     }
 
