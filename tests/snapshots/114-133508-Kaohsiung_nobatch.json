@@ -1,0 +1,98 @@
+{
+  "caseNumber": "114年司執字133508號",
+  "owner": "順合資產管理顧問有限公司",
+  "biddingDateTime": "115/08/12 14:30",
+  "openingPlace": "臺灣高雄地方法院民事執行處投標室（地址：高雄市新興區中正三路25號10樓*財稅大樓*）",
+  "section": "心",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "順合資產管理顧問有限公司",
+      "deposit": 1067000,
+      "minimalPriceTotal": 5332000,
+      "landBuildingPriceSum": 5332000,
+      "buildingAreaSqm": 61.02,
+      "buildingAreaPing": 18.46,
+      "floorAreaSqm": 53.88,
+      "floorAreaPing": 16.3,
+      "balconySqm": 7.14,
+      "balconyPing": 2.16,
+      "pricePerPing": 288840.7,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [],
+      "usage": "本院於114年11月6日查封時，債務人不在場，據債權人稱由債務人與家人同住，二房二廳二衛\n浴，無停車位，每月應繳管理費約1600元至1700元，有積欠管理費情形；另據債權人具狀陳報\n每月應繳管理費1700元，已積欠三個月，無海砂屋、輻射屋或漏水情形；另據債務人具狀陳報\n由信託財產委託人陳文和居住使用；惟實際使用情形，投標人應自行查明。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：5,332,000元，以總價最高者得標。\n三、保證金新台幣：1,067,000元。（如兩人以上共同投標，日後欲領回保證金時，除有符合司\n法院訂定「地方法院民事執行處撥匯案款參考要點」第4點第1項但書、第2項規定情形外，本國\n人僅以共同受款人之「聯名帳戶」為限，請投標人自行斟酌注意）\n四、設定他項權利情形：拍定後抵押權塗銷。\n五、本件拍賣標的物依強制執行法第113條準用第69條之規定，拍賣物買受人就物之瑕疵無擔保\n請求權。投標人不得於拍定後主張。\n六、請投標人注意查明是否有未繳納之工程受益費、差額地價，於辦理移轉時，應自行處理工\n程受益費、差額地價繳清事宜。\n七、投標日期：中華民國115年8月12日下午2點30分到3點30分（第3次拍賣）",
+      "landParcels": [
+        {
+          "diNumber": "723-2",
+          "scope": "10000分之43",
+          "minimalPrice": 1101000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "2482",
+          "scope": "1分之1",
+          "minimalPrice": 2816000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 53.88,
+          "floorAreaPing": 16.3,
+          "balconySqm": 7.14,
+          "balconyPing": 2.16,
+          "wholeAreaSqm": 61.02,
+          "wholeAreaPing": 18.46,
+          "areaSqm": 61.02,
+          "areaPing": 18.46,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2535",
+          "scope": "100000分之249",
+          "minimalPrice": 1415000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "common-area:inherited",
+          "commonArea": true,
+          "floorAreaSqm": 12304.57,
+          "floorAreaPing": 3722.13,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": null,
+          "wholeAreaPing": null,
+          "areaSqm": null,
+          "areaPing": null,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 15,
+        "locatedFloor": "5",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

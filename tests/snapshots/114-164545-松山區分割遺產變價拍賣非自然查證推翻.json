@@ -1,0 +1,81 @@
+{
+  "caseNumber": "114年司執字164545號",
+  "owner": "吳尚潔、吳尚憲、胡啓瑞、胡啓建",
+  "biddingDateTime": "115/11/16 14:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "速",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "吳尚潔、吳尚憲、胡啓瑞、胡啓建",
+      "deposit": 7720000,
+      "minimalPriceTotal": 38590000,
+      "landBuildingPriceSum": 38590000,
+      "buildingAreaSqm": 156.67,
+      "buildingAreaPing": 47.39,
+      "floorAreaSqm": 156.67,
+      "floorAreaPing": 47.39,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 814306.8,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "本件拍定後點交。"
+      ],
+      "usage": "⑴本件拍賣標的662建號建物據本院現場查封時在場債務人即共有人胡啓瑞稱，現由其一人居住\n使用。本件拍定後點交。\n⑵本件拍賣標的據債務人即共有人胡啓瑞稱前陽台、客廳壁紙與兩間房間滲水，且有白蟻情\n形，另有其妹在屋內自殺身亡情事，惟經本院向戶政機關函查，死亡登記申請書上記載死亡地\n點係臺北市臺灣療養院非本件拍賣標的。另向主管機關查詢有無海砂屋、地震或火災受創及建\n物內有非自然死亡等足以影響交易之特殊情事，經臺北市政府消防局114年12月16日北市消調字\n第1143042932號函覆，自95年至今無發生火災紀錄；經臺北市政府警察局松山分局114年12月23\n日北市警松分刑字第1143060110號函覆，110報案系統內無相關報案紀錄；經臺北市建築管理工\n程處114年12月19日北市都建使字第1146053731號函覆，非該處列管之海砂屋或震損建築物，惟\n該建築物是否有海砂屋或震損等異常情形，仍應依實際鑑定結果為準。另債權人債務人若有影\n響交易之情事，應檢附相關文件到院以利發布公告。依強制執行法第69條之規定，拍賣物買受\n人就物之瑕疵無擔保請求權，請應買人自行查明，不得於拍定後主張。\n⑶本件係變價分割共有物，依民法第830條第2項準用第824條第7項規定，共有人有優先承買\n權，若共有人之一到場應買拍得，其餘共有人無優先承買權；如有二人以上願優先承買者，以\n抽籤定之。(最高法院98年度第6次民事庭會議(二)決議要旨參照)。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": true,
+      "partitionSaleEvidence": "⑶本件係變價分割共有物，依民法第830條第2項準用第824條第7項規定，共有人有優先承買權，若共有人之一到場應買拍得，其餘共有人無優先承買權；",
+      "partitionSaleType": "estate",
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產2宗分別標價合併拍賣，以總價最高者得標。\n二、拍賣最低價額合計新台幣：38,590,000元。\n三、保證金新台幣：7,720,000元。",
+      "landParcels": [
+        {
+          "diNumber": "85",
+          "scope": "4分之1(公同共有)",
+          "minimalPrice": 37000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "662",
+          "scope": "1分之1(公同共有)",
+          "minimalPrice": 1590000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 156.67,
+          "floorAreaPing": 47.39,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 156.67,
+          "wholeAreaPing": 47.39,
+          "areaSqm": 156.67,
+          "areaPing": 47.39,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "3",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": [
+        "有人稱曾發生非自然死亡，但死亡地點不在本件標的，判定為非凶宅 (A death was mentioned, but it happened outside this property; not flagged): ⑵本件拍賣標的據債務人即共有人胡啓瑞稱前陽台、客廳壁紙與兩間房間滲水，且有白蟻情形，另有其妹在屋內自殺身亡情事，惟經本院向戶政機關函查，死亡登記申請書上記載死亡地點係臺北市臺灣療養院非本件拍賣標的。"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,169 @@
+{
+  "caseNumber": "113年司執字167652號",
+  "owner": "黃永松",
+  "biddingDateTime": "115/11/23 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "快",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "owner": "黃永松",
+      "deposit": 10400000,
+      "minimalPriceTotal": 51960000,
+      "landBuildingPriceSum": 51960000,
+      "buildingAreaSqm": 131.23,
+      "buildingAreaPing": 39.7,
+      "floorAreaSqm": 131.23,
+      "floorAreaPing": 39.7,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 1308816.1,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "本件因原占有人紅菱重工股份有限公司已遷離系爭房屋，而厚本機電有限公司於查封後始取得占有，故拍定後依現況點交。"
+      ],
+      "usage": "一、138地號土地坐落在門牌號碼「295巷11號」前方道路即敦化南路一段之一半。又系爭房屋\n即138建號建物於查封時曾為「紅菱重工股份有限公司」之辦公室，然本院至現場履勘時已由債\n務人為負責人之「厚本機電有限公司」作為辦公室占有使用，惟屋內尚有擺放少數紅菱重工股\n份有限公司所留動產；另系爭房屋有少數隔間分別供債務人自用及第三人楊小姐使用，債務人\n稱與楊小姐簽有租賃契約，惟經本院合法通知債務人、第三人楊小姐提出租賃契約到院，迄今\n仍未提出，租期起訖日及租金等狀況皆不明。本件因原占有人紅菱重工股份有限公司已遷離系\n爭房屋，而厚本機電有限公司於查封後始取得占有，故拍定後依現況點交。\n二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬\n列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始\n能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注意。\n三、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。債務人亦得於開標前到場，得當場指定開標順\n序。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：51,960,000元，以總價最高者得標。\n三、保證金新台幣：10,400,000元。",
+      "landParcels": [
+        {
+          "diNumber": "138",
+          "scope": "4分之1",
+          "minimalPrice": 3020000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "143",
+          "scope": "4分之1",
+          "minimalPrice": 48350000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "138",
+          "scope": "1分之1",
+          "minimalPrice": 590000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 131.23,
+          "floorAreaPing": 39.7,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 131.23,
+          "wholeAreaPing": 39.7,
+          "areaSqm": 131.23,
+          "areaPing": 39.7,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "2",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "2",
+      "owner": "黃永松",
+      "deposit": 10400000,
+      "minimalPriceTotal": 51960000,
+      "landBuildingPriceSum": 51960000,
+      "buildingAreaSqm": 131.23,
+      "buildingAreaPing": 39.7,
+      "floorAreaSqm": 131.23,
+      "floorAreaPing": 39.7,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 1308816.1,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "至本院履勘時查悉系爭房屋於前開租賃契約到期後仍有租客續租，惟依強制執行法第51條規定，該租賃更新契約對債權人不生效力，是本件仍於拍定後依現況點交，請第三人即系爭房屋之租客注意。"
+      ],
+      "usage": "一、137、137-1地號土地坐落在店名「洗心（門牌號碼9號）」之前方，前面道路即敦化南路一\n段之一半。144建號建物於查封時債務人出租予他人，隔層5間，編號分別為401、402、403、40\n5、406，惟所有房間之租約依卷內資料所示均已屆期。至本院履勘時查悉系爭房屋於前開租賃\n契約到期後仍有租客續租，惟依強制執行法第51條規定，該租賃更新契約對債權人不生效力，\n是本件仍於拍定後依現況點交，請第三人即系爭房屋之租客注意。\n二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬\n列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始\n能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注意。\n三、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。債務人亦得於開標前到場，得當場指定開標順\n序。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產4宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：51,960,000元，以總價最高者得標。\n三、保證金新台幣：10,400,000元。",
+      "landParcels": [
+        {
+          "diNumber": "137",
+          "scope": "4分之1",
+          "minimalPrice": 2170000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "137-1",
+          "scope": "4分之1",
+          "minimalPrice": 850000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "144",
+          "scope": "4分之1",
+          "minimalPrice": 48350000,
+          "sortOrder": 2,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "144",
+          "scope": "1分之1",
+          "minimalPrice": 590000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 131.23,
+          "floorAreaPing": 39.7,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 131.23,
+          "wholeAreaPing": 39.7,
+          "areaSqm": 131.23,
+          "areaPing": 39.7,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "4",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

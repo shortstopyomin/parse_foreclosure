@@ -1,0 +1,355 @@
+{
+  "caseNumber": "112年司執字054216號",
+  "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+  "biddingDateTime": "115/10/21 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "木",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+      "deposit": 1390000,
+      "minimalPriceTotal": 6917000,
+      "landBuildingPriceSum": 6917000,
+      "buildingAreaSqm": 44.01,
+      "buildingAreaPing": 13.31,
+      "floorAreaSqm": 39.75,
+      "floorAreaPing": 12.02,
+      "balconySqm": 4.26,
+      "balconyPing": 1.29,
+      "pricePerPing": 519684.4,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、408建號建物現場查封時，由建物共有人高全安出租予祭祀公業高同記使用，租期自113年1月1日起至113年12月31日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，租期只能到114年11月，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。"
+      ],
+      "usage": "一、408建號建物現場查封時，由建物共有人高全安出租予祭祀公業高同記使用，租期自113年1\n月1日起至113年12月31日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分\n時，仍由原承租人繼續使用，租期只能到114年11月，因本件係拍賣建物之應有部分及其基地應\n有部分，故拍定後不點交，僅建物共有人有優先承買權。\n二、拍賣標的經鑑價機關查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事\n件，亦非屬列管之輻射屋、地震受損屋，惟經臺北市政府都市發展局112年11月7日北市都建字\n第11261800531號函公告本件拍賣建物為高氯離子混凝土建築物，應投保公共意外責任保險之消\n費場所，應於本公告日起6個月內停止使用，其他使用場所（含住宅），應於本公告日起2年內\n停止使用，並於3年內自行拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "一、408建號建物現場查封時，由建物共有人高全安出租予祭祀公業高同記使用，租期自113年1月1日起至113年12月31日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，租期只能到114年11月，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：6,917,000元，以總價最高者得標。\n三、保證金新台幣：1,390,000元。\n四、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。",
+      "landParcels": [
+        {
+          "diNumber": "168",
+          "scope": "100000分之350",
+          "minimalPrice": 6520000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "408",
+          "scope": "2分之1",
+          "minimalPrice": 397000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 79.5,
+          "floorAreaPing": 24.05,
+          "balconySqm": 8.51,
+          "balconyPing": 2.57,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 44.01,
+          "areaPing": 13.31,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "1",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "乙",
+      "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+      "deposit": 1380000,
+      "minimalPriceTotal": 6860000,
+      "landBuildingPriceSum": 6860000,
+      "buildingAreaSqm": 44.01,
+      "buildingAreaPing": 13.31,
+      "floorAreaSqm": 39.75,
+      "floorAreaPing": 12.02,
+      "balconySqm": 4.26,
+      "balconyPing": 1.29,
+      "pricePerPing": 515402.0,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、409建號建物現場查封時，由建物共有人高全安出租予廖毅龍居住使用，租期自111年11月4日起至114年11月4日止，租金每月14000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。"
+      ],
+      "usage": "一、409建號建物現場查封時，由建物共有人高全安出租予廖毅龍居住使用，租期自111年11月4\n日起至114年11月4日止，租金每月14000元，114年9月16日現場查封部分債務人應有部分時，仍\n由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅\n建物共有人有優先承買權。\n二、拍賣標的經鑑價機關查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事\n件，亦非屬列管之輻射屋、地震受損屋，惟經臺北市政府都市發展局112年11月7日北市都建字\n第11261800531號函公告本件拍賣建物為高氯離子混凝土建築物，應投保公共意外責任保險之消\n費場所，應於本公告日起6個月內停止使用，其他使用場所（含住宅），應於本公告日起2年內\n停止使用，並於3年內自行拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "一、409建號建物現場查封時，由建物共有人高全安出租予廖毅龍居住使用，租期自111年11月4日起至114年11月4日止，租金每月14000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：6,860,000元，以總價最高者得標。\n三、保證金新台幣：1,380,000元。\n四、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。",
+      "landParcels": [
+        {
+          "diNumber": "168",
+          "scope": "100000分之350",
+          "minimalPrice": 6520000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "409",
+          "scope": "2分之1",
+          "minimalPrice": 340000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 79.5,
+          "floorAreaPing": 24.05,
+          "balconySqm": 8.51,
+          "balconyPing": 2.57,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 44.01,
+          "areaPing": 13.31,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "2",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丙",
+      "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+      "deposit": 1380000,
+      "minimalPriceTotal": 6853000,
+      "landBuildingPriceSum": 6853000,
+      "buildingAreaSqm": 44.01,
+      "buildingAreaPing": 13.31,
+      "floorAreaSqm": 39.75,
+      "floorAreaPing": 12.02,
+      "balconySqm": 4.26,
+      "balconyPing": 1.29,
+      "pricePerPing": 514876.0,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、410建號建物現場查封時，按門鈴無人回應，114年9月16日現場查封部分債務人應有部分時，由第三人李正夫承租使用，租期至114年11月6日止，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。"
+      ],
+      "usage": "一、410建號建物現場查封時，按門鈴無人回應，114年9月16日現場查封部分債務人應有部分\n時，由第三人李正夫承租使用，租期至114年11月6日止，因本件係拍賣建物之應有部分及其基\n地應有部分，故拍定後不點交，僅建物共有人有優先承買權。\n二、拍賣標的經鑑價機關查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事\n件，亦非屬列管之輻射屋、地震受損屋，惟經臺北市政府都市發展局112年11月7日北市都建字\n第11261800531號函公告本件拍賣建物為高氯離子混凝土建築物，應投保公共意外責任保險之消\n費場所，應於本公告日起6個月內停止使用，其他使用場所（含住宅），應於本公告日起2年內\n停止使用，並於3年內自行拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "一、410建號建物現場查封時，按門鈴無人回應，114年9月16日現場查封部分債務人應有部分時，由第三人李正夫承租使用，租期至114年11月6日止，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：6,853,000元，以總價最高者得標。\n三、保證金新台幣：1,380,000元。\n四、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。",
+      "landParcels": [
+        {
+          "diNumber": "168",
+          "scope": "100000分之350",
+          "minimalPrice": 6520000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "410",
+          "scope": "2分之1",
+          "minimalPrice": 333000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 79.5,
+          "floorAreaPing": 24.05,
+          "balconySqm": 8.51,
+          "balconyPing": 2.57,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 44.01,
+          "areaPing": 13.31,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "3",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丁",
+      "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+      "deposit": 1370000,
+      "minimalPriceTotal": 6847000,
+      "landBuildingPriceSum": 6847000,
+      "buildingAreaSqm": 44.01,
+      "buildingAreaPing": 13.31,
+      "floorAreaSqm": 39.75,
+      "floorAreaPing": 12.02,
+      "balconySqm": 4.26,
+      "balconyPing": 1.29,
+      "pricePerPing": 514425.2,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、411建號建物現場查封時，由建物共有人高全安出租予陳季溱居住使用，租期自111年11月6日起至113年11月6日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。"
+      ],
+      "usage": "一、411建號建物現場查封時，由建物共有人高全安出租予陳季溱居住使用，租期自111年11月6\n日起至113年11月6日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分時，仍\n由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅\n建物共有人有優先承買權。\n二、拍賣標的經鑑價機關查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事\n件，亦非屬列管之輻射屋、地震受損屋，惟經臺北市政府都市發展局112年11月7日北市都建字\n第11261800531號函公告本件拍賣建物為高氯離子混凝土建築物，應投保公共意外責任保險之消\n費場所，應於本公告日起6個月內停止使用，其他使用場所（含住宅），應於本公告日起2年內\n停止使用，並於3年內自行拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "一、411建號建物現場查封時，由建物共有人高全安出租予陳季溱居住使用，租期自111年11月6日起至113年11月6日止，租金每月16000元，114年9月16日現場查封部分債務人應有部分時，仍由原承租人繼續使用，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：6,847,000元，以總價最高者得標。\n三、保證金新台幣：1,370,000元。\n四、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。",
+      "landParcels": [
+        {
+          "diNumber": "168",
+          "scope": "100000分之350",
+          "minimalPrice": 6520000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "411",
+          "scope": "2分之1",
+          "minimalPrice": 327000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 79.5,
+          "floorAreaPing": 24.05,
+          "balconySqm": 8.51,
+          "balconyPing": 2.57,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 44.01,
+          "areaPing": 13.31,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "4",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "戊",
+      "owner": "高廷揚、高振洋、高嘉成、高慧珍、高淑貞、高小恬、高鈺貴、高玉玲",
+      "deposit": 1380000,
+      "minimalPriceTotal": 6853000,
+      "landBuildingPriceSum": 6853000,
+      "buildingAreaSqm": 44.01,
+      "buildingAreaPing": 13.31,
+      "floorAreaSqm": 39.75,
+      "floorAreaPing": 12.02,
+      "balconySqm": 4.26,
+      "balconyPing": 1.29,
+      "pricePerPing": 514876.0,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、411建號建物現場查封時，1樓承租人稱5樓未出租他人使用，且會漏水，114年9月16日現場查封部分債務人應有部分時，在場人稱仍為空屋，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。"
+      ],
+      "usage": "一、411建號建物現場查封時，1樓承租人稱5樓未出租他人使用，且會漏水，114年9月16日現場\n查封部分債務人應有部分時，在場人稱仍為空屋，因本件係拍賣建物之應有部分及其基地應有\n部分，故拍定後不點交，僅建物共有人有優先承買權。\n二、拍賣標的經鑑價機關查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事\n件，亦非屬列管之輻射屋、地震受損屋，惟經臺北市政府都市發展局112年11月7日北市都建字\n第11261800531號函公告本件拍賣建物為高氯離子混凝土建築物，應投保公共意外責任保險之消\n費場所，應於本公告日起6個月內停止使用，其他使用場所（含住宅），應於本公告日起2年內\n停止使用，並於3年內自行拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "一、411建號建物現場查封時，1樓承租人稱5樓未出租他人使用，且會漏水，114年9月16日現場查封部分債務人應有部分時，在場人稱仍為空屋，因本件係拍賣建物之應有部分及其基地應有部分，故拍定後不點交，僅建物共有人有優先承買權。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：6,853,000元，以總價最高者得標。\n三、保證金新台幣：1,380,000元。\n四、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價\n稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍\n定，縱為拍定，亦得撤銷，應買人不得異議。",
+      "landParcels": [
+        {
+          "diNumber": "168",
+          "scope": "100000分之350",
+          "minimalPrice": 6520000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "412",
+          "scope": "2分之1",
+          "minimalPrice": 333000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 79.5,
+          "floorAreaPing": 24.05,
+          "balconySqm": 8.51,
+          "balconyPing": 2.57,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 44.01,
+          "areaPing": 13.31,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "5",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

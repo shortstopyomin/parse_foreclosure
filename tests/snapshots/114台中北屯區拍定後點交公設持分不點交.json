@@ -1,0 +1,80 @@
+{
+  "caseNumber": "114年司執字183745號",
+  "owner": "李沛鑫即李雅惠",
+  "biddingDateTime": "115/11/12 09:00",
+  "openingPlace": "臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）",
+  "section": "令",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "owner": "李沛鑫即李雅惠",
+      "deposit": 4050000,
+      "minimalPriceTotal": 13500000,
+      "landBuildingPriceSum": 13500000,
+      "buildingAreaSqm": 80.84,
+      "buildingAreaPing": 24.45,
+      "floorAreaSqm": 71.05,
+      "floorAreaPing": 21.49,
+      "balconySqm": 9.79,
+      "balconyPing": 2.96,
+      "pricePerPing": 552147.2,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "不點交",
+      "handoverEvidence": [
+        "建物於拍定後點交。",
+        "四、建物公設持分部分，如謄本上未能明確載明由債務人分管使用，均不點交。"
+      ],
+      "usage": "一、抵押權於拍定後塗銷。\n二、拍賣土地使用分區為第三種商業區。\n三、據查封筆錄及鑑價報告所載，查封時債務人在場，陳稱本件建物為債務人與家人居住使\n用，無海砂屋、輻射屋、火災報案或非自然死亡等情事，配有平面車位（編號250，未出租），\n應買人仍應自行查明留意有無上開影響交易情事。建物於拍定後點交。\n四、建物公設持分部分，如謄本上未能明確載明由債務人分管使\n用，均不點交。建物有無積欠大樓管理費用，因欠缺公示資料，應買人請自行查明，如有\n爭議，由拍定人自理。\n五、依強制執行法第113條準用第69條規定，拍賣不動產之買受人就物之瑕疵無擔保請求權。請\n投標人於投標前實際前往標的物所在地察看並探訪其現況，慎重決定是否應買。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：13,500,000元，以總價最高者得標。\n三、保證金新台幣：4,050,000元。",
+      "landParcels": [
+        {
+          "diNumber": "134",
+          "scope": "100000分之188",
+          "minimalPrice": 6900000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "273",
+          "scope": "全部",
+          "minimalPrice": 6600000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 14,
+          "locatedFloor": "2",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 71.05,
+          "floorAreaPing": 21.49,
+          "balconySqm": 9.79,
+          "balconyPing": 2.96,
+          "wholeAreaSqm": 80.84,
+          "wholeAreaPing": 24.45,
+          "areaSqm": 80.84,
+          "areaPing": 24.45,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 14,
+        "locatedFloor": "2",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

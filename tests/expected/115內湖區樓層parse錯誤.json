@@ -1,0 +1,42 @@
+{
+  "caseNumber": "115年司執字031330號",
+  "biddingDateTime": "115/11/12 14:30",
+  "section": "康",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 12520000,
+      "minimalPriceTotal": 62560000,
+      "buildingAreaSqm": 157.1,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "246",
+          "scope": "53000分之2288",
+          "minimalPrice": 42490000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "2505",
+          "scope": "全部",
+          "minimalPrice": 20070000,
+          "shareSale": false,
+          "totalFloors": 11,
+          "locatedFloor": "2",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 157.1,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

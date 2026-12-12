@@ -1,0 +1,60 @@
+   📁 案號 Case Number: 115年司執字031330號
+   👤 財產所有人 Owner: 江世偉
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/12 14:30
+   📍 開標地點 Opening Place: 臺灣士林地方法院民事執行處投標室（地址：臺北市內湖區民權東路6段91號1樓）
+   🗂️ 股別: "康" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 12,520,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 62,560,000元 ✅ (土地+建物 Land+Building = 62,560,000元)
+  │ 📋 點交情形 Handover: 點交
+  │    ㈠2505建號拍定後點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 47.52 坪 (157.10 平方公尺)
+  │    樓層面積合計 Floor Area: 41.06 坪 (135.74 平方公尺)
+  │    陽台/平台 Balcony/Platform: 6.46 坪 (21.36 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 1,316,498.3 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           內湖區
+  │   📍 段別 Section:                石潭段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            246 地號 (Land No. 246)
+  │   ⚖️ 權利範圍 Ownership Scope:    53000分之2288
+  │   💰 最低拍賣價格 Land Minimal Price: 42,490,000元
+  │   🏢 對應建號 Building Number:   2505 建號 (Building No. 2505)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       2505 建號 (Building No. 2505)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市內湖區石潭段四小段246地號
+  │   🏢 房屋層數 Total Floors:      11 層 (11 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
+  │   📐 建物面積 Building Area:     47.52 坪 (157.10 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    41.06 坪 (135.74 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 6.46 坪 (21.36 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 20,070,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   ㈠2505建號拍定後點交。
+  │   ㈡民國115年6月11日現場查封時，據債權人主任委員稱債務人已未居住在此，僅偶爾回來收
+  │   信，管理費已欠繳153,945元。臺北市政府警察局內湖分局115年6月22日函覆為目前無人使
+  │   用，惟現在實際情形如何，仍請應買人自行查明注意。
+  │   ㈢投標人應自行查明債務人有無積欠管理費，並注意拍定後民法第826條之1第3項規定之適用問
+  │   題。
+  │
+  │ 📝 備註 Remarks:
+  │   一、以上不動產採分別標價，合併拍賣方式拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：62,560,000元，以總價最高者得標。
+  │   三、保證金新台幣：12,520,000元。
+  │   四、抵押權登記拍定後塗銷。
+  │   五、投標日期：中華民國115年11月12日第1次拍賣。（下午2時30分開始投標，3時開標。）
+  └────────────────────────────────────────────────

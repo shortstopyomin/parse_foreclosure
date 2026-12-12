@@ -1,0 +1,64 @@
+   📁 案號 Case Number: 114年司執字183745號
+   👤 財產所有人 Owner: 李沛鑫即李雅惠
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/12 09:00
+   📍 開標地點 Opening Place: 臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）
+   🗂️ 股別: "令" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: 1 ──────────────────────────
+  │ 💵 保證金 Deposit: 4,050,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 13,500,000元 ✅ (土地+建物 Land+Building = 13,500,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │ 🏛️ 共有部分點交 Common Area Handover: 不點交
+  │    建物於拍定後點交。
+  │    四、建物公設持分部分，如謄本上未能明確載明由債務人分管使用，均不點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 24.45 坪 (80.84 平方公尺)
+  │    樓層面積合計 Floor Area: 21.49 坪 (71.05 平方公尺)
+  │    陽台/平台 Balcony/Platform: 2.96 坪 (9.79 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 552,147.2 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           北屯區
+  │   📍 段別 Section:                太原段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            134 地號 (Land No. 134)
+  │   ⚖️ 權利範圍 Ownership Scope:    100000分之188
+  │   💰 最低拍賣價格 Land Minimal Price: 6,900,000元
+  │   🏢 對應建號 Building Number:   273 建號 (Building No. 273)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       273 建號 (Building No. 273)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺中市北屯區太原段134地號
+  │   🏢 房屋層數 Total Floors:      14 層 (14 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
+  │   📐 建物面積 Building Area:     24.45 坪 (80.84 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    21.49 坪 (71.05 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 2.96 坪 (9.79 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 6,600,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、抵押權於拍定後塗銷。
+  │   二、拍賣土地使用分區為第三種商業區。
+  │   三、據查封筆錄及鑑價報告所載，查封時債務人在場，陳稱本件建物為債務人與家人居住使
+  │   用，無海砂屋、輻射屋、火災報案或非自然死亡等情事，配有平面車位（編號250，未出租），
+  │   應買人仍應自行查明留意有無上開影響交易情事。建物於拍定後點交。
+  │   四、建物公設持分部分，如謄本上未能明確載明由債務人分管使
+  │   用，均不點交。建物有無積欠大樓管理費用，因欠缺公示資料，應買人請自行查明，如有
+  │   爭議，由拍定人自理。
+  │   五、依強制執行法第113條準用第69條規定，拍賣不動產之買受人就物之瑕疵無擔保請求權。請
+  │   投標人於投標前實際前往標的物所在地察看並探訪其現況，慎重決定是否應買。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產2宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：13,500,000元，以總價最高者得標。
+  │   三、保證金新台幣：4,050,000元。
+  └────────────────────────────────────────────────

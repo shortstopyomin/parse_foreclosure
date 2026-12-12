@@ -1,0 +1,185 @@
+{
+  "caseNumber": "114年司執字196730號",
+  "biddingDateTime": "115/11/10 14:30",
+  "section": "壬",
+  "batches": [
+    {
+      "batchNumber": "乙",
+      "deposit": 2160000,
+      "minimalPriceTotal": 10770700,
+      "buildingAreaSqm": 51.81,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": true,
+      "partitionSaleType": "co-ownership",
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "117",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 8720000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 124000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 234000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 740000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 3200,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 1300,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 3200,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-2",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 1300,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-1",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 13000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-2",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 700,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3159",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 930000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 51.81,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "丙",
+      "deposit": 940000,
+      "minimalPriceTotal": 4696600,
+      "buildingAreaSqm": 21.3,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": true,
+      "partitionSaleType": "co-ownership",
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "117",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 3780000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 57000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 106000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 339000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 1300,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 700,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 2000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-2",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 700,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-1",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 3200,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-2",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 700,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3174",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 406000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 21.3,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "caseNumber": "113年司執助字002577號",
+  "owner": "黃博詮",
+  "biddingDateTime": "115/09/17 14:30",
+  "openingPlace": "臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）",
+  "section": "正",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "黃博詮",
+      "deposit": 3480000,
+      "minimalPriceTotal": 17360000,
+      "landBuildingPriceSum": 17360000,
+      "buildingAreaSqm": 102.4,
+      "buildingAreaPing": 30.98,
+      "floorAreaSqm": 81.04,
+      "floorAreaPing": 24.51,
+      "balconySqm": 21.36,
+      "balconyPing": 6.46,
+      "pricePerPing": 560361.5,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "本件建物查封時，無人應門在場，再經員警查訪，房子出租於郭◯◯在居住使用，第三人查封前已基於租賃有權占有，拍定後不點交。"
+      ],
+      "usage": "本件建物查封時，無人應門在場，再經員警查訪，房子出租於郭◯◯在居住使用，第三人查封\n前已基於租賃有權占有，拍定後不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：17,360,000元，以總價最高者得標。\n三、保證金新台幣：3,480,000元。\n四、設定他項權利情形：抵押權拍定後全部塗銷。\n五、投標人應自行查明債務人有無積欠工程受益費、水電瓦斯費、管理費、公共基金等。本件\n標的原所有權人或使用人如有積欠工程受益費、水電、瓦斯、管理費等相關費用，應由拍定人\n自行查明後與相關單位洽商解決。又如依不動產登記謄本所示，本件標的如須繳納登記費等費\n用始得核發書狀等情事，請投標人應自行注意該項記載。\n六、依鑑定報告所載，本件建物並無在海砂屋、輻射屋、凶宅網等各媒體網站記載，依外觀判\n斷勘估標的尚無影響交易價額情形；本院已就卷內現場執行情況揭示於前，以供投標人參酌。\n因本院欠缺完整資料且無相關鑑定等專業技能，實際情況可能與鑑定報告或上揭情形有所出\n入，仍請投標人逕向相關單位或周遭四鄰洽詢查明，並決定是否參與投標應買，且不得於拍定\n後再執前揭事由聲明異議或聲請撤拍。\n七、本件如有停止、撤回、撤銷、延緩執行等事由，且該事由確實發生於本案拍定前，縱已宣\n布拍定，本院亦得停止拍定，無息返還已繳交之款項，當事人均不得異議，不同意者，請勿參\n與投標應買。\n八、拍賣之不動產如於查封後經地政機關實施重測，其面積應以重測結果（地籍圖）為準，拍\n定後債權人、債務人、拍定人或其他關係人均不得以面積增減請求增減價金或聲請撤銷拍賣。\n刊登之公告內容如與本院公告欄張貼之公告內容不符時，一律以本院公告欄張貼之拍賣公告內\n容為準。",
+      "landParcels": [
+        {
+          "diNumber": "650",
+          "scope": "12分之3",
+          "minimalPrice": 16720000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "339",
+          "scope": "1分之1",
+          "minimalPrice": 640000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 81.04,
+          "floorAreaPing": 24.51,
+          "balconySqm": 21.36,
+          "balconyPing": 6.46,
+          "wholeAreaSqm": 102.4,
+          "wholeAreaPing": 30.98,
+          "areaSqm": 102.4,
+          "areaPing": 30.98,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "4",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

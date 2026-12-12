@@ -1,0 +1,79 @@
+{
+  "caseNumber": "114年司執字082465號",
+  "owner": "老虎開發股份有限公司",
+  "biddingDateTime": "115/11/09 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "清",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "老虎開發股份有限公司",
+      "deposit": 240000,
+      "minimalPriceTotal": 1188000,
+      "landBuildingPriceSum": 1188000,
+      "buildingAreaSqm": 4.08,
+      "buildingAreaPing": 1.23,
+      "floorAreaSqm": 4.08,
+      "floorAreaPing": 1.23,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 965853.7,
+      "handover": "不點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "三、本件係拍賣建物所有權之應有部分，故拍定後不點交，建物共有人有優先承買權，請應買人注意。"
+      ],
+      "usage": "一、本件拍賣標的392建號建物現出租予承租人陳韋汎，目前系爭建物由承租人經營「巧沛廚\n房」泉州店迄今，承租範圍為門牌號碼中正區汀州路一段386號及388號一樓，其中有連通；據\n債權人提出租賃契約所載每月租金3萬元，租期至114年10月10日止。標的4地號土地使用分區為\n第三種住宅區。\n二、本件拍賣標的經向主管機關查詢有無海砂屋、輻射屋、地震或火災受創及建物內有非自然\n死亡等足以影響交易之特殊情事，經臺北市政府消防局114年7月14日北市消調字第1143015002\n號函覆，自95年至今無發生火災紀錄；經核能安全委員會114年8月8日核輻字第1140011983號函\n覆，未包含於該會放射性污染建築物偵測紀錄中；經臺北市政府警察局中正第二分局114年7月2\n0日北市警中正二分刑字第1143022477號函覆，無非自然死亡案件紀錄；經臺北市建築管理工程\n處114年7月21日北市都建使字第1146032106號函覆，非該處列管之海砂屋或震損建築物。另債\n權人債務人若有影響交易之情事，應檢附相關文件到院以利發布公告。依強制執行法第69條之\n規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人自行查明，不得於拍定後主張。\n三、本件係拍賣建物所有權之應有部分，故拍定後不點交，建物共有人有優先承買權，請應買\n人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "三、本件係拍賣建物所有權之應有部分，故拍定後不點交，建物共有人有優先承買權，請應買人注意。",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：1,188,000元，以總價最高者得標。\n三、保證金新台幣：240,000元。\n四、抵押權拍定後塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "4",
+          "scope": "400分之4",
+          "minimalPrice": 1140000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "392",
+          "scope": "100分之4",
+          "minimalPrice": 48000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 4,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 101.98,
+          "floorAreaPing": 30.85,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 101.98,
+          "wholeAreaPing": 30.85,
+          "areaSqm": 4.08,
+          "areaPing": 1.23,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "1",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

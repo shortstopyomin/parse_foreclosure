@@ -1,0 +1,79 @@
+{
+  "caseNumber": "113年司執字051584號",
+  "owner": "詹正華、詹豐麗、陳詹豐美、詹若琳",
+  "biddingDateTime": "115/11/10 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "辰",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "詹正華、詹豐麗、陳詹豐美、詹若琳",
+      "deposit": 2800000,
+      "minimalPriceTotal": 13952000,
+      "landBuildingPriceSum": 13952000,
+      "buildingAreaSqm": 88.01,
+      "buildingAreaPing": 26.62,
+      "floorAreaSqm": 88.01,
+      "floorAreaPing": 26.62,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 524117.2,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "二、本件係拍賣共有物全部持分，拍定後點交，共有人有優先承買權；"
+      ],
+      "usage": "一、本件拍賣標的，物內似有人居住使用之情形。經向主管機關查詢有無海砂屋、輻射屋、地\n震或火災受創及建物內有非自然死亡等足以影響交易之特殊情事，經臺北市政府消防局113年8\n月8日北市消調字第1133036213號函覆，自95年迄今無受理旨揭地址火災及救護案件紀錄；經查\n行政院核能安全委員會網站所公告，所有已發現的放射性污染建築物(通稱輻射屋)均為民國71\n年至73年建造之建物，其使用執照核發日期在71年11月至75年1月間，本件建築物完成日期為63\n年8月27日非屬前揭公告區間；經臺北市政府警察局信義分局113年7月9日北市警信分刑字第113\n3044216號函覆，未發現有非自然死亡情事；經臺北市建築管理工程處113年8月15日北市都建使\n字第1136154246號函覆，非該處列管之海砂屋或震損建築物。另債權人債務人若有影響交易之\n情事，應檢附相關文件到院以利發布公告。依強制執行法第69條之規定，拍賣物買受人就物之\n瑕疵無擔保請求權，請應買人自行查明，不得於拍定後主張。\n二、本件係拍賣共有物全部持分，拍定後點交，共有人有優先承買權；若共有人之一到場應買\n拍得，其餘共有人無優先承買權；如有二人以上願優先承買者，以抽籤定之。（民法第824條第\n7項、最高法院98年度第6次民事庭會議（二）決議要旨參照）",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": true,
+      "partitionSaleEvidence": "二、本件係拍賣共有物全部持分，拍定後點交，共有人有優先承買權；",
+      "partitionSaleType": "co-ownership",
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：13,952,000元，以總價最高者得標。\n三、保證金新台幣：2,800,000元。",
+      "landParcels": [
+        {
+          "diNumber": "271",
+          "scope": "公同共有4分之1",
+          "minimalPrice": 13440000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "659",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 512000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 88.01,
+          "floorAreaPing": 26.62,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 88.01,
+          "wholeAreaPing": 26.62,
+          "areaSqm": 88.01,
+          "areaPing": 26.62,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "4",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

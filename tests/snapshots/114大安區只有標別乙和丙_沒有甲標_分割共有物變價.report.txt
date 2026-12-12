@@ -1,0 +1,278 @@
+   📁 案號 Case Number: 114年司執字196730號
+   👤 財產所有人 Owner: 徐林賽昭、林小昭、林博文
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/10 14:30
+   📍 開標地點 Opening Place: 臺灣臺北地方法院民事執行處投標室
+   🗂️ 股別: "壬" 股
+   📦 共 2 個標別 (2 batches)
+==================================================
+  ┌─ 標別 Batch Number: 乙 ──────────────────────────
+  │ 💵 保證金 Deposit: 2,160,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 10,770,700元 ✅ (土地+建物 Land+Building = 10,770,700元)
+  │ 📋 點交情形 Handover: 點交
+  │    1、3155建號房屋目前無人使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 是 Yes
+  │    四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有優先承買權，有二人以上行使優先承買權者，以抽籤定之。
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 15.67 坪 (51.81 平方公尺)
+  │    樓層面積合計 Floor Area: 13.94 坪 (46.09 平方公尺)
+  │    陽台/平台 Balcony/Platform: 1.73 坪 (5.72 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 687,345.2 元/坪
+  │
+  │ 🎯 土地 Land (共 10 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117 地號 (Land No. 117)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之1528
+  │   💰 最低拍賣價格 Land Minimal Price: 8,720,000元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            118 地號 (Land No. 118)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之19
+  │   💰 最低拍賣價格 Land Minimal Price: 124,000元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 3】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            119 地號 (Land No. 119)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之19
+  │   💰 最低拍賣價格 Land Minimal Price: 234,000元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 4】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120 地號 (Land No. 120)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之19
+  │   💰 最低拍賣價格 Land Minimal Price: 740,000元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 5】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            118-1 地號 (Land No. 118-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之9
+  │   💰 最低拍賣價格 Land Minimal Price: 3,200元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 6】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            119-1 地號 (Land No. 119-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之9
+  │   💰 最低拍賣價格 Land Minimal Price: 1,300元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 7】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120-1 地號 (Land No. 120-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之9
+  │   💰 最低拍賣價格 Land Minimal Price: 3,200元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 8】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120-2 地號 (Land No. 120-2)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之9
+  │   💰 最低拍賣價格 Land Minimal Price: 1,300元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 9】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117-1 地號 (Land No. 117-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之1528
+  │   💰 最低拍賣價格 Land Minimal Price: 13,000元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │ 【土地標的 Land Target 10】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117-2 地號 (Land No. 117-2)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之1528
+  │   💰 最低拍賣價格 Land Minimal Price: 700元
+  │   🏢 對應建號 Building Number:   3159 建號 (Building No. 3159)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       3159 建號 (Building No. 3159)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市大安區懷生段一小段117、118、119、120地號
+  │   🏢 房屋層數 Total Floors:      12 層 (12 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     15.67 坪 (51.81 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    13.94 坪 (46.09 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 1.73 坪 (5.72 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有1分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 930,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   1、3155建號房屋目前無人使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分
+  │   區均屬道路用地（公共設施用地），本件拍定後點交。
+  │   2、本件拍賣標的，經向主管機關查詢結果，表示皆無海砂屋、地震、火災受創等足以影響交易
+  │   之特殊情事，惟依台北市政府警察局大安分局函示，於112年11月23日曾因天花板漏水走廊積水
+  │   情形受理報案，依強制執行法第69條規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人
+  │   自行查明，不得於拍定後主張。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產11宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：10,770,700元，以總價最高者得標。
+  │   三、保證金新台幣：2,160,000元。
+  │   四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有
+  │   優先承買權，有二人以上行使優先承買權者，以抽籤定之。
+  │   五、拍賣之不動產無抵押權設定。
+  └────────────────────────────────────────────────
+  ┌─ 標別 Batch Number: 丙 ──────────────────────────
+  │ 💵 保證金 Deposit: 940,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 4,696,600元 ✅ (土地+建物 Land+Building = 4,696,600元)
+  │ 📋 點交情形 Handover: 點交
+  │    1、3155建號房屋目前無人使用，將陽台外推使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 是 Yes
+  │    四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有優先承買權，有二人以上行使優先承買權者，以抽籤定之。
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 6.44 坪 (21.30 平方公尺)
+  │    樓層面積合計 Floor Area: 5.60 坪 (18.50 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.85 坪 (2.80 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 729,285.7 元/坪
+  │
+  │ 🎯 土地 Land (共 10 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117 地號 (Land No. 117)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之620
+  │   💰 最低拍賣價格 Land Minimal Price: 3,780,000元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            118 地號 (Land No. 118)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之8
+  │   💰 最低拍賣價格 Land Minimal Price: 57,000元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 3】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            119 地號 (Land No. 119)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之8
+  │   💰 最低拍賣價格 Land Minimal Price: 106,000元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 4】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120 地號 (Land No. 120)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之8
+  │   💰 最低拍賣價格 Land Minimal Price: 339,000元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 5】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            118-1 地號 (Land No. 118-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之10
+  │   💰 最低拍賣價格 Land Minimal Price: 1,300元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 6】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            119-1 地號 (Land No. 119-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之10
+  │   💰 最低拍賣價格 Land Minimal Price: 700元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 7】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120-1 地號 (Land No. 120-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之10
+  │   💰 最低拍賣價格 Land Minimal Price: 2,000元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 8】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            120-2 地號 (Land No. 120-2)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有10000分之10
+  │   💰 最低拍賣價格 Land Minimal Price: 700元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 9】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117-1 地號 (Land No. 117-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之620
+  │   💰 最低拍賣價格 Land Minimal Price: 3,200元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │ 【土地標的 Land Target 10】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                懷生段
+  │   🔹 小段 Subsection:             一小段
+  │   📌 地號 Land Number:            117-2 地號 (Land No. 117-2)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有791000分之620
+  │   💰 最低拍賣價格 Land Minimal Price: 700元
+  │   🏢 對應建號 Building Number:   3174 建號 (Building No. 3174)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       3174 建號 (Building No. 3174)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市大安區懷生段一小段117、118、119、120地號
+  │   🏢 房屋層數 Total Floors:      12 層 (12 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     6.44 坪 (21.30 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    5.60 坪 (18.50 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.85 坪 (2.80 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    公同共有1分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 406,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   1、3155建號房屋目前無人使用，將陽台外推使用，117-1、117-2、118-1、119-1、120-1、120
+  │   -2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。
+  │   2、本件拍賣標的，經向主管機關查詢結果，表示皆無海砂屋、地震、火災受創等足以影響交易
+  │   之特殊情事，依強制執行法第69條規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人自
+  │   行查明，不得於拍定後主張。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產11宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：4,696,600元，以總價最高者得標。
+  │   三、保證金新台幣：940,000元。
+  │   四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有
+  │   優先承買權，有二人以上行使優先承買權者，以抽籤定之。
+  │   五、拍賣之不動產無抵押權設定。
+  └────────────────────────────────────────────────

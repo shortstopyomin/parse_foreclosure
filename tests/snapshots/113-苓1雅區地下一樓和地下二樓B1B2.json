@@ -1,0 +1,203 @@
+{
+  "caseNumber": "113年司執字091728號",
+  "owner": null,
+  "biddingDateTime": "115/10/20 14:30",
+  "openingPlace": "臺灣高雄地方法院民事執行處投標室（地址：高雄市新興區中正三路25號10樓*財稅大樓*）",
+  "section": "惠",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "owner": "銘建營造有限公司",
+      "deposit": 774000,
+      "minimalPriceTotal": 3866000,
+      "landBuildingPriceSum": 3866000,
+      "buildingAreaSqm": null,
+      "buildingAreaPing": null,
+      "floorAreaSqm": null,
+      "floorAreaPing": null,
+      "balconySqm": null,
+      "balconyPing": null,
+      "pricePerPing": null,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [],
+      "usage": "鼎中路236巷4弄之私設道路。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產1宗拍賣，請投標人出價。\n二、拍賣最低價額合計新台幣：3,866,000元，以總價最高者得標。\n三、保證金新台幣：774,000元。（如二人以上共同投標，日後欲領回保證金\n時，除有符合司法院訂定「地方法院民事執行處撥匯案款參考要點」第4點第1\n項但書、第2項規定情形外，本國人僅以共同受款人之「聯名帳戶」為限，請投\n標人自行斟酌注意。）\n四、設定他項權利情形：無抵押權設定。\n五、本件土地於民國113年9月5日履勘時，據地政人員指界稱土地位置在高雄市\n三民區鼎中路236巷36號建物與32號建物的中間路面，另依據鑑價報告之記載，\n土地為鼎中路236巷4弄之私設道路；惟實際使用情形，投標人應自行查明。\n六、請投標人自行查明是否有未繳納之工程受益費、差額地價，於辦理移轉\n時，應自行處理工程受益費、差額地價繳清事宜。\n七、本件拍賣標的物依強制執行法第69條之規定，拍賣物買受人就物之瑕疵無\n擔保請求權。請投標人自行查明，不得於拍定後主張。\n八、投標日期：中華民國115年10月20日下午2點30分到3點30分（特別拍賣）。",
+      "landParcels": [
+        {
+          "diNumber": "1508-15",
+          "scope": "全部",
+          "minimalPrice": 3866000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [],
+      "property": null,
+      "warnings": []
+    },
+    {
+      "batchNumber": "2",
+      "owner": "銘建營造有限公司",
+      "deposit": 328000,
+      "minimalPriceTotal": 1639000,
+      "landBuildingPriceSum": 1639000,
+      "buildingAreaSqm": null,
+      "buildingAreaPing": null,
+      "floorAreaSqm": null,
+      "floorAreaPing": null,
+      "balconySqm": null,
+      "balconyPing": null,
+      "pricePerPing": null,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [],
+      "usage": "林森一路15巷道路。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：1,639,000元，以總價最高者得標。\n三、保證金新台幣：328,000元。（如二人以上共同投標，日後欲領回保證金\n時，除有符合司法院訂定「地方法院民事執行處撥匯案款參考要點」第4點第1\n項但書、第2項規定情形外，本國人僅以共同受款人之「聯名帳戶」為限，請投\n標人自行斟酌注意。）\n四、設定他項權利情形：無抵押權設定。\n五、本件土地於民國113年9月4日查封時，據地政人員指界稱土地位於林森一路\n15巷10、12號前方路面，另依據鑑價報告之記載，土地為林森一路15巷道路；\n惟實際使用情形，投標人應自行查明。\n六、請投標人自行查明是否有未繳納之工程受益費、差額地價，於辦理移轉\n時，應自行處理工程受益費、差額地價繳清事宜。\n七、本件拍賣標的物依強制執行法第69條之規定，拍賣物買受人就物之瑕疵無\n擔保請求權。請投標人自行查明，不得於拍定後主張。\n八、投標日期：中華民國115年10月20日下午2點30分到3點30分（特別拍賣）。",
+      "landParcels": [
+        {
+          "diNumber": "1142",
+          "scope": "全部",
+          "minimalPrice": 154000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "1142-1",
+          "scope": "全部",
+          "minimalPrice": 1485000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [],
+      "property": null,
+      "warnings": []
+    },
+    {
+      "batchNumber": "3",
+      "owner": "鼓山營造有限公司",
+      "deposit": 1823000,
+      "minimalPriceTotal": 9114000,
+      "landBuildingPriceSum": 9114000,
+      "buildingAreaSqm": 550.81,
+      "buildingAreaPing": 166.62,
+      "floorAreaSqm": 550.81,
+      "floorAreaPing": 166.62,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 54699.3,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "十、本件編號1建物即7899建號拍賣應有部分，拍定後不點交；"
+      ],
+      "usage": "建物現做為停車場使用，以升降梯出入，均為平面車位，債務人在地下一層擁有10個車位但編\n號不明，需洽詢管理人許先生；債務人在地下二層擁有5個停車位，編號分別為1、2、3、7、\n8；另債權人於113年10月11日具狀陳報目前有部分停車位有出租他人使用。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "十、本件編號1建物即7899建號拍賣應有部分，拍定後不點交；",
+      "remarks": "一、上開不動產5宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：9,114,000元，以總價最高者得標。\n三、保證金新台幣：1,823,000元。（如二人以上共同投標，日後欲領回保證金時，除有符合司\n法院訂定「地方法院民事執行處撥匯案款參考要點」第4點第1項但書、第2項規定情形外，本國\n人僅以共同受款人之「聯名帳戶」為限，請投標人自行斟酌注意。）\n四、設定他項權利情形：無抵押權設定。\n五、本件建物於民國113年8月22日履勘時，據在場管理人許O富表示本件標的有分管契約，地下\n一樓共有30個停車位，債務人擁有其中10個車位（車位編號不明），債務人在地下二樓擁有5個\n停車位（編號1、2、3、7、9），債務人實際擁有的車位編號請投標人自行向管理人許先生查明\n（如需聯絡方式請與本股書記官洽詢）。\n六、請投標人自行查明是否有未繳納之工程受益費、差額地價，於辦理移轉時，應自行處理工\n程受益費、差額地價繳清事宜。\n七、本件債務人是否有積欠大樓管理費，請投標人自行查明。\n八、本件拍賣標的物依強制執行法第69條之規定，拍賣物買受人就物之瑕疵無擔保請求權。請\n投標人自行查明，不得於拍定後主張。\n九、本件標的如有分割涉訟者，應即向本院陳報。拍賣之應有部分，於核發權利移轉證書前，\n如有經分割共有物形成判決確定之情形者，執行法院得撤銷拍定，請投標人注意。\n十、本件編號1建物即7899建號拍賣應有部分，拍定後不點交；同時身兼7899建號及其座落基地\n即600、601地號的共有人對該拍賣標的有優先承購權。\n十一、投標日期：中華民國115年10月20日下午2點30分到3點30分（特別拍賣）。",
+      "landParcels": [
+        {
+          "diNumber": "600",
+          "scope": "10000分之317",
+          "minimalPrice": 2432000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "600-1",
+          "scope": "10000分之317",
+          "minimalPrice": 77000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "601",
+          "scope": "10000分之317",
+          "minimalPrice": 2637000,
+          "sortOrder": 2,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "7899",
+          "scope": "19分之6",
+          "minimalPrice": 2560000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 14,
+          "locatedFloor": "B1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 1126.19,
+          "floorAreaPing": 340.67,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 1126.19,
+          "wholeAreaPing": 340.67,
+          "areaSqm": 355.64,
+          "areaPing": 107.58,
+          "unregistered": false
+        },
+        {
+          "buNumber": "8018",
+          "scope": "10000分之1733",
+          "minimalPrice": 1408000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 14,
+          "locatedFloor": "B2",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 1126.19,
+          "floorAreaPing": 340.67,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 1126.19,
+          "wholeAreaPing": 340.67,
+          "areaSqm": 195.17,
+          "areaPing": 59.04,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 14,
+        "locatedFloor": "B1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": [
+        "點交情形欄為「點交」，但內文為「不點交」 (Handover field says 點交, but the text says 不點交)"
+      ]
+    }
+  ],
+  "warnings": []
+}

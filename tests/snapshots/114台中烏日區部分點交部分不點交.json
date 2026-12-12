@@ -1,0 +1,79 @@
+{
+  "caseNumber": "114年司執字080371號",
+  "owner": "張振豐",
+  "biddingDateTime": "115/11/20 09:00",
+  "openingPlace": "臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）",
+  "section": "三",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "張振豐",
+      "deposit": 4320000,
+      "minimalPriceTotal": 14400000,
+      "landBuildingPriceSum": 14400000,
+      "buildingAreaSqm": 81.79,
+      "buildingAreaPing": 24.74,
+      "floorAreaSqm": 75.48,
+      "floorAreaPing": 22.83,
+      "balconySqm": 6.31,
+      "balconyPing": 1.91,
+      "pricePerPing": 582053.4,
+      "handover": "部分點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "上述現況及其他相關實際情形請應買人自行查證，執行法院依法不負瑕疵擔保責任，拍定後僅建物點交，但如有其他依法不能點交之情事，本院得不點交，其餘部分不點交。"
+      ],
+      "usage": "不動產於查封時，債務人不在場，據債權人代理人稱建物現況空置無人居住，詢問大樓管理員\n稱屋主很少出現，另據警察局烏日分局查報，建物由債務人及其家屬使用。上述現況及其他相\n關實際情形請應買人自行查證，執行法院依法不負瑕疵擔保責任，拍定後僅建物點交，但如有\n其他依法不能點交之情事，本院得不點交，其餘部分不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：14,400,000元，以總價最高者得標。\n三、保證金新台幣：4,320,000元。\n四、土地之編定使用種類為烏日區都市計畫住宅區(住二)，有關土地位置、地號或都市計畫內\n容如經依法公告變更，應以公告變更者為準。\n五、不動產所設定之抵押權於拍定後塗銷。\n六、集（居）合式住宅：基地、公共設施（含道路等）用地之共有人無優先承買權。\n七、依現有資料無從得知建物是否非海砂屋、輻射屋、地震時有無損壞，及屋內有無非自然死\n亡之情事，然建物是否有上開重大瑕疵足以影響交易，仍應由應買人自行查證、評估，買受人\n對物之瑕疵無擔保請求權。\n八、建物是否確有停車位使用權及有無積欠管理費用不明，此部分應由拍定人自理。",
+      "landParcels": [
+        {
+          "diNumber": "91",
+          "scope": "10000分之49",
+          "minimalPrice": 8000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "529",
+          "scope": "全部",
+          "minimalPrice": 6400000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 13,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 75.48,
+          "floorAreaPing": 22.83,
+          "balconySqm": 6.31,
+          "balconyPing": 1.91,
+          "wholeAreaSqm": 81.79,
+          "wholeAreaPing": 24.74,
+          "areaSqm": 81.79,
+          "areaPing": 24.74,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 13,
+        "locatedFloor": "11",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

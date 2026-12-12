@@ -1,0 +1,48 @@
+{
+  "caseNumber": "111年司執字144264號",
+  "biddingDateTime": "115/09/22 09:30",
+  "section": "辰",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 1040000,
+      "minimalPriceTotal": 5200000,
+      "buildingAreaSqm": 12.64,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "290",
+          "scope": "1000000分之1901",
+          "minimalPrice": 3520000,
+          "shareSale": true
+        },
+        {
+          "diNumber": "302-1",
+          "scope": "500000分之531",
+          "minimalPrice": 80000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1282",
+          "scope": "10分之1",
+          "minimalPrice": 1600000,
+          "shareSale": true,
+          "totalFloors": 14,
+          "locatedFloor": "9",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 12.64,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

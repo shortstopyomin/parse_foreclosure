@@ -1,0 +1,94 @@
+   📁 案號 Case Number: 114年司執字005993號
+   👤 財產所有人 Owner: 詹連財（即陳怡欣之遺產管理人）
+   ⏰ 投標日時間 Bidding Date & Time: 115/10/21 15:00
+   📍 開標地點 Opening Place: 臺灣宜蘭地方法院民事執行處投標室（地址：宜蘭縣宜蘭市縣政西路1號）
+   🗂️ 股別: "溫" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 1,721,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 8,605,000元 ✅ (土地+建物 Land+Building = 8,605,000元)
+  │ 📋 點交情形 Handover: 點交
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 是 Yes
+  │    使用情形 一、本件房屋於民國114年4月28日到現場查封時，據鄰人表示該住戶已搬遷，現況為空屋，另依臺灣宜蘭地方檢察署112甲宜相字第455號相驗屍體證明書記載，債務人於屋內死亡，死亡方式為自殺，另依鑑價報告所載，本件標的經初步調查無海砂屋、輻射屋、地震受創、火災受損等情形，惟若有因調查限度難以查明，致與鑑價報告內容所載容有出入者，請應買人逕向相關單位洽詢查明，綜合考量相關風險再行投標，不得於拍定後再執前揭事由聲明異議或聲請撤拍，併予說明。
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 59.53 坪 (196.78 平方公尺)
+  │    樓層面積合計 Floor Area: 54.86 坪 (181.35 平方公尺)
+  │    陽台/平台 Balcony/Platform: 4.67 坪 (15.43 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 144,549.0 元/坪
+  │
+  │ 🎯 土地 Land (共 3 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            宜蘭縣
+  │   📍 鄉鎮市區 District:           冬山鄉
+  │   📍 段別 Section:                八仙段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            876 地號 (Land No. 876)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 461,000元
+  │   🏢 對應建號 Building Number:   239 建號 (Building No. 239), 暫編449 建號 (Building No. 暫編449)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            宜蘭縣
+  │   📍 鄉鎮市區 District:           冬山鄉
+  │   📍 段別 Section:                八仙段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            885 地號 (Land No. 885)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 2,458,000元
+  │   🏢 對應建號 Building Number:   239 建號 (Building No. 239), 暫編449 建號 (Building No. 暫編449)
+  │ 【土地標的 Land Target 3】
+  │   📍 縣市 City/County:            宜蘭縣
+  │   📍 鄉鎮市區 District:           冬山鄉
+  │   📍 段別 Section:                八仙段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            886 地號 (Land No. 886)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 196,000元
+  │   🏢 對應建號 Building Number:   239 建號 (Building No. 239), 暫編449 建號 (Building No. 暫編449)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       239 建號 (Building No. 239)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
+  │   📍 基地坐落 Base Location:     宜蘭縣冬山鄉八仙段885地號
+  │   🏢 房屋層數 Total Floors:      3 層 (3 Stories)
+  │   🚪 所在樓層 Located Floor:     1~3 樓 (Floors 1~3)
+  │   📐 建物面積 Building Area:     59.53 坪 (196.78 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    54.86 坪 (181.35 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 4.67 坪 (15.43 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 5,064,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       暫編449 建號 (Building No. 暫編449)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
+  │   📍 基地坐落 Base Location:     宜蘭縣冬山鄉八仙段876、885、886地號
+  │   📐 建物面積 Building Area:     0.99 坪 (3.26 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    0.00 坪 (0.00 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.99 坪 (3.26 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 426,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、本件房屋於民國114年4月28日到現場查封時，據鄰人表示該住戶已搬遷，現況為空屋，另
+  │   依臺灣宜蘭地方檢察署112甲宜相字第455號相驗屍體證明書記載，債務人於屋內死亡，死亡方
+  │   式為自殺，另依鑑價報告所載，本件標的經初步調查無海砂屋、輻射屋、地震受創、火災受損
+  │   等情形，惟若有因調查限度難以查明，致與鑑價報告內容所載容有出入者，請應買人逕向相關
+  │   單位洽詢查明，綜合考量相關風險再行投標，不得於拍定後再執前揭事由聲明異議或聲請撤
+  │   拍，併予說明。
+  │   二、本標內暫編449建號建物，係未辦理建築物所有權第一次登記之不動產，拍定後拍定人不能
+  │   持權利移轉證書辦理所有權移轉登記，亦不得以面積不符，請求減少價金，或撤銷拍定；且若
+  │   該建物經建築主管機關認定為違章建築，拍定人應自行承擔受拆除之危險。
+  │   三、本件投標人於投標前請自行向地政事務所等相關機關調閱執行標的不動產之最新公開資
+  │   訊，以資參酌評估。
+  │   四、拍賣之土地如於查封後經地政機關實施重測，其面積應以重測結果為準，拍定後債權人、
+  │   債務人、拍定人或其他關係人均不得以面積增減請求增減價金或聲請撤銷拍賣。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產5宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：8,605,000元，以總價最高者得標。
+  │   三、保證金新台幣：1,721,000元。
+  │   四、抵押權拍定後均塗銷。
+  └────────────────────────────────────────────────

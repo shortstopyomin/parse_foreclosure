@@ -1,0 +1,81 @@
+   📁 案號 Case Number: 114年司執字117264號
+   👤 財產所有人 Owner: 陳永龍
+   ⏰ 投標日時間 Bidding Date & Time: 115/09/15 09:30
+   📍 開標地點 Opening Place: 臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）
+   🗂️ 股別: "竹" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: 甲 ──────────────────────────
+  │ 💵 保證金 Deposit: 4,820,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 24,089,000元 ✅ (土地+建物 Land+Building = 24,089,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │    四、1285建號拍定後點交；
+  │    4598建號若未經建築主管機關拆除者，拍定後點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 38.61 坪 (127.63 平方公尺)
+  │    樓層面積合計 Floor Area: 38.61 坪 (127.63 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 623,905.7 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            新北市
+  │   📍 鄉鎮市區 District:           永和區
+  │   📍 段別 Section:                雙和段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            846 地號 (Land No. 846)
+  │   ⚖️ 權利範圍 Ownership Scope:    5分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 19,455,500元
+  │   🏢 對應建號 Building Number:   1285 建號 (Building No. 1285), 4598 建號 (Building No. 4598)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       1285 建號 (Building No. 1285)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市永和區雙和段846地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     38.61 坪 (127.63 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    38.61 坪 (127.63 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 2,166,500元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       4598 建號 (Building No. 4598)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市永和區雙和段846地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     5樓頂未登記 (Rooftop)
+  │   📐 建物面積 Building Area:     24.67 坪 (81.55 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    24.67 坪 (81.55 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 2,467,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、民國114年10月28日現場執行時，債務人弟弟在場稱為債務人及其家人自住。846地號使用
+  │   分區為住宅區。惟現在實際情形及使用限制（例如：公用地役關係、政府機關價購、徵收、法
+  │   定空地）如何，請應買人自行查明注意。
+  │   二、4598建號為未辦保存登記建物，與主建物內部相通，拍定後無法以權利移轉證書辦理建物
+  │   登記。此部分是否為違建，請應買人自行查明注意。若經建築主管機關認定為違章建築者，拍
+  │   定人應承擔遭拆除之風險，請應買人特別注意！
+  │   三、債權人、在場人、鑑定人均未表示建物有海砂屋、輻射屋、地震受創、嚴重漏水、火災受
+  │   損、非自然死亡之情事。惟實際情形如何，請應買人自行查明注意。若有上述情事，請儘速向
+  │   本院陳報。
+  │   四、1285建號拍定後點交；4598建號若未經建築主管機關拆除者，拍定後點交。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：24,089,000元，以總價最高者得標。
+  │   三、保證金新台幣：4,820,000元。
+  │   四、抵押權登記拍定後塗銷。
+  │   五、應買人應自行查明債務人有無積欠公寓大廈之管理費，並注意有無民法第826條之1第3項規
+  │   定之適用。
+  │   六、本件如債務人未事先指定開標順序時，即按各標順序依序開標，如拍賣所得之價金已足敷
+  │   清償執行費用、土地增值稅及本件債權額時，其餘各標即不予拍定，縱使拍定，亦得撤銷。債
+  │   務人於開標前到場時，得當場指定各標開標之順序。
+  └────────────────────────────────────────────────

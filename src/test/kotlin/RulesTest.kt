@@ -1,0 +1,132 @@
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Assertions.assertNotEquals
+import org.junit.jupiter.api.Test
+
+/**
+ * The domain rules in CLAUDE.md ("判斷規則"), each pinned with sentences from real notices.
+ * If one of these fails, the rule changed: confirm with the user before editing the test.
+ */
+class RulesTest {
+
+    // ---- 凶宅：無法明確確認的，一律判定為非凶宅 ----
+
+    private fun isUnnaturalDeath(text: String) = scanUnnaturalDeath(text).evidence.isNotEmpty()
+
+    @Test
+    fun `凶宅 - explicit statements count, including a party's report with 稱`() {
+        assert(isUnnaturalDeath("據現住人稱，曾有親屬在建物二樓房間服藥及燒炭自殺。"))
+        assert(isUnnaturalDeath("五、本件標的房屋曾發生過非自然死亡情事，請投標人留意。"))
+    }
+
+    @Test
+    fun `凶宅 - suspected or rumoured is not 凶宅`() {
+        assert(!isUnnaturalDeath("該屋疑似有發生過非自然死亡情事。"))
+        val scan = scanUnnaturalDeath("聽說是房屋內有人上吊。")
+        assertEquals("", scan.evidence)
+        assertNotEquals("", scan.uncertain, "an uncertain sentence is kept for a warning")
+    }
+
+    @Test
+    fun `凶宅 - another unit or a death verified elsewhere is not 凶宅`() {
+        assert(!isUnnaturalDeath("經訪查總幹事稱10幾年前7樓(非本件拍賣標的)曾有自殺事件。"))
+        val scan = scanUnnaturalDeath(
+            "另有其妹在屋內自殺身亡情事，惟經本院向戶政機關函查，死亡登記申請書上記載死亡地點係臺北市臺灣療養院非本件拍賣標的。"
+        )
+        assertEquals("", scan.evidence)
+        assertNotEquals("", scan.rebutted, "a rebutted sentence is kept for a warning")
+    }
+
+    @Test
+    fun `凶宅 - routine disclaimers are not 凶宅`() {
+        assert(!isUnnaturalDeath("本件建物並無發生非自然死亡情形。"))
+    }
+
+    // ---- 分割變價拍賣：遺產分割 vs 共有物分割，只看使用情形/備註 ----
+
+    @Test
+    fun `分割變價 - 民法第830條 or 遺產 means estate`() {
+        assertEquals(PartitionSaleType.ESTATE, partitionSaleType("本件係變價分割共有物，依民法第830條第2項準用第824條第7項規定"))
+        assertEquals(PartitionSaleType.ESTATE, partitionSaleType("本件係分割遺產之變價拍賣"))
+        assertEquals(PartitionSaleType.ESTATE, partitionSaleType("依民法第８３０條")) // full-width digits
+    }
+
+    @Test
+    fun `分割變價 - otherwise co-ownership, and 遺產稅 is not an estate signal`() {
+        assertEquals(PartitionSaleType.CO_OWNERSHIP, partitionSaleType("本件係變價分割共有物，依民法第824條，共有人有優先承買權"))
+        assertEquals(PartitionSaleType.CO_OWNERSHIP, partitionSaleType("拍賣共有物全部持分，欠繳遺產稅由拍定人自理"))
+    }
+
+    // ---- 點交 ----
+
+    @Test
+    fun `點交 - parking and common area get their own verdict`() {
+        val r = determineHandover("如備註或使用情形欄所示", "拍定後依現況點交，共有部分及停車位則均不點交。")
+        assertEquals("點交", r.handover)
+        assertEquals("不點交", r.parking)
+        assertEquals("不點交", r.commonArea)
+    }
+
+    @Test
+    fun `點交 - only part handed over is 部分點交`() {
+        val r = determineHandover(
+            "如備註或使用情形欄所示",
+            "拍定後僅建物點交，但如有其他依法不能點交之情事，本院得不點交，其餘部分不點交。"
+        )
+        assertEquals("部分點交", r.handover)
+    }
+
+    // ---- 拍賣持分：說法講哪一種就只涵蓋哪一種 ----
+
+    private fun shareTargetsOf(text: String) = shareSaleTargets(findShareSaleStatements(text))
+    private val land = LandLocation("1", "臺北市", "中正區", "", "", "4", rightScope = "400分之4")
+    private val building = BuildingInfo("1", "392", "", rightScope = "100分之4")
+
+    @Test
+    fun `持分 - 拍賣建物所有權之應有部分 covers buildings only, not land`() {
+        // 114-台北市中正區公寓一樓：土地 400分之4 不是持分拍賣
+        val t = shareTargetsOf("本件係拍賣建物所有權之應有部分，故拍定後不點交，建物共有人有優先承買權。")
+        assert(t.coversBuilding(building))
+        assert(!t.coversLand(land))
+    }
+
+    @Test
+    fun `持分 - 不動產之應有部分 covers both, and a whole-scope row is never a share`() {
+        val t = shareTargetsOf("本件係拍賣不動產之應有部分。")
+        assert(t.coversBuilding(building))
+        assert(t.coversLand(land))
+        assert(!t.coversBuilding(building.copy(rightScope = "全部")))
+    }
+
+    // ---- 建物型態 ----
+
+    @Test
+    fun `建物型態 - 電梯樓梯間 in the area column is not an elevator building`() {
+        // 115-38240 清水區 556 建號：兩層樓透天，面積欄有「電梯樓梯間」
+        val block = """
+            1 556 臺中市清水區武 住 商 一層: 48.90 全部 1,588,000元 477,000元
+            08-20地號 強 磚 騎樓: 15.12
+            -------------- 造 、 2 電梯樓梯間: 6.14
+            臺中市清水區秀 層樓 合計: 136.82
+        """.trimIndent()
+        assertEquals("house" to "floors<=5:multi-floor", determineBuildingTypeWithRule(2, "1~2", block))
+    }
+
+    @Test
+    fun `建物型態 - 電梯 written as the building's description still counts`() {
+        assertEquals("elevator" to "keyword:電梯", determineBuildingTypeWithRule(5, "3", "鋼筋混凝土造 電梯大樓 三層: 80.12"))
+        assertEquals("elevator" to "keyword:華廈", determineBuildingTypeWithRule(4, "2", "住家用 華廈 二層: 70.00"))
+    }
+
+    // ---- regression-test matcher itself ----
+
+    @Test
+    fun `matchSubset checks only the keys in the expected file`() {
+        val actual = kotlinx.serialization.json.Json.parseToJsonElement("""{"a":1,"b":[{"x":102.40,"y":2}],"c":"z"}""")
+        val ok = mutableListOf<String>()
+        RegressionTest.matchSubset(kotlinx.serialization.json.Json.parseToJsonElement("""{"b":[{"x":102.4}]}"""), actual, "", ok)
+        assertEquals(emptyList<String>(), ok)
+        val bad = mutableListOf<String>()
+        RegressionTest.matchSubset(kotlinx.serialization.json.Json.parseToJsonElement("""{"a":2,"b":[]}"""), actual, "", bad)
+        assertEquals(listOf("a: expected 2, was 1", "b: expected 0 items, was 1"), bad)
+    }
+}

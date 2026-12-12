@@ -1,0 +1,107 @@
+{
+  "caseNumber": "114年司執字165153號",
+  "owner": "楊瑞絲",
+  "biddingDateTime": "115/11/12 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "未",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "楊瑞絲",
+      "deposit": 4500000,
+      "minimalPriceTotal": 22490000,
+      "landBuildingPriceSum": 22490000,
+      "buildingAreaSqm": 105.78,
+      "buildingAreaPing": 32.0,
+      "floorAreaSqm": 95.73,
+      "floorAreaPing": 28.96,
+      "balconySqm": 10.05,
+      "balconyPing": 3.04,
+      "pricePerPing": 702812.5,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "本件建物及增建部分均由第三人占有使用中，故拍定後不點交。"
+      ],
+      "usage": "一、本院至拍賣標的查封時，由第三人應門，並稱係基於使用借貸關係居住使用，債務人並未\n居住此處。經檢視陽台旁之小房間與陽台相通，部分為增建，僅能由陽台出入該房間；五樓頂\n為頂樓加蓋，共有兩間房間，現係第三人居住，水電係連接五樓，且五、五樓頂間無內梯連\n接，僅能透過外梯上頂樓增建。本件建物及增建部分均由第三人占有使用中，故拍定後不點\n交。\n二、依新北市新店地政事務所114年9月26日新北店地登字第1146113709號函，本件拍賣土地555\n地號、556地號為同段844建號建物之建築基地，需併同移轉。土地使用分區為第四種住宅區。\n三、4126建號建物係844建號之增建物，因未辦理建築物所有權第一次登記，拍定後無法逕持不\n動產權利移轉證書辦理所有權移轉登記；另依新北市政府違章建築拆除大隊115年2月4日新北拆\n認二字第1152204392號函覆，如經核屬違章建築者，爰依建築法、違章建築處理辦法及本市違\n章建築處理原則等建管法令予以處理，拍定人應自行負擔被拆除危險，不得異議，請應買人注\n意。面積以新北市新店地政事務所115年1月26日新北店地登字第1156021411號函檢送之建物測\n量成果圖為準，當事人及拍定人均不得以面積不符請求增減價金。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產4宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：22,490,000元，以總價最高者得標。\n三、保證金新台幣：4,500,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "555",
+          "scope": "96萬分之462",
+          "minimalPrice": 6360000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "556",
+          "scope": "37萬分之462",
+          "minimalPrice": 9620000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "844",
+          "scope": "全部",
+          "minimalPrice": 5320000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 95.73,
+          "floorAreaPing": 28.96,
+          "balconySqm": 10.05,
+          "balconyPing": 3.04,
+          "wholeAreaSqm": 105.78,
+          "wholeAreaPing": 32.0,
+          "areaSqm": 105.78,
+          "areaPing": 32.0,
+          "unregistered": false
+        },
+        {
+          "buNumber": "4126",
+          "scope": "全部",
+          "minimalPrice": 1190000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 92.82,
+          "floorAreaPing": 28.08,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 92.82,
+          "wholeAreaPing": 28.08,
+          "areaSqm": 92.82,
+          "areaPing": 28.08,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "5",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

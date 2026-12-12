@@ -1,0 +1,78 @@
+{
+  "caseNumber": "107年司執字133816號",
+  "biddingDateTime": "115/09/10 14:30",
+  "section": "順",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "deposit": 3650000,
+      "minimalPriceTotal": 18220000,
+      "buildingAreaSqm": 97.88,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "1120",
+          "scope": "10000分之634",
+          "minimalPrice": 15740000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1787",
+          "scope": "全部",
+          "minimalPrice": 860000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 48.94,
+          "unregistered": false
+        },
+        {
+          "buNumber": "1795",
+          "scope": "全部",
+          "minimalPrice": 860000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 48.94,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2596",
+          "scope": "全部",
+          "minimalPrice": 380000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 23.08,
+          "unregistered": true
+        },
+        {
+          "buNumber": "2597",
+          "scope": "全部",
+          "minimalPrice": 380000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 23.08,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

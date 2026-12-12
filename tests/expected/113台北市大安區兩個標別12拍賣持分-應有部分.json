@@ -1,0 +1,101 @@
+{
+  "caseNumber": "113年司執字296423號",
+  "biddingDateTime": "115/10/28 09:30",
+  "section": "知",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "deposit": 9870000,
+      "minimalPriceTotal": 49360000,
+      "buildingAreaSqm": 101.69,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "347",
+          "scope": "10000分之68",
+          "minimalPrice": 45520000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3203",
+          "scope": "40分之33",
+          "minimalPrice": 3660000,
+          "shareSale": true,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 101.69,
+          "unregistered": false
+        },
+        {
+          "buNumber": "4876",
+          "scope": "40分之33",
+          "minimalPrice": 180000,
+          "shareSale": true,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 12.32,
+          "unregistered": true
+        }
+      ]
+    },
+    {
+      "batchNumber": "2",
+      "deposit": 10930000,
+      "minimalPriceTotal": 54660000,
+      "buildingAreaSqm": 98.61,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "347",
+          "scope": "10000分之76",
+          "minimalPrice": 50940000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3204",
+          "scope": "20分之16",
+          "minimalPrice": 3550000,
+          "shareSale": true,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 98.61,
+          "unregistered": false
+        },
+        {
+          "buNumber": "4875",
+          "scope": "20分之16",
+          "minimalPrice": 170000,
+          "shareSale": true,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 11.94,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

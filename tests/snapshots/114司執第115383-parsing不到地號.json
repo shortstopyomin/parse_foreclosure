@@ -1,0 +1,100 @@
+{
+  "caseNumber": "114年司執字115383號",
+  "owner": "李秀麗",
+  "biddingDateTime": "115/11/25 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "木",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "李秀麗",
+      "deposit": 4990000,
+      "minimalPriceTotal": 24920000,
+      "landBuildingPriceSum": 24920000,
+      "buildingAreaSqm": 125.0,
+      "buildingAreaPing": 37.81,
+      "floorAreaSqm": 115.0,
+      "floorAreaPing": 34.79,
+      "balconySqm": 10.0,
+      "balconyPing": 3.03,
+      "pricePerPing": 659084.9,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "114年9月9日現場履勘測量時，債務人在場，房屋隔成2間，並由債務人居住使用，約一個月來使用一次，屋內並無相通，各自有獨立的出入口，一戶需從後門至後巷才能進入，一戶需從前門出入口出入，故拍定後依現況點交。"
+      ],
+      "usage": "一、741建號建物114年7月18日現場查封時，經按門鈴無人回應；114年9月9日現場履勘\n測量時，債務人在場，房屋隔成2間，並由債務人居住使用，約一個月來使用一次，屋內\n並無相通，各自有獨立的出入口，一戶需從後門至後巷才能進入，一戶需從前門出入口\n出入，故拍定後依現況點交。\n二、2618建號建物為靠近電梯那戶的角落增建，作為客房使用，因未辦理建築物所有權\n第一次登記，拍定後無法逕持不動產權利移轉證書辦理所有權移轉登記，且經台北市建\n築管理工程處列為水平增建違章建築，為新違章建築，限期強制拆除，拍定人應自行負\n擔被拆除危險，不得異議，請應買人注意。\n三、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，\n亦非屬列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關\n鑑定及偵測始能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，\n請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：24,920,000元，以總價最高者得標。\n三、保證金新台幣：4,990,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "61-6",
+          "scope": "10000分之335",
+          "minimalPrice": 23280000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "741",
+          "scope": "全部",
+          "minimalPrice": 1620000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 115.0,
+          "floorAreaPing": 34.79,
+          "balconySqm": 10.0,
+          "balconyPing": 3.03,
+          "wholeAreaSqm": 125.0,
+          "wholeAreaPing": 37.81,
+          "areaSqm": 125.0,
+          "areaPing": 37.81,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2618",
+          "scope": "全部",
+          "minimalPrice": 20000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 7,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 2.66,
+          "floorAreaPing": 0.8,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 2.66,
+          "wholeAreaPing": 0.8,
+          "areaSqm": 2.66,
+          "areaPing": 0.8,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 7,
+        "locatedFloor": "1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

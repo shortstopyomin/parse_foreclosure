@@ -1,0 +1,101 @@
+{
+  "caseNumber": "114年司執字117264號",
+  "owner": "陳永龍",
+  "biddingDateTime": "115/09/15 09:30",
+  "openingPlace": "臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）",
+  "section": "竹",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "owner": "陳永龍",
+      "deposit": 4820000,
+      "minimalPriceTotal": 24089000,
+      "landBuildingPriceSum": 24089000,
+      "buildingAreaSqm": 127.63,
+      "buildingAreaPing": 38.61,
+      "floorAreaSqm": 127.63,
+      "floorAreaPing": 38.61,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 623905.7,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "四、1285建號拍定後點交；",
+        "4598建號若未經建築主管機關拆除者，拍定後點交。"
+      ],
+      "usage": "一、民國114年10月28日現場執行時，債務人弟弟在場稱為債務人及其家人自住。846地號使用\n分區為住宅區。惟現在實際情形及使用限制（例如：公用地役關係、政府機關價購、徵收、法\n定空地）如何，請應買人自行查明注意。\n二、4598建號為未辦保存登記建物，與主建物內部相通，拍定後無法以權利移轉證書辦理建物\n登記。此部分是否為違建，請應買人自行查明注意。若經建築主管機關認定為違章建築者，拍\n定人應承擔遭拆除之風險，請應買人特別注意！\n三、債權人、在場人、鑑定人均未表示建物有海砂屋、輻射屋、地震受創、嚴重漏水、火災受\n損、非自然死亡之情事。惟實際情形如何，請應買人自行查明注意。若有上述情事，請儘速向\n本院陳報。\n四、1285建號拍定後點交；4598建號若未經建築主管機關拆除者，拍定後點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：24,089,000元，以總價最高者得標。\n三、保證金新台幣：4,820,000元。\n四、抵押權登記拍定後塗銷。\n五、應買人應自行查明債務人有無積欠公寓大廈之管理費，並注意有無民法第826條之1第3項規\n定之適用。\n六、本件如債務人未事先指定開標順序時，即按各標順序依序開標，如拍賣所得之價金已足敷\n清償執行費用、土地增值稅及本件債權額時，其餘各標即不予拍定，縱使拍定，亦得撤銷。債\n務人於開標前到場時，得當場指定各標開標之順序。",
+      "landParcels": [
+        {
+          "diNumber": "846",
+          "scope": "5分之1",
+          "minimalPrice": 19455500,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1285",
+          "scope": "全部",
+          "minimalPrice": 2166500,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 127.63,
+          "floorAreaPing": 38.61,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 127.63,
+          "wholeAreaPing": 38.61,
+          "areaSqm": 127.63,
+          "areaPing": 38.61,
+          "unregistered": false
+        },
+        {
+          "buNumber": "4598",
+          "scope": "全部",
+          "minimalPrice": 2467000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5樓頂未登記",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 81.55,
+          "floorAreaPing": 24.67,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 81.55,
+          "wholeAreaPing": 24.67,
+          "areaSqm": 81.55,
+          "areaPing": 24.67,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "5",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

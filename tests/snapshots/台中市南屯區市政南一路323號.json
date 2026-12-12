@@ -1,0 +1,86 @@
+{
+  "caseNumber": "115年司執字125891號",
+  "owner": "蕭宇筌",
+  "biddingDateTime": "115/10/29 13:30",
+  "openingPlace": "臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）",
+  "section": "果",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "蕭宇筌",
+      "deposit": 12828000,
+      "minimalPriceTotal": 42760000,
+      "landBuildingPriceSum": 42760000,
+      "buildingAreaSqm": 96.22,
+      "buildingAreaPing": 29.11,
+      "floorAreaSqm": 86.97,
+      "floorAreaPing": 26.31,
+      "balconySqm": 9.25,
+      "balconyPing": 2.8,
+      "pricePerPing": 1468911.0,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "不點交",
+      "handoverEvidence": [
+        "四、本件拍賣建物據社區保全人員表示裝修中，應買人請自行查明注意，拍定後依現況點交，共有部分及停車位則均不點交。"
+      ],
+      "usage": "如備註欄所示",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：42,760,000元，以總價最高者得標。\n三、保證金新台幣：12,828,000元。\n四、本件拍賣建物據社區保全人員表示裝修中，應買人請自行查明注意，拍定後依現況點交，\n共有部分及停車位則均不點交。\n五、抵押權於拍定後塗銷。\n六、建物有無積欠管理費用、有無停車位及其使用權，因欠缺公示資料，應買人請自行查明，\n如有爭議，須由拍定人自理。\n七、本件拍賣不動產之刑事禁止處分登記（依本院115年度聲扣字第12號刑事裁定辦理扣押）於\n拍定後本處不通知地政機關塗銷，本處將依最高法院107年度台抗字第445號裁定意旨，函請本\n件為扣押之機關、刑事案件繫屬之檢察署或法院通知地政機關塗銷禁止處分登記，惟上開機關\n是否發函通知地政機關塗銷禁止處分登記，須由刑事案件繫屬之法院決定，請應買人注意。",
+      "landParcels": [
+        {
+          "diNumber": "18",
+          "scope": "100000分之1209",
+          "minimalPrice": 23150000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "9",
+          "scope": "100000分之1209",
+          "minimalPrice": 3960000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "83",
+          "scope": "全部",
+          "minimalPrice": 15650000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 22,
+          "locatedFloor": "16",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 86.97,
+          "floorAreaPing": 26.31,
+          "balconySqm": 9.25,
+          "balconyPing": 2.8,
+          "wholeAreaSqm": 96.22,
+          "wholeAreaPing": 29.11,
+          "areaSqm": 96.22,
+          "areaPing": 29.11,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 22,
+        "locatedFloor": "16",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

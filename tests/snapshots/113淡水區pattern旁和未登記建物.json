@@ -1,0 +1,128 @@
+{
+  "caseNumber": "113年司執字106540號",
+  "owner": "葉俊宏即葉振成之繼承人，葉俊男即葉振成之繼承人、葉振祥、葉振昌、葉俊宏即葉振成之繼承人、葉俊男即葉振成之繼承人",
+  "biddingDateTime": "115/11/16 14:30",
+  "openingPlace": "臺灣士林地方法院民事執行處投標室（地址：臺北市內湖區民權東路6段91號1樓）",
+  "section": "慎",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "葉俊宏即葉振成之繼承人，葉俊男即葉振成之繼承人、葉振祥、葉振昌、葉俊宏即葉振成之繼承人、葉俊男即葉振成之繼承人",
+      "deposit": 5420000,
+      "minimalPriceTotal": 27100000,
+      "landBuildingPriceSum": 27100000,
+      "buildingAreaSqm": 560.07,
+      "buildingAreaPing": 169.42,
+      "floorAreaSqm": 504.24,
+      "floorAreaPing": 152.53,
+      "balconySqm": 55.83,
+      "balconyPing": 16.89,
+      "pricePerPing": 159957.5,
+      "handover": "部分點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、239建號一層及二層拍定後不點交，1291地號建物占用部分不點交，其餘不動產拍定後按現況點交。"
+      ],
+      "usage": "一、239建號一層及二層拍定後不點交，1291地號建物占用部分不點交，其餘不動產拍定後按現\n況點交。\n二、民國114年3月12日現場查封239建號、264建號，及114年4月16日現場執行265建號勘測時，\n第三人張○婷即債務人葉俊宏配偶及債務人奶奶在場稱239建號一層出租予建設公司作員工宿\n舍，二層出租予普照寺尼姑，三層未出租，目前為空屋，無人使用；265建號位於主建物即239\n建號1樓後方，做為廚房使用，與主建物內部相通，無獨立出入口；264建號為獨立建築物，係\n債務人葉俊宏做營業使用，堆放園藝之物品，經入內檢視，現場堆放機具及泥土。114年7月23\n日現場查封1293地號時，據地政人員指出土地位於新北市淡水區公埔子30之3號建物東南方，上\n有貨櫃及機具占用，部分為雜木林，部分為池塘。上開貨櫃及機具非本件拍賣範圍，其所有權\n人及占用土地之權源均不明。惟現在實際情形如何，仍請應買人自行查明注意。\n三、264建號、265建號係未登記建物，依新北市政府違章建築拆除大隊114年4月1日新北拆認一\n字第1143251945號及114年7月30日新北拆認一字第1143268248號函示，264建號建物及265建號\n建物於列管系統內已有違章建築認定紀錄，應列入分類分期處理。惟經查認影響公共安全，或\n經發現屬新建造之違章建築，或被列入專案處理者，將限期拆除。拆除風險請應買人自行注\n意，本件拍賣係以建物現況拍賣，當事人及拍定人均不得以面積不符，請求增減價金，拍定後\n無法以權利移轉證書辦理建物登記。\n四、據新北市淡水地政事務所於114年7月28日函示，239建號建物領有83淡使字第736號使用執\n照（82淡建字第1918號建造執照），1291地號及1293地號為上開執照之建築基地，應與239建號\n併同移轉，請應買人留意。\n五、239建號建物係農舍，投標人資格應符合無自用農舍條件（應提出⑴稅捐稽徵單位開具投標\n人之房屋財產歸戶查詢清單、⑵投標人房屋財產歸戶查詢清單之所有房屋使用執照影本、⑶投\n標人出具之「投標時名下絕無合法申請領有建築使用執照之農舍」切結書等文件附於投標書\n內）。\n六、1291地號、1293地號係農業發展條例第3條第11款所指之耕地，查無三七五租約，私法人除\n符合該條例第33條但書之規定外，不得應買或承受。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、以上不動產採分別標價，合併拍賣方式拍賣，請投標人分別出價，以總價最高者得標。\n二、1291地號、1293地號、239建號抵押權登記拍定後塗銷。\n三、拍賣最低價額合計新台幣：27,100,000元，以總價最高者得標。\n四、保證金新台幣：5,420,000元。\n五、拍賣日期：中華民國115年11月16日第3次拍賣（下午2時30分開始投標，3時開標）。",
+      "landParcels": [
+        {
+          "diNumber": "1291",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 5750000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "1293",
+          "scope": "全部",
+          "minimalPrice": 14640000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "239",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 4580000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 3,
+          "locatedFloor": "1~3",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 504.24,
+          "floorAreaPing": 152.53,
+          "balconySqm": 55.83,
+          "balconyPing": 16.89,
+          "wholeAreaSqm": 560.07,
+          "wholeAreaPing": 169.42,
+          "areaSqm": 560.07,
+          "areaPing": 169.42,
+          "unregistered": false
+        },
+        {
+          "buNumber": "264",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 2090000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 401.59,
+          "floorAreaPing": 121.48,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 401.59,
+          "wholeAreaPing": 121.48,
+          "areaSqm": 401.59,
+          "areaPing": 121.48,
+          "unregistered": true
+        },
+        {
+          "buNumber": "265",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 40000,
+          "sortOrder": 2,
+          "shareSale": false,
+          "totalFloors": 1,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 26.16,
+          "floorAreaPing": 7.91,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 26.16,
+          "wholeAreaPing": 7.91,
+          "areaSqm": 26.16,
+          "areaPing": 7.91,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 3,
+        "locatedFloor": "1~3",
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

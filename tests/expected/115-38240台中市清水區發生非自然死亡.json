@@ -1,0 +1,66 @@
+{
+  "caseNumber": "115年司執字038240號",
+  "biddingDateTime": "115/10/13 13:30",
+  "section": "蘭",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 1535000,
+      "minimalPriceTotal": 5114000,
+      "buildingAreaSqm": 136.82,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": true,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "1107-5",
+          "scope": "全部",
+          "minimalPrice": 556000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "1107-26",
+          "scope": "全部",
+          "minimalPrice": 964000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "1108-20",
+          "scope": "全部",
+          "minimalPrice": 796000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "556",
+          "scope": "全部",
+          "minimalPrice": 1588000,
+          "shareSale": false,
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 136.82,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2500",
+          "scope": "全部",
+          "minimalPrice": 1210000,
+          "shareSale": false,
+          "totalFloors": 2,
+          "locatedFloor": "1~3",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 104.24,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

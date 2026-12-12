@@ -1,0 +1,98 @@
+   📁 案號 Case Number: 115年司執字038240號
+   👤 財產所有人 Owner: 鄭瑋仁地政士即楊正如之遺產管理人
+   ⏰ 投標日時間 Bidding Date & Time: 115/10/13 13:30
+   📍 開標地點 Opening Place: 臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）
+   🗂️ 股別: "蘭" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 1,535,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 5,114,000元 ✅ (土地+建物 Land+Building = 5,114,000元)
+  │ 📋 點交情形 Handover: 點交
+  │    五、據查封筆錄及清水分局函文記載，本件拍賣建物曾於112年12月10日發生非自然死亡事件(債務人楊正如自殺於內)即俗稱之「凶宅」，自斯時起即無人居住，僅有債務人之家屬偶爾會出入拿取物品，投標人應自行考量上情審慎投標，本件拍定後點交之。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 是 Yes
+  │    五、據查封筆錄及清水分局函文記載，本件拍賣建物曾於112年12月10日發生非自然死亡事件(債務人楊正如自殺於內)即俗稱之「凶宅」，自斯時起即無人居住，僅有債務人之家屬偶爾會出入拿取物品，投標人應自行考量上情審慎投標，本件拍定後點交之。
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 41.39 坪 (136.82 平方公尺)
+  │    樓層面積合計 Floor Area: 41.39 坪 (136.82 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 123,556.4 元/坪
+  │
+  │ 🎯 土地 Land (共 3 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           清水區
+  │   📍 段別 Section:                武秀段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1107-5 地號 (Land No. 1107-5)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 556,000元
+  │   🏢 對應建號 Building Number:   556 建號 (Building No. 556), 2500 建號 (Building No. 2500)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           清水區
+  │   📍 段別 Section:                武秀段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1107-26 地號 (Land No. 1107-26)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 964,000元
+  │   🏢 對應建號 Building Number:   556 建號 (Building No. 556), 2500 建號 (Building No. 2500)
+  │ 【土地標的 Land Target 3】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           清水區
+  │   📍 段別 Section:                武秀段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1108-20 地號 (Land No. 1108-20)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Land Minimal Price: 796,000元
+  │   🏢 對應建號 Building Number:   556 建號 (Building No. 556), 2500 建號 (Building No. 2500)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       556 建號 (Building No. 556)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
+  │   📍 基地坐落 Base Location:     臺中市清水區武秀段1107-26、1108-20地號
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 建物面積 Building Area:     41.39 坪 (136.82 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    41.39 坪 (136.82 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 1,588,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       2500 建號 (Building No. 2500)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
+  │   📍 基地坐落 Base Location:     臺中市清水區武秀段1107-3、1107-5、1107-26、1108-20地號
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1~3 樓 (Floors 1~3)
+  │   📐 建物面積 Building Area:     31.53 坪 (104.24 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    31.53 坪 (104.24 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 1,210,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   如附註。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產5宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：5,114,000元，以總價最高者得標。
+  │   三、保證金新台幣：1,535,000元。
+  │   四、本件抵押權於拍定後塗銷之。
+  │   五、據查封筆錄及清水分局函文記載，本件拍賣建物曾於112年12月10日發生非自然死亡事件(債務人楊正如自殺
+  │   於內)即俗稱之「凶宅」，自斯時起即無人居住，僅有債務人之家屬偶爾會出入拿取物品，投標人應自行考量
+  │   上情審慎投標，本件拍定後點交之。
+  │   六、本件拍賣三筆土地均含有部分法定空地，有關其使用上之限制，請投標人自行查閱相關法規並審慎投標。
+  │   七、本件暫編第2500建號之建物，係第556建號主建物之增建部分，未辦理建築物所有權第一次登記且無獨立出入
+  │   口，拍定後拍定人不能持本院核發之權利移轉證書辦理所有權移轉登記，當事人及拍定人亦不得以面積不
+  │   符，請求增減價金或撤銷拍定；且該建物部分占用1107-3地號鄰地，若該建物經建築主管機關認定為違章建
+  │   築，或經鄰地所有人訴請拆屋還地，拍定人應自行承擔受拆除之危險，請投標人注意。
+  │   八、至有無海砂屋、輻射屋、地震、火災、嚴重漏水等其他足以影響交易之情事，則未據債權人或鄰里提及，惟
+  │   實際上是否有海砂屋、輻射屋、地震、火災、嚴重漏水等其他足以影響交易之情事，應買人於投標前仍應自
+  │   行查明，審慎投標，以免受損，若拍賣標的有上述足以影響拍賣標的之情事，請關係人儘速檢附相關證明資
+  │   料陳報法院，以供法院即時審酌。另依強制執行法第69條之規定，拍賣物買受人就物之瑕疵本無擔保請求
+  │   權，不得於拍定後據此請求撤銷拍定。
+  └────────────────────────────────────────────────

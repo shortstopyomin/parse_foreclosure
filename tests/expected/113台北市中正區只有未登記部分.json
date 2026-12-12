@@ -1,0 +1,63 @@
+{
+  "caseNumber": "113年司執助字022153號",
+  "biddingDateTime": "116/01/19 09:30",
+  "section": "吉",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "deposit": 64000,
+      "minimalPriceTotal": 320000,
+      "buildingAreaSqm": 103.05,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "1491",
+          "scope": "全部",
+          "minimalPrice": 320000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 103.05,
+          "unregistered": true
+        }
+      ]
+    },
+    {
+      "batchNumber": "2",
+      "deposit": 92000,
+      "minimalPriceTotal": 460000,
+      "buildingAreaSqm": 150.12,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "1492",
+          "scope": "全部",
+          "minimalPrice": 460000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 150.12,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

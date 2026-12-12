@@ -1,0 +1,69 @@
+   📁 案號 Case Number: 114年司執字133508號
+   👤 財產所有人 Owner: 順合資產管理顧問有限公司
+   ⏰ 投標日時間 Bidding Date & Time: 115/08/12 14:30
+   📍 開標地點 Opening Place: 臺灣高雄地方法院民事執行處投標室（地址：高雄市新興區中正三路25號10樓*財稅大樓*）
+   🗂️ 股別: "心" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 1,067,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 5,332,000元 ✅ (土地+建物 Land+Building = 5,332,000元)
+  │ 📋 點交情形 Handover: 點交
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 18.46 坪 (61.02 平方公尺)
+  │    樓層面積合計 Floor Area: 16.30 坪 (53.88 平方公尺)
+  │    陽台/平台 Balcony/Platform: 2.16 坪 (7.14 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 288,840.7 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            高雄市
+  │   📍 鄉鎮市區 District:           小港區
+  │   📍 段別 Section:                厦莊段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            723-2 地號 (Land No. 723-2)
+  │   ⚖️ 權利範圍 Ownership Scope:    10000分之43
+  │   💰 最低拍賣價格 Land Minimal Price: 1,101,000元
+  │   🏢 對應建號 Building Number:   2482 建號 (Building No. 2482), 2535 建號 (Building No. 2535)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       2482 建號 (Building No. 2482)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     高雄市小港區厦莊段723-2地號
+  │   🏢 房屋層數 Total Floors:      15 層 (15 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     18.46 坪 (61.02 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    16.30 坪 (53.88 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 2.16 坪 (7.14 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    1分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 2,816,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       2535 建號 (Building No. 2535)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     高雄市小港區厦莊段723-2地號
+  │   ⚖️ 權利範圍 Ownership Scope:    100000分之249
+  │   💰 最低拍賣價格 Building Minimal Price: 1,415,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   本院於114年11月6日查封時，債務人不在場，據債權人稱由債務人與家人同住，二房二廳二衛
+  │   浴，無停車位，每月應繳管理費約1600元至1700元，有積欠管理費情形；另據債權人具狀陳報
+  │   每月應繳管理費1700元，已積欠三個月，無海砂屋、輻射屋或漏水情形；另據債務人具狀陳報
+  │   由信託財產委託人陳文和居住使用；惟實際使用情形，投標人應自行查明。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：5,332,000元，以總價最高者得標。
+  │   三、保證金新台幣：1,067,000元。（如兩人以上共同投標，日後欲領回保證金時，除有符合司
+  │   法院訂定「地方法院民事執行處撥匯案款參考要點」第4點第1項但書、第2項規定情形外，本國
+  │   人僅以共同受款人之「聯名帳戶」為限，請投標人自行斟酌注意）
+  │   四、設定他項權利情形：拍定後抵押權塗銷。
+  │   五、本件拍賣標的物依強制執行法第113條準用第69條之規定，拍賣物買受人就物之瑕疵無擔保
+  │   請求權。投標人不得於拍定後主張。
+  │   六、請投標人注意查明是否有未繳納之工程受益費、差額地價，於辦理移轉時，應自行處理工
+  │   程受益費、差額地價繳清事宜。
+  │   七、投標日期：中華民國115年8月12日下午2點30分到3點30分（第3次拍賣）
+  └────────────────────────────────────────────────

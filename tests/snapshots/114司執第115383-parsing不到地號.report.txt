@@ -1,0 +1,76 @@
+   📁 案號 Case Number: 114年司執字115383號
+   👤 財產所有人 Owner: 李秀麗
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/25 09:30
+   📍 開標地點 Opening Place: 臺灣臺北地方法院民事執行處投標室
+   🗂️ 股別: "木" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 4,990,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 24,920,000元 ✅ (土地+建物 Land+Building = 24,920,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │    114年9月9日現場履勘測量時，債務人在場，房屋隔成2間，並由債務人居住使用，約一個月來使用一次，屋內並無相通，各自有獨立的出入口，一戶需從後門至後巷才能進入，一戶需從前門出入口出入，故拍定後依現況點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 37.81 坪 (125.00 平方公尺)
+  │    樓層面積合計 Floor Area: 34.79 坪 (115.00 平方公尺)
+  │    陽台/平台 Balcony/Platform: 3.03 坪 (10.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 659,084.9 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           信義區
+  │   📍 段別 Section:                吳興段
+  │   🔹 小段 Subsection:             三小段
+  │   📌 地號 Land Number:            61-6 地號 (Land No. 61-6)
+  │   ⚖️ 權利範圍 Ownership Scope:    10000分之335
+  │   💰 最低拍賣價格 Land Minimal Price: 23,280,000元
+  │   🏢 對應建號 Building Number:   741 建號 (Building No. 741), 2618 建號 (Building No. 2618)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       741 建號 (Building No. 741)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市信義區吳興段三小段61-6地號
+  │   🏢 房屋層數 Total Floors:      7 層 (7 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 建物面積 Building Area:     37.81 坪 (125.00 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    34.79 坪 (115.00 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 3.03 坪 (10.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 1,620,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       2618 建號 (Building No. 2618)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市信義區吳興段6地號
+  │   🏢 房屋層數 Total Floors:      7 層 (7 Stories)
+  │   📐 建物面積 Building Area:     0.80 坪 (2.66 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    0.80 坪 (2.66 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 20,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、741建號建物114年7月18日現場查封時，經按門鈴無人回應；114年9月9日現場履勘
+  │   測量時，債務人在場，房屋隔成2間，並由債務人居住使用，約一個月來使用一次，屋內
+  │   並無相通，各自有獨立的出入口，一戶需從後門至後巷才能進入，一戶需從前門出入口
+  │   出入，故拍定後依現況點交。
+  │   二、2618建號建物為靠近電梯那戶的角落增建，作為客房使用，因未辦理建築物所有權
+  │   第一次登記，拍定後無法逕持不動產權利移轉證書辦理所有權移轉登記，且經台北市建
+  │   築管理工程處列為水平增建違章建築，為新違章建築，限期強制拆除，拍定人應自行負
+  │   擔被拆除危險，不得異議，請應買人注意。
+  │   三、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，
+  │   亦非屬列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關
+  │   鑑定及偵測始能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，
+  │   請應買人注意。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：24,920,000元，以總價最高者得標。
+  │   三、保證金新台幣：4,990,000元。
+  │   四、抵押權拍定後均塗銷。
+  └────────────────────────────────────────────────

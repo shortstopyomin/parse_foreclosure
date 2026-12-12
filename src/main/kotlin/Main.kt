@@ -49,18 +49,22 @@ data class BuildingInfo(
 }
 
 /**
- * 權利範圍換算成比例：「全部」→ 1、「10000分之467」→ 0.0467、「1/2」→ 0.5，「公同共有」與括號不影響；
- * 無法換算 (欄位不完整) 時為 null。
+ * 權利範圍換算成比例：「全部」→ 1、「10000分之467」→ 0.0467、「1/2」→ 0.5、「96萬分之462」→ 462/960000，
+ * 「公同共有」與括號不影響；無法換算 (欄位不完整) 時為 null。權利範圍本身仍保留原字串 (「96萬分之462」)，只有換算比例時才把萬換成數字。
  */
 fun scopeRatio(scope: String): BigDecimal? {
     val s = scope.replace(Regex("""公同共有|[()（）\s]"""), "")
     if (s == "全部") return BigDecimal.ONE
-    val (numerator, denominator) = Regex("""^(\d+)分之(\d+)$""").matchEntire(s)?.let { it.groupValues[2] to it.groupValues[1] }
+    val (numerator, denominator) = Regex("""^(\d+萬?)分之(\d+萬?)$""").matchEntire(s)?.let { it.groupValues[2] to it.groupValues[1] }
         ?: Regex("""^(\d+)/(\d+)$""").matchEntire(s)?.let { it.groupValues[1] to it.groupValues[2] }
         ?: return null
-    val d = denominator.toBigDecimal().takeIf { it.signum() > 0 } ?: return null
-    return numerator.toBigDecimal().divide(d, 10, RoundingMode.HALF_UP)
+    val d = scopeNumber(denominator).takeIf { it.signum() > 0 } ?: return null
+    return scopeNumber(numerator).divide(d, 10, RoundingMode.HALF_UP)
 }
+
+/** 權利範圍裡的數字，「萬」= 10000：「96萬」→ 960000、「462」→ 462。 */
+fun scopeNumber(s: String): BigDecimal =
+    if (s.endsWith("萬")) s.dropLast(1).toBigDecimal().multiply(BigDecimal(10000)) else s.toBigDecimal()
 
 // 定義標別結構：一個標別是投標書上填一張的單位，底下有該標的土地、建物與金額
 data class Batch(
@@ -194,7 +198,10 @@ fun jsonString(s: String?): String = if (s == null) "null" else "\"${jsonEscape(
  *
  * `report` is the same human-readable text console mode prints for this file.
  */
-fun printJson(notice: Notice, report: String) {
+fun printJson(notice: Notice, report: String) = println(noticeJson(notice, report))
+
+/** The `--json` document for one PDF as a string (see [printJson]); the regression tests compare it against snapshots. */
+fun noticeJson(notice: Notice, report: String): String {
     val sb = StringBuilder()
     sb.append("{")
     sb.append("\"caseNumber\":${jsonString(notice.caseNumber.ifBlank { null })},")
@@ -208,7 +215,7 @@ fun printJson(notice: Notice, report: String) {
     sb.append("\"warnings\":[${notice.warnings.joinToString(",") { jsonString(it) }}],")
     sb.append("\"report\":${jsonString(report)}")
     sb.append("}")
-    println(sb.toString())
+    return sb.toString()
 }
 
 /** One 標別 as a JSON object (see [printJson]). */
@@ -459,8 +466,9 @@ fun parseBatch(
 ): Batch {
     val landResults = parseLandLocations(section.text, landCells, section.batchNumber, anyBatch)
     val unregisteredInText = unregisteredBuildingNumbers(extractUsage(section.text) + "\n" + extractRemarks(section.text))
+    // 表格的建號可能帶「暫編」(「暫編449」)，內文寫「暫編449建號建物，係未辦理…」只取得到 449，比對時去掉前綴
     val buildingResults = parseBuildings(section.text, buildingCells)
-        .map { if (it.buildingNumber in unregisteredInText) it.copy(unregistered = true) else it }
+        .map { if (it.buildingNumber.removePrefix("暫編") in unregisteredInText) it.copy(unregistered = true) else it }
     linkBuildingsToLand(landResults, buildingResults)
     val (caseNumber, owner) = extractCaseNumberAndOwner(section.text)
     // 備註是內文，換行可能斷在數字中間 (「新台幣：38,59」接「0,000元」)，接起各行再找
@@ -557,12 +565,12 @@ fun main(args: Array<String>) {
     val pdfFiles = if (fileArgs.isNotEmpty()) {
         fileArgs.map { File(it) }.filter { it.exists() && it.name.lowercase().endsWith(".pdf") }
     } else {
-        val projectDir = File(".")
+        val projectDir = File("tests/fixtures")
         projectDir.listFiles { _, name -> name.lowercase().endsWith(".pdf") }?.sortedBy { it.name } ?: emptyList()
     }
 
     if (pdfFiles.isEmpty()) {
-        println("⚠️ 提示 (Notice)：未找到任何 PDF 檔案 (No PDF files found)。請將拍賣公告 PDF 檔放入專案目錄中。")
+        println("⚠️ 提示 (Notice)：未找到任何 PDF 檔案 (No PDF files found)。請將拍賣公告 PDF 檔放入 tests/fixtures 目錄中。")
         return
     }
 
@@ -915,7 +923,7 @@ fun extractSplitRightScope(lines: List<String>, rowIndex: Int): String {
     val scope = StringBuilder(lastFragment)
     for (i in rowIndex + 1 until minOf(rowIndex + 4, lines.size)) {
         val lastToken = lines[i].trim().split(Regex("""\s+""")).last()
-        if (!lastToken.matches(Regex("""[\d分之公同共有()（）]+"""))) break
+        if (!lastToken.matches(Regex("""[\d萬分之公同共有()（）]+"""))) break
         // 已完整時，數字開頭的片段只有在上一段寫滿欄寬 (「0000分之1」接「9」) 才是接續，否則是別欄的數字
         if (isCompleteRightScope(scope.toString()) && lastToken.first().isDigit() && lastFragment.length < 6) break
         scope.append(lastToken)
@@ -929,11 +937,11 @@ fun extractSplitRightScope(lines: List<String>, rowIndex: Int): String {
  * 或「公同共有」開頭的「公同共有7」「公同共有」，連「公同共有」本身也可能被截斷 (「公同共」「公」)。
  */
 const val RIGHT_SCOPE_HEAD =
-    """(?<![\d.,])(?:公同共有(?:全部|\d+/\d+|\d+(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)?|公同共|公同|公|(?:全部|\d+/\d+|\d+(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)(?:[(（][公同共有]*[)）]?)?)"""
+    """(?<![\d.,])(?:公同共有(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)?|公同共|公同|公|(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)(?:[(（][公同共有]*[)）]?)?)"""
 
-/** 完整的權利範圍：「全部」「1/2」「X分之Y」，可帶「公同共有」前綴或「(公同共有)」後綴。 */
+/** 完整的權利範圍：「全部」「1/2」「X分之Y」(X 可寫成「96萬」)，可帶「公同共有」前綴或「(公同共有)」後綴。 */
 fun isCompleteRightScope(scope: String): Boolean =
-    scope.matches(Regex("""(?:公同共有)?(?:全部|\d+/\d+|\d+分之\d+)(?:[(（]公同共有[)）])?"""))
+    scope.matches(Regex("""(?:公同共有)?(?:全部|\d+/\d+|\d+萬?分之\d+)(?:[(（]公同共有[)）])?"""))
 
 // 提取最低拍賣價格 (如：717,000元, 3,072,000元, 8,300,000元)
 fun extractMinimalPrice(text: String): String {
@@ -1658,6 +1666,9 @@ fun extractFloorInfo(blockText: String): Pair<Int?, String> {
 fun determineBuildingType(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): String =
     determineBuildingTypeWithRule(totalFloors, locatedFloor, blockText, primaryType).first
 
+/** 建物面積欄的一個項目：「一層: 48.90」「電梯樓梯間: 6.14」「合計: 136.82」(名稱、冒號、面積)。 */
+val AREA_ITEM = Regex("""[^\s:：]+\s*[:：]\s*\d+(?:\.\d+)?""")
+
 /** Same decision as [determineBuildingType], plus the name of the rule that made it. */
 fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): Pair<String, String> {
     // 備考常寫「含共同使用部分1772建號」，那是本建物附帶的公設，只有備考之前的建物列本身寫共同使用部分才是公設建號
@@ -1671,10 +1682,12 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
     val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*:""").findAll(blockText).toList()
     val distinctAreaFloors = areaFloorMatches.size
 
-    // 規則 1: 關鍵字明確標註
-    listOf("透天", "別墅").firstOrNull { blockText.contains(it) }?.let { return Pair("house", "keyword:$it") }
-    listOf("電梯", "華廈", "大廈").firstOrNull { blockText.contains(it) }?.let { return Pair("elevator", "keyword:$it") }
-    if (blockText.contains("公寓")) {
+    // 規則 1: 關鍵字明確標註。面積欄的項目 (「電梯樓梯間: 6.14」「騎樓: 15.12」) 是空間的用途，不是建物型態，
+    // 不看它：兩層樓透天的「電梯樓梯間」不代表是電梯大樓 (115-38240 清水區 556 建號)
+    val typeText = blockText.replace(AREA_ITEM, "")
+    listOf("透天", "別墅").firstOrNull { typeText.contains(it) }?.let { return Pair("house", "keyword:$it") }
+    listOf("電梯", "華廈", "大廈").firstOrNull { typeText.contains(it) }?.let { return Pair("elevator", "keyword:$it") }
+    if (typeText.contains("公寓")) {
         return Pair("walk-up", "keyword:公寓")
     }
 

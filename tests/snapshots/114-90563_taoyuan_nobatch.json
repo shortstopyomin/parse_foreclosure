@@ -1,0 +1,108 @@
+{
+  "caseNumber": "114年司執字090563號",
+  "owner": "賴士豪",
+  "biddingDateTime": "115/08/25 10:30",
+  "openingPlace": "臺灣桃園地方法院民事執行處投標室（地址：桃園市桃園區正光路888號）",
+  "section": "同",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "賴士豪",
+      "deposit": 3564000,
+      "minimalPriceTotal": 17820000,
+      "landBuildingPriceSum": 17820000,
+      "buildingAreaSqm": 213.34,
+      "buildingAreaPing": 64.54,
+      "floorAreaSqm": 201.48,
+      "floorAreaPing": 60.95,
+      "balconySqm": 11.86,
+      "balconyPing": 3.59,
+      "pricePerPing": 276107.8,
+      "handover": "部分點交",
+      "handoverField": "部分點交、部分不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "二、建物：拍定後依現況點交，土地：609-8地號土地為坐落基地不點交；",
+        "609-12地號土地僅拍賣債務人應有部分，拍定後不點交。"
+      ],
+      "usage": "一、本件於114年9月4日經地政人員指界，增建部分為一樓後方及頂樓雨棚。債務人在場稱建物\n係其及家人居住使用中，無出租他人，漏水已修繕。609-12地號土地為建物前社區中庭的一部\n分。另依鑑定報告所載，部分地磚膨起變形、部分壁面有滲水現象。\n二、建物：拍定後依現況點交，土地：609-8地號土地為坐落基地不點交；609-12地號土地僅拍\n賣債務人應有部分，拍定後不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "609-12地號土地僅拍賣債務人應有部分，拍定後不點交。",
+      "remarks": "一、上開不動產4宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：17,820,000元，以總價最高者得標。\n三、保證金新台幣：3,564,000元。\n四、本件標的均有抵押權設定，拍定後塗銷。\n五、本件土地使用分區為高速公路中壢及內壢交流道附近特定區計畫(民國68年6月2日)農業\n區，請應買人參考，如有相關使用限制，請逕向主管機關洽詢。又都市計畫如有變更，仍以主\n管機關最新公告為準，請應買人自行查明。\n六、第515建號建物係未辦保存登記之增建物，拍定人無法持本院核發之權利移轉證書辦理所有\n權登記，且應負被拆除之風險，請應買人注意，又本件拍賣以建物現況拍賣，當事人及拍定人\n均不得以面積不符，請求增減價金。\n七、本院已將所知足以影響交易之特殊情事（如海砂屋、輻射屋、地震受創、火災受損、嚴重\n漏水、建物內有非自然死亡事件等）於使用情形欄載明，惟縱無記載，亦非保證絕無上情，此\n部分請投標人斟酌注意，投標人應自行查明有無該等情事併審慎考量後再行應買，拍定後不得\n以此為由聲請減少價金或撤銷拍定。債務人及鑑定報告所述內容本院不做實體認定，僅供應買\n人參考。\n八、本件標的物原所有權人或使用人如有積欠工程受益費及水電、瓦斯費或管理費用，應由拍\n定人自行查明後與相關單位洽商解決，不得以此為由事後向本院提出爭執或聲明異議。\n九、刊登之公告內容如與本院公告欄張貼之公告內容不符時，一律以本院公告欄張貼之拍賣公\n告內容為準。",
+      "landParcels": [
+        {
+          "diNumber": "609-8",
+          "scope": "全部",
+          "minimalPrice": 8300000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "609-12",
+          "scope": "18分之3",
+          "minimalPrice": 1800000,
+          "sortOrder": 1,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "288",
+          "scope": "全部",
+          "minimalPrice": 7200000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "1~4",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 201.48,
+          "floorAreaPing": 60.95,
+          "balconySqm": 11.86,
+          "balconyPing": 3.59,
+          "wholeAreaSqm": 213.34,
+          "wholeAreaPing": 64.54,
+          "areaSqm": 213.34,
+          "areaPing": 64.54,
+          "unregistered": false
+        },
+        {
+          "buNumber": "515",
+          "scope": "全部",
+          "minimalPrice": 520000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": "1",
+          "buildingType": "house",
+          "buildingTypeRule": "inherited",
+          "commonArea": false,
+          "floorAreaSqm": 8.15,
+          "floorAreaPing": 2.47,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 8.15,
+          "wholeAreaPing": 2.47,
+          "areaSqm": 8.15,
+          "areaPing": 2.47,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "1~4",
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}
