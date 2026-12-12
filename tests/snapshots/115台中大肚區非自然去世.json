@@ -52,8 +52,8 @@
           "shareSale": true,
           "totalFloors": 2,
           "locatedFloor": "1~2",
-          "buildingType": "elevator",
-          "buildingTypeRule": "keyword:電梯",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
           "commonArea": false,
           "floorAreaSqm": 126.77,
           "floorAreaPing": 38.35,
@@ -90,8 +90,8 @@
       "property": {
         "totalFloors": 2,
         "locatedFloor": "1~2",
-        "buildingType": "elevator",
-        "buildingTypeRule": "keyword:電梯"
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
       },
       "warnings": []
     }

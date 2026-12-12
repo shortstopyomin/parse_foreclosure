@@ -97,6 +97,26 @@ class RulesTest {
         assert(!t.coversBuilding(building.copy(rightScope = "全部")))
     }
 
+    // ---- 建物型態 ----
+
+    @Test
+    fun `建物型態 - 電梯樓梯間 in the area column is not an elevator building`() {
+        // 115-38240 清水區 556 建號：兩層樓透天，面積欄有「電梯樓梯間」
+        val block = """
+            1 556 臺中市清水區武 住 商 一層: 48.90 全部 1,588,000元 477,000元
+            08-20地號 強 磚 騎樓: 15.12
+            -------------- 造 、 2 電梯樓梯間: 6.14
+            臺中市清水區秀 層樓 合計: 136.82
+        """.trimIndent()
+        assertEquals("house" to "floors<=5:multi-floor", determineBuildingTypeWithRule(2, "1~2", block))
+    }
+
+    @Test
+    fun `建物型態 - 電梯 written as the building's description still counts`() {
+        assertEquals("elevator" to "keyword:電梯", determineBuildingTypeWithRule(5, "3", "鋼筋混凝土造 電梯大樓 三層: 80.12"))
+        assertEquals("elevator" to "keyword:華廈", determineBuildingTypeWithRule(4, "2", "住家用 華廈 二層: 70.00"))
+    }
+
     // ---- regression-test matcher itself ----
 
     @Test

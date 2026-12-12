@@ -1661,6 +1661,9 @@ fun extractFloorInfo(blockText: String): Pair<Int?, String> {
 fun determineBuildingType(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): String =
     determineBuildingTypeWithRule(totalFloors, locatedFloor, blockText, primaryType).first
 
+/** 建物面積欄的一個項目：「一層: 48.90」「電梯樓梯間: 6.14」「合計: 136.82」(名稱、冒號、面積)。 */
+val AREA_ITEM = Regex("""[^\s:：]+\s*[:：]\s*\d+(?:\.\d+)?""")
+
 /** Same decision as [determineBuildingType], plus the name of the rule that made it. */
 fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): Pair<String, String> {
     // 備考常寫「含共同使用部分1772建號」，那是本建物附帶的公設，只有備考之前的建物列本身寫共同使用部分才是公設建號
@@ -1674,10 +1677,12 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
     val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*:""").findAll(blockText).toList()
     val distinctAreaFloors = areaFloorMatches.size
 
-    // 規則 1: 關鍵字明確標註
-    listOf("透天", "別墅").firstOrNull { blockText.contains(it) }?.let { return Pair("house", "keyword:$it") }
-    listOf("電梯", "華廈", "大廈").firstOrNull { blockText.contains(it) }?.let { return Pair("elevator", "keyword:$it") }
-    if (blockText.contains("公寓")) {
+    // 規則 1: 關鍵字明確標註。面積欄的項目 (「電梯樓梯間: 6.14」「騎樓: 15.12」) 是空間的用途，不是建物型態，
+    // 不看它：兩層樓透天的「電梯樓梯間」不代表是電梯大樓 (115-38240 清水區 556 建號)
+    val typeText = blockText.replace(AREA_ITEM, "")
+    listOf("透天", "別墅").firstOrNull { typeText.contains(it) }?.let { return Pair("house", "keyword:$it") }
+    listOf("電梯", "華廈", "大廈").firstOrNull { typeText.contains(it) }?.let { return Pair("elevator", "keyword:$it") }
+    if (typeText.contains("公寓")) {
         return Pair("walk-up", "keyword:公寓")
     }
 

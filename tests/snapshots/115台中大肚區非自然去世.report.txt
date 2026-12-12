@@ -36,7 +36,7 @@
   │ 🏢 建物 Building (共 2 筆建物標的)：
   │ 【建物標的 Building Target 1】
   │   🏢 建號 Building Number:       25 建號 (Building No. 25)
-  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     臺中市大肚區追分段1208-14地號
   │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
   │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)

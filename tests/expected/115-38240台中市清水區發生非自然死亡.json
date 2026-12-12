@@ -43,7 +43,7 @@
           "shareSale": false,
           "totalFloors": 2,
           "locatedFloor": "1~2",
-          "buildingType": "elevator",
+          "buildingType": "house",
           "commonArea": false,
           "areaSqm": 136.82,
           "unregistered": false
