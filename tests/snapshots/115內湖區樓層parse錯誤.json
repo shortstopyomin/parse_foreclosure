@@ -1,0 +1,79 @@
+{
+  "caseNumber": "115年司執字031330號",
+  "owner": "江世偉",
+  "biddingDateTime": "115/11/12 14:30",
+  "openingPlace": "臺灣士林地方法院民事執行處投標室（地址：臺北市內湖區民權東路6段91號1樓）",
+  "section": "康",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "江世偉",
+      "deposit": 12520000,
+      "minimalPriceTotal": 62560000,
+      "landBuildingPriceSum": 62560000,
+      "buildingAreaSqm": 157.1,
+      "buildingAreaPing": 47.52,
+      "floorAreaSqm": 135.74,
+      "floorAreaPing": 41.06,
+      "balconySqm": 21.36,
+      "balconyPing": 6.46,
+      "pricePerPing": 1316498.3,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "㈠2505建號拍定後點交。"
+      ],
+      "usage": "㈠2505建號拍定後點交。\n㈡民國115年6月11日現場查封時，據債權人主任委員稱債務人已未居住在此，僅偶爾回來收\n信，管理費已欠繳153,945元。臺北市政府警察局內湖分局115年6月22日函覆為目前無人使\n用，惟現在實際情形如何，仍請應買人自行查明注意。\n㈢投標人應自行查明債務人有無積欠管理費，並注意拍定後民法第826條之1第3項規定之適用問\n題。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、以上不動產採分別標價，合併拍賣方式拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：62,560,000元，以總價最高者得標。\n三、保證金新台幣：12,520,000元。\n四、抵押權登記拍定後塗銷。\n五、投標日期：中華民國115年11月12日第1次拍賣。（下午2時30分開始投標，3時開標。）",
+      "landParcels": [
+        {
+          "diNumber": "246",
+          "scope": "53000分之2288",
+          "minimalPrice": 42490000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "2505",
+          "scope": "全部",
+          "minimalPrice": 20070000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 11,
+          "locatedFloor": "2",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 135.74,
+          "floorAreaPing": 41.06,
+          "balconySqm": 21.36,
+          "balconyPing": 6.46,
+          "wholeAreaSqm": 157.1,
+          "wholeAreaPing": 47.52,
+          "areaSqm": 157.1,
+          "areaPing": 47.52,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 11,
+        "locatedFloor": "2",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

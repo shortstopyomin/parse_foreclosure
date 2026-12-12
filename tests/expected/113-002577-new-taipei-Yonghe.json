@@ -1,0 +1,42 @@
+{
+  "caseNumber": "113年司執助字002577號",
+  "biddingDateTime": "115/09/17 14:30",
+  "section": "正",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 3480000,
+      "minimalPriceTotal": 17360000,
+      "buildingAreaSqm": 102.4,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "650",
+          "scope": "12分之3",
+          "minimalPrice": 16720000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "339",
+          "scope": "1分之1",
+          "minimalPrice": 640000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 102.4,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

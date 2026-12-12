@@ -1,0 +1,47 @@
+{
+  "caseNumber": "114年司執字131969號",
+  "biddingDateTime": "115/09/16 14:30",
+  "section": "正",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 735000,
+      "minimalPriceTotal": 3674000,
+      "buildingAreaSqm": 130.76,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "5283",
+          "scope": "全部",
+          "minimalPrice": 2880000,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "10",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 130.76,
+          "unregistered": false
+        },
+        {
+          "buNumber": "5351",
+          "scope": "100000分之264",
+          "minimalPrice": 794000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": true,
+          "areaSqm": null,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

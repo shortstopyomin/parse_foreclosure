@@ -1,0 +1,87 @@
+   📁 案號 Case Number: 114年司執字165153號
+   👤 財產所有人 Owner: 楊瑞絲
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/12 09:30
+   📍 開標地點 Opening Place: 臺灣臺北地方法院民事執行處投標室
+   🗂️ 股別: "未" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 4,500,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 22,490,000元 ✅ (土地+建物 Land+Building = 22,490,000元)
+  │ 📋 點交情形 Handover: 不點交
+  │    本件建物及增建部分均由第三人占有使用中，故拍定後不點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 32.00 坪 (105.78 平方公尺)
+  │    樓層面積合計 Floor Area: 28.96 坪 (95.73 平方公尺)
+  │    陽台/平台 Balcony/Platform: 3.04 坪 (10.05 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 702,812.5 元/坪
+  │
+  │ 🎯 土地 Land (共 2 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            新北市
+  │   📍 鄉鎮市區 District:           新店區
+  │   📍 段別 Section:                寶元段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            555 地號 (Land No. 555)
+  │   ⚖️ 權利範圍 Ownership Scope:    96萬分之462
+  │   💰 最低拍賣價格 Land Minimal Price: 6,360,000元
+  │   🏢 對應建號 Building Number:   844 建號 (Building No. 844), 4126 建號 (Building No. 4126)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            新北市
+  │   📍 鄉鎮市區 District:           新店區
+  │   📍 段別 Section:                寶元段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            556 地號 (Land No. 556)
+  │   ⚖️ 權利範圍 Ownership Scope:    37萬分之462
+  │   💰 最低拍賣價格 Land Minimal Price: 9,620,000元
+  │   🏢 對應建號 Building Number:   844 建號 (Building No. 844), 4126 建號 (Building No. 4126)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       844 建號 (Building No. 844)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市新店區寶元段555地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     32.00 坪 (105.78 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    28.96 坪 (95.73 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 3.04 坪 (10.05 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 5,320,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       4126 建號 (Building No. 4126)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市新店區寶元段555地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
+  │   📐 建物面積 Building Area:     28.08 坪 (92.82 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    28.08 坪 (92.82 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 1,190,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、本院至拍賣標的查封時，由第三人應門，並稱係基於使用借貸關係居住使用，債務人並未
+  │   居住此處。經檢視陽台旁之小房間與陽台相通，部分為增建，僅能由陽台出入該房間；五樓頂
+  │   為頂樓加蓋，共有兩間房間，現係第三人居住，水電係連接五樓，且五、五樓頂間無內梯連
+  │   接，僅能透過外梯上頂樓增建。本件建物及增建部分均由第三人占有使用中，故拍定後不點
+  │   交。
+  │   二、依新北市新店地政事務所114年9月26日新北店地登字第1146113709號函，本件拍賣土地555
+  │   地號、556地號為同段844建號建物之建築基地，需併同移轉。土地使用分區為第四種住宅區。
+  │   三、4126建號建物係844建號之增建物，因未辦理建築物所有權第一次登記，拍定後無法逕持不
+  │   動產權利移轉證書辦理所有權移轉登記；另依新北市政府違章建築拆除大隊115年2月4日新北拆
+  │   認二字第1152204392號函覆，如經核屬違章建築者，爰依建築法、違章建築處理辦法及本市違
+  │   章建築處理原則等建管法令予以處理，拍定人應自行負擔被拆除危險，不得異議，請應買人注
+  │   意。面積以新北市新店地政事務所115年1月26日新北店地登字第1156021411號函檢送之建物測
+  │   量成果圖為準，當事人及拍定人均不得以面積不符請求增減價金。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產4宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：22,490,000元，以總價最高者得標。
+  │   三、保證金新台幣：4,500,000元。
+  │   四、抵押權拍定後均塗銷。
+  └────────────────────────────────────────────────

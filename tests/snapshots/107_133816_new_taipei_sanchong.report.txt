@@ -1,0 +1,108 @@
+   📁 案號 Case Number: 107年司執字133816號
+   👤 財產所有人 Owner: 陳維正
+   ⏰ 投標日時間 Bidding Date & Time: 115/09/10 14:30
+   📍 開標地點 Opening Place: 臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）
+   🗂️ 股別: "順" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: 甲 ──────────────────────────
+  │ 💵 保證金 Deposit: 3,650,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 18,220,000元 ✅ (土地+建物 Land+Building = 18,220,000元)
+  │ 📋 點交情形 Handover: 點交
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 29.61 坪 (97.88 平方公尺)
+  │    樓層面積合計 Floor Area: 26.93 坪 (89.02 平方公尺)
+  │    陽台/平台 Balcony/Platform: 2.68 坪 (8.86 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 615,332.7 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            新北市
+  │   📍 鄉鎮市區 District:           三重區
+  │   📍 段別 Section:                福德北段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1120 地號 (Land No. 1120)
+  │   ⚖️ 權利範圍 Ownership Scope:    10000分之634
+  │   💰 最低拍賣價格 Land Minimal Price: 15,740,000元
+  │   🏢 對應建號 Building Number:   1787 建號 (Building No. 1787), 1795 建號 (Building No. 1795), 2596 建號 (Building No. 2596), 2597 建號 (Building No. 2597)
+  │
+  │ 🏢 建物 Building (共 4 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       1787 建號 (Building No. 1787)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市三重區福德北段1120地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
+  │   📐 建物面積 Building Area:     14.80 坪 (48.94 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    13.46 坪 (44.51 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 1.34 坪 (4.43 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 860,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       1795 建號 (Building No. 1795)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市三重區福德北段1120地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     3 樓 (3rd Floor)
+  │   📐 建物面積 Building Area:     14.80 坪 (48.94 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    13.46 坪 (44.51 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 1.34 坪 (4.43 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 860,000元
+  │ 【建物標的 Building Target 3】
+  │   🏢 建號 Building Number:       2596 建號 (Building No. 2596)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市三重區福德北段1118、1120地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
+  │   📐 建物面積 Building Area:     6.98 坪 (23.08 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    6.98 坪 (23.08 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 380,000元
+  │ 【建物標的 Building Target 4】
+  │   🏢 建號 Building Number:       2597 建號 (Building No. 2597)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     新北市三重區福德北段1118、1120地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     3 樓 (3rd Floor)
+  │   📐 建物面積 Building Area:     6.98 坪 (23.08 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    6.98 坪 (23.08 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 380,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、1787、1795建號：格局均為三房一廳二衛，有後陽台。
+  │   二、2596、2597建號均為為未辦保存登記建物。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產5宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：18,220,000元，以總價最高者得標。
+  │   三、保證金新台幣：3,650,000元。
+  │   四、2596、2597建號建物，為未辦保存登記建物，屬既存違章建築，拍定人無法持本院核發之
+  │   權利移轉證書辦理所有權登記，應買人需自行承擔將來被拆除之風險及負擔拆除之義務，且日
+  │   後不得因面積不符，主張增減價金或請求撤銷拍賣，請應買人注意。又依據新北市三重區地政
+  │   事務所函示及測量結果，2596號建物其中有7.97平方公尺占用1118地號，2597建號有6.91平方
+  │   公尺佔用1118地號，占用之法律權源不明，上開鄰地非本件查封拍賣範圍，拍定後該占用之法
+  │   律關係由拍定人自理，請應買人注意，本院不代為處理。
+  │   五、本件拍賣之建物，經依形式外觀及通常調查所得是否為輻射屋、海砂屋、地震受創、嚴重
+  │   漏水、火災受損、建物內有非自然死亡或其他足以影響交易之特殊情事等相關資訊，均已於附
+  │   表載明；如有未記載之資訊，仍請投標人自行斟酌查明，且因拍賣物買受人就物之瑕疵無擔保
+  │   請求權，故拍定後均不得以拍賣公告未記載而聲請減少價金或聲請撤銷拍定。
+  │   六、本件標的物原所有權人或使用人如有積欠工程受益費及水電、瓦斯費或管理費用，應由拍
+  │   定人自行查明後與相關單位洽商解決，不得以此為由事後向本院提出爭執或聲明異議。
+  │   七、拍賣之不動產如於查封後經地政機關實施重測，其面積應以重測結果為準，拍定後債權
+  │   人、債務人、拍定人或其他利害關係人均不得以面積增減請求增減價金或聲請撤銷拍賣。
+  │   八、本院業將查詢所得資訊揭露於拍賣公告上，惟鑑於司法資源有限，且都市計劃之劃定或是
+  │   否有辦理徵收及協議價購等事，可能伴隨社會經濟情事而迭有異動，應買人於投標前自應向相
+  │   關主管機關查詢有無使用上或取得上限制之情事，於綜合考量相關風險後再行投標或應買，拍
+  │   定後均不得以此為由聲請減少價金或聲請撤銷拍定。
+  │   九、刊登於新聞紙或網際網路之公告內容如與本院公告欄張貼之公告不符時，一律以本院公告
+  │   欄張貼之拍賣公告內容為準。
+  └────────────────────────────────────────────────

@@ -1,0 +1,86 @@
+{
+  "caseNumber": "111年司執字144264號",
+  "owner": "洪本仁",
+  "biddingDateTime": "115/09/22 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "辰",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "洪本仁",
+      "deposit": 1040000,
+      "minimalPriceTotal": 5200000,
+      "landBuildingPriceSum": 5200000,
+      "buildingAreaSqm": 12.64,
+      "buildingAreaPing": 3.82,
+      "floorAreaSqm": 11.18,
+      "floorAreaPing": 3.38,
+      "balconySqm": 1.46,
+      "balconyPing": 0.44,
+      "pricePerPing": 1361256.5,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "三、本件僅拍賣不動產應有部分，拍定後不點交，建物共有人有優先承買權；"
+      ],
+      "usage": "一、本件拍賣標的據第三人張○香(即債務人之繼母)稱現由其與家人居住使用；302-1地號土地\n位於門牌號碼臺北市中山區長安西路26巷1-1號建物旁之中山北路1段96巷巷道紅線內之土地。\n土地使用分區皆為第三種商業區。\n二、本件拍賣標的經向主管機關查詢有無海砂屋、輻射屋、地震或火災受創及建物內有非自然\n死亡等足以影響交易之特殊情事，經臺北市政府消防局113年11月22日北市消調字第1133053712\n號函覆，自95年迄今無受理旨揭地址火災及救護案件紀錄；經查行政院核能安全委員會網站所\n公告，所有已發現的放射性污染建築物(通稱輻射屋)均為民國71年至73年建造之建物，其使用\n執照核發日期在71年11月至75年1月間，本件建築物完成日期為94年11月9日非屬前揭公告區\n間；經臺北市政府警察局中山分局113年11月25日北市警中分刑字第1133079854號函覆，未發現\n有非自然死亡情事；經臺北市建築管理工程處113年11月21日北市都建使字第1136191571號函\n覆，非該處列管之海砂屋或震損建築物。另債權人債務人若有影響交易之情事，應檢附相關文\n件到院以利發布公告。依強制執行法第69條之規定，拍賣物買受人就物之瑕疵無擔保請求權，\n請應買人自行查明，不得於拍定後主張。\n三、本件僅拍賣不動產應有部分，拍定後不點交，建物共有人有優先承買權；若共有人之一到\n場應買拍得，其餘共有人無優先承買權；如有多數共有人行使優先承買權，則依共有人之應有\n部分比例共同承買之，惟主張優先承買權之共有人，需就其擁有應有部分一併行使，不得僅就\n其中一筆或數筆為之。本件拍賣標的物倘非共有人拍定，須相當時日踐行優先承買之通知，俟\n程序完備後始得核發權利移轉證書，請投標人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "三、本件僅拍賣不動產應有部分，拍定後不點交，建物共有人有優先承買權；",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：5,200,000元，以總價最高者得標。\n三、保證金新台幣：1,040,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "290",
+          "scope": "1000000分之1901",
+          "minimalPrice": 3520000,
+          "sortOrder": 0,
+          "shareSale": true
+        },
+        {
+          "diNumber": "302-1",
+          "scope": "500000分之531",
+          "minimalPrice": 80000,
+          "sortOrder": 1,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1282",
+          "scope": "10分之1",
+          "minimalPrice": 1600000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 14,
+          "locatedFloor": "9",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 111.82,
+          "floorAreaPing": 33.83,
+          "balconySqm": 14.61,
+          "balconyPing": 4.42,
+          "wholeAreaSqm": 126.43,
+          "wholeAreaPing": 38.25,
+          "areaSqm": 12.64,
+          "areaPing": 3.82,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 14,
+        "locatedFloor": "9",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

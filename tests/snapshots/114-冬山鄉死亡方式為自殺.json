@@ -1,0 +1,112 @@
+{
+  "caseNumber": "114年司執字005993號",
+  "owner": "詹連財（即陳怡欣之遺產管理人）",
+  "biddingDateTime": "115/10/21 15:00",
+  "openingPlace": "臺灣宜蘭地方法院民事執行處投標室（地址：宜蘭縣宜蘭市縣政西路1號）",
+  "section": "溫",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "詹連財（即陳怡欣之遺產管理人）",
+      "deposit": 1721000,
+      "minimalPriceTotal": 8605000,
+      "landBuildingPriceSum": 8605000,
+      "buildingAreaSqm": 200.04,
+      "buildingAreaPing": 60.51,
+      "floorAreaSqm": 181.35,
+      "floorAreaPing": 54.86,
+      "balconySqm": 18.69,
+      "balconyPing": 5.65,
+      "pricePerPing": 142207.9,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [],
+      "usage": "一、本件房屋於民國114年4月28日到現場查封時，據鄰人表示該住戶已搬遷，現況為空屋，另\n依臺灣宜蘭地方檢察署112甲宜相字第455號相驗屍體證明書記載，債務人於屋內死亡，死亡方\n式為自殺，另依鑑價報告所載，本件標的經初步調查無海砂屋、輻射屋、地震受創、火災受損\n等情形，惟若有因調查限度難以查明，致與鑑價報告內容所載容有出入者，請應買人逕向相關\n單位洽詢查明，綜合考量相關風險再行投標，不得於拍定後再執前揭事由聲明異議或聲請撤\n拍，併予說明。\n二、本標內暫編449建號建物，係未辦理建築物所有權第一次登記之不動產，拍定後拍定人不能\n持權利移轉證書辦理所有權移轉登記，亦不得以面積不符，請求減少價金，或撤銷拍定；且若\n該建物經建築主管機關認定為違章建築，拍定人應自行承擔受拆除之危險。\n三、本件投標人於投標前請自行向地政事務所等相關機關調閱執行標的不動產之最新公開資\n訊，以資參酌評估。\n四、拍賣之土地如於查封後經地政機關實施重測，其面積應以重測結果為準，拍定後債權人、\n債務人、拍定人或其他關係人均不得以面積增減請求增減價金或聲請撤銷拍賣。",
+      "unnaturalDeath": true,
+      "unnaturalDeathEvidence": "使用情形 一、本件房屋於民國114年4月28日到現場查封時，據鄰人表示該住戶已搬遷，現況為空屋，另依臺灣宜蘭地方檢察署112甲宜相字第455號相驗屍體證明書記載，債務人於屋內死亡，死亡方式為自殺，另依鑑價報告所載，本件標的經初步調查無海砂屋、輻射屋、地震受創、火災受損等情形，惟若有因調查限度難以查明，致與鑑價報告內容所載容有出入者，請應買人逕向相關單位洽詢查明，綜合考量相關風險再行投標，不得於拍定後再執前揭事由聲明異議或聲請撤拍，併予說明。",
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產5宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：8,605,000元，以總價最高者得標。\n三、保證金新台幣：1,721,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "876",
+          "scope": "全部",
+          "minimalPrice": 461000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "885",
+          "scope": "全部",
+          "minimalPrice": 2458000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "886",
+          "scope": "全部",
+          "minimalPrice": 196000,
+          "sortOrder": 2,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "239",
+          "scope": "全部",
+          "minimalPrice": 5064000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 3,
+          "locatedFloor": "1~3",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 181.35,
+          "floorAreaPing": 54.86,
+          "balconySqm": 15.43,
+          "balconyPing": 4.67,
+          "wholeAreaSqm": 196.78,
+          "wholeAreaPing": 59.53,
+          "areaSqm": 196.78,
+          "areaPing": 59.53,
+          "unregistered": false
+        },
+        {
+          "buNumber": "暫編449",
+          "scope": "全部",
+          "minimalPrice": 426000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "house",
+          "buildingTypeRule": "inherited",
+          "commonArea": false,
+          "floorAreaSqm": 0.0,
+          "floorAreaPing": 0.0,
+          "balconySqm": 3.26,
+          "balconyPing": 0.99,
+          "wholeAreaSqm": 3.26,
+          "wholeAreaPing": 0.99,
+          "areaSqm": 3.26,
+          "areaPing": 0.99,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 3,
+        "locatedFloor": "1~3",
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

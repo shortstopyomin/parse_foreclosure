@@ -1,0 +1,100 @@
+{
+  "caseNumber": "113年司執字074248號",
+  "owner": "李亞嵐",
+  "biddingDateTime": "114/11/13 14:30",
+  "openingPlace": "臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）",
+  "section": "宿",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "李亞嵐",
+      "deposit": 1736000,
+      "minimalPriceTotal": 8680000,
+      "landBuildingPriceSum": 8680000,
+      "buildingAreaSqm": 102.51,
+      "buildingAreaPing": 31.01,
+      "floorAreaSqm": 96.33,
+      "floorAreaPing": 29.14,
+      "balconySqm": 6.18,
+      "balconyPing": 1.87,
+      "pricePerPing": 279909.7,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、本件於現場查封及後續測量程序以及函警會同債權人調查使用情形時，據在場人於現場稱，債務人並未居住於此，本件拍賣標的物實為在場人出資購買，當初僅是借名登記給債務人之母，後由債務人繼承登記，故在場人主張其為有權占有，因上開標的均存有使用借貸關係，是本件拍定後不點交。"
+      ],
+      "usage": "一、本件於現場查封及後續測量程序以及函警會同債權人調查使用情形時，據在場人於現場\n稱，債務人並未居住於此，本件拍賣標的物實為在場人出資購買，當初僅是借名登記給債務人\n之母，後由債務人繼承登記，故在場人主張其為有權占有，因上開標的均存有使用借貸關係，\n是本件拍定後不點交。\n二、本件依據在場人自述，本件拍賣標的原有嚴重漏水情形，惟目前已有處理好，其餘依據在\n場人自述及本院函查結果，本件拍賣標的無海砂屋、輻射屋、地震受創、火災受損或非自然死\n亡等情形，惟仍無法排除有此可能，亦非保證絕無上情，應買人應於「應買前」自行向債權\n人、當地鄰里長、鄰居、社區管委會、派出所等相關人士查明，此部分請應買人斟酌注意，審\n慎考量後再行應買，拍定後不得以上開事由向本院聲請減少價金或撤銷拍賣。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：8,680,000元，以總價最高者得標。\n三、保證金新台幣：1,736,000元。\n四、有抵押權設定，抵押權登記拍定後全部塗銷。\n五、本件拍賣標的2596建號建物為水平增建之未辦保存登記建物，依據新北市政府違章建築拆\n除大隊函示，本件未辦保存登記建物屬新違章建築，限期強制拆除，拍定人無法持本院核發之\n權利移轉證書辦理所有權登記，且應買人需自行承擔未來被拆除之風險及負擔拆除之義務，且\n日後不得因面積不符，主張增減價金或請求撤銷拍賣，請應買人注意。\n六、本件標的物原所有權人或使用人如有水電、瓦斯或管理費等費用，應由拍定人自行與相關\n單位洽商解決。又如依不動產登記謄本所示，本件標的須繳清登記費等費用始得核發書狀等情\n事者，則亦請投標人自行注意該項記載。若有積欠完納重劃差額地價、重劃工程費工程受益費\n等始得辦理移轉登記；其所需繳納之數額應向各縣市政府地政局查明。\n七、刊登之公告內容如與本院公告欄張貼之公告內容不符時，一律以本院公告欄張貼之拍賣公\n告內容為準。\n八、投標人應攜帶國民身分證、印章、如委任他人代為投標、應提出委任狀與受任人之身分\n證、印章；投標人為外國人者，應檢具相關文件，依土地法第20條第1項規定，向土地或建物所\n在地市縣政府申請核准得購買該不動產之資格證明，於投標時一併提出。\n九、若有停止、撤回、撤銷、延緩強制執行之事由，而其事由確實發生於本案執行標的拍定日\n或拍定日前，縱已拍定，本院亦得撤銷拍定，無息返還已經繳交之款項，應買人、拍定人、債\n權人、債務人均不得異議，不同意之應買人請勿參與本件標的之應買。",
+      "landParcels": [
+        {
+          "diNumber": "501",
+          "scope": "320分之31",
+          "minimalPrice": 7936000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1652",
+          "scope": "1分之1",
+          "minimalPrice": 616000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 96.33,
+          "floorAreaPing": 29.14,
+          "balconySqm": 6.18,
+          "balconyPing": 1.87,
+          "wholeAreaSqm": 102.51,
+          "wholeAreaPing": 31.01,
+          "areaSqm": 102.51,
+          "areaPing": 31.01,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2596",
+          "scope": "1分之1",
+          "minimalPrice": 128000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": "3",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "inherited",
+          "commonArea": false,
+          "floorAreaSqm": 31.93,
+          "floorAreaPing": 9.66,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 31.93,
+          "wholeAreaPing": 9.66,
+          "areaSqm": 31.93,
+          "areaPing": 9.66,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "3",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

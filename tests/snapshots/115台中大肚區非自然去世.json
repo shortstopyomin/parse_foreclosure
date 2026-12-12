@@ -1,0 +1,100 @@
+{
+  "caseNumber": "115年司執字024004號",
+  "owner": "張益勝",
+  "biddingDateTime": "115/11/04 13:30",
+  "openingPlace": "臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）",
+  "section": "午",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "張益勝",
+      "deposit": 480000,
+      "minimalPriceTotal": 1600000,
+      "landBuildingPriceSum": 1600000,
+      "buildingAreaSqm": 42.26,
+      "buildingAreaPing": 12.78,
+      "floorAreaSqm": 42.26,
+      "floorAreaPing": 12.78,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 125195.6,
+      "handover": "不點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍賣標的單獨行使優先承買權。"
+      ],
+      "usage": "如備註所示。",
+      "unnaturalDeath": true,
+      "unnaturalDeathEvidence": "經警局查訪建物現場，據現住人稱約於民國99年至100年間，曾有親屬在建物二樓房間服藥及燒炭自殺等語，請應買人注意。",
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍賣標的單獨行使優先承買權。",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：1,600,000元，以總價最高者得標。\n三、保證金新台幣：480,000元。\n四、抵押權於拍定後塗銷。\n五、本件建物為債務人親屬居住使用。經警局查訪建物現場，據現住人稱約於民國99年至100年\n間，曾有親屬在建物二樓房間服藥及燒炭自殺等語，請應買人注意。\n六、1208-14地號土地為都市計畫範圍內之第二種住宅區。\n七、487建號建物並未辦理建築物所有權第一次登記，拍定後無法逕持不動產權利移轉證書辦理\n所有權移轉登記，且該建物若經建築主管機關認定係屬違章，拍定人應自行承受拆除之危險。\n八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍\n賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍\n賣標的單獨行使優先承買權。",
+      "landParcels": [
+        {
+          "diNumber": "1208-14",
+          "scope": "3分之1",
+          "minimalPrice": 1416000,
+          "sortOrder": 0,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "25",
+          "scope": "3分之1",
+          "minimalPrice": 136000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "buildingType": "elevator",
+          "buildingTypeRule": "keyword:電梯",
+          "commonArea": false,
+          "floorAreaSqm": 126.77,
+          "floorAreaPing": 38.35,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 126.77,
+          "wholeAreaPing": 38.35,
+          "areaSqm": 42.26,
+          "areaPing": 12.78,
+          "unregistered": false
+        },
+        {
+          "buNumber": "487",
+          "scope": "3分之1",
+          "minimalPrice": 48000,
+          "sortOrder": 1,
+          "shareSale": true,
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 42.93,
+          "floorAreaPing": 12.99,
+          "balconySqm": 1.73,
+          "balconyPing": 0.52,
+          "wholeAreaSqm": 44.66,
+          "wholeAreaPing": 13.51,
+          "areaSqm": 14.89,
+          "areaPing": 4.5,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 2,
+        "locatedFloor": "1~2",
+        "buildingType": "elevator",
+        "buildingTypeRule": "keyword:電梯"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

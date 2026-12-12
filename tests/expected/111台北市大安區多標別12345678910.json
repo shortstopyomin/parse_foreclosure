@@ -1,0 +1,357 @@
+{
+  "caseNumber": "111年司執字016918號",
+  "biddingDateTime": "115/10/12 09:30",
+  "section": "佳",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "deposit": 79000,
+      "minimalPriceTotal": 395000,
+      "buildingAreaSqm": 3.18,
+      "handover": "不點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "181",
+          "scope": "3296160000分之6022562",
+          "minimalPrice": 390000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "2309",
+          "scope": "480000分之1309",
+          "minimalPrice": 5000,
+          "shareSale": true,
+          "totalFloors": 7,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 3.18,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "2",
+      "deposit": 154000,
+      "minimalPriceTotal": 770000,
+      "buildingAreaSqm": 7.86,
+      "handover": "不點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "436",
+          "scope": "480000分之39",
+          "minimalPrice": 20000,
+          "shareSale": true
+        },
+        {
+          "diNumber": "179-1",
+          "scope": "480分之3",
+          "minimalPrice": 60000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1979",
+          "scope": "4800000分之34461",
+          "minimalPrice": 690000,
+          "shareSale": true,
+          "totalFloors": 15,
+          "locatedFloor": "B3",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 7.86,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "3",
+      "deposit": 990000,
+      "minimalPriceTotal": 4930000,
+      "buildingAreaSqm": 40.59,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "449",
+          "scope": "126分之1",
+          "minimalPrice": 4680000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "526",
+          "scope": "6分之1",
+          "minimalPrice": 250000,
+          "shareSale": true,
+          "totalFloors": 5,
+          "locatedFloor": null,
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 40.59,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "4",
+      "deposit": 490000,
+      "minimalPriceTotal": 2430000,
+      "buildingAreaSqm": 2.11,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "551",
+          "scope": "143577312分之1267",
+          "minimalPrice": 1530000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1183",
+          "scope": "6分之1",
+          "minimalPrice": 900000,
+          "shareSale": true,
+          "totalFloors": 10,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 2.11,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "5",
+      "deposit": 520000,
+      "minimalPriceTotal": 2600000,
+      "buildingAreaSqm": 17.03,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "476",
+          "scope": "480000分之42",
+          "minimalPrice": 700000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3929",
+          "scope": "6分之1",
+          "minimalPrice": 1900000,
+          "shareSale": true,
+          "totalFloors": 13,
+          "locatedFloor": "7",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 17.03,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "6",
+      "deposit": 610000,
+      "minimalPriceTotal": 3040000,
+      "buildingAreaSqm": 20.0,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "476",
+          "scope": "480000分之47",
+          "minimalPrice": 800000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3930",
+          "scope": "6分之1",
+          "minimalPrice": 2240000,
+          "shareSale": true,
+          "totalFloors": 13,
+          "locatedFloor": "7",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 20.0,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "7",
+      "deposit": 290000,
+      "minimalPriceTotal": 1406000,
+      "buildingAreaSqm": 7.7,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "911",
+          "scope": "6分之1",
+          "minimalPrice": 1380000,
+          "shareSale": true,
+          "totalFloors": 6,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 7.7,
+          "unregistered": false
+        },
+        {
+          "buNumber": "2230",
+          "scope": "6分之1",
+          "minimalPrice": 26000,
+          "shareSale": true,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 1.38,
+          "unregistered": true
+        }
+      ]
+    },
+    {
+      "batchNumber": "8",
+      "deposit": 300000,
+      "minimalPriceTotal": 1490000,
+      "buildingAreaSqm": 8.33,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "917",
+          "scope": "6分之1",
+          "minimalPrice": 1490000,
+          "shareSale": true,
+          "totalFloors": 6,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 8.33,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "9",
+      "deposit": 260000,
+      "minimalPriceTotal": 1260000,
+      "buildingAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "179",
+          "scope": "48000000分之209988",
+          "minimalPrice": 1260000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": []
+    },
+    {
+      "batchNumber": "10",
+      "deposit": 4000,
+      "minimalPriceTotal": 20000,
+      "buildingAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "179-2",
+          "scope": "480分之3",
+          "minimalPrice": 20000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": []
+    },
+    {
+      "batchNumber": "11",
+      "deposit": 530000,
+      "minimalPriceTotal": 2650000,
+      "buildingAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "308",
+          "scope": "9600分之135",
+          "minimalPrice": 2650000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": []
+    }
+  ]
+}

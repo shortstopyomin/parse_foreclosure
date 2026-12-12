@@ -1,0 +1,81 @@
+   📁 案號 Case Number: 115年司執字024004號
+   👤 財產所有人 Owner: 張益勝
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/04 13:30
+   📍 開標地點 Opening Place: 臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）
+   🗂️ 股別: "午" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 480,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 1,600,000元 ✅ (土地+建物 Land+Building = 1,600,000元)
+  │ 📋 點交情形 Handover: 不點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │    八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍賣標的單獨行使優先承買權。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 是 Yes
+  │    經警局查訪建物現場，據現住人稱約於民國99年至100年間，曾有親屬在建物二樓房間服藥及燒炭自殺等語，請應買人注意。
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 是 Yes, 3分之1
+  │    八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍賣標的單獨行使優先承買權。
+  │ 📐 建物面積 Building Area: 12.78 坪 (42.26 平方公尺)
+  │    樓層面積合計 Floor Area: 12.78 坪 (42.26 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 125,195.6 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           大肚區
+  │   📍 段別 Section:                追分段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1208-14 地號 (Land No. 1208-14)
+  │   ⚖️ 權利範圍 Ownership Scope:    3分之1
+  │   🧩 拍賣持分 Share:              3分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 1,416,000元
+  │   🏢 對應建號 Building Number:   25 建號 (Building No. 25), 487 建號 (Building No. 487)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       25 建號 (Building No. 25)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺中市大肚區追分段1208-14地號
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 建物面積 Building Area:     12.78 坪 (42.26 平方公尺)
+  │      = 整筆 Whole 38.35 坪 (126.77 平方公尺) × 權利範圍 3分之1
+  │      樓層面積合計 (整筆) Floor Area:    38.35 坪 (126.77 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    3分之1
+  │   🧩 拍賣持分 Share:              3分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 136,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       487 建號 (Building No. 487)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
+  │   📍 基地坐落 Base Location:     臺中市大肚區追分段1208-14地號
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 建物面積 Building Area:     4.50 坪 (14.89 平方公尺)
+  │      = 整筆 Whole 13.51 坪 (44.66 平方公尺) × 權利範圍 3分之1
+  │      樓層面積合計 (整筆) Floor Area:    12.99 坪 (42.93 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.52 坪 (1.73 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │   ⚖️ 權利範圍 Ownership Scope:    3分之1
+  │   🧩 拍賣持分 Share:              3分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 48,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   如備註所示。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：1,600,000元，以總價最高者得標。
+  │   三、保證金新台幣：480,000元。
+  │   四、抵押權於拍定後塗銷。
+  │   五、本件建物為債務人親屬居住使用。經警局查訪建物現場，據現住人稱約於民國99年至100年
+  │   間，曾有親屬在建物二樓房間服藥及燒炭自殺等語，請應買人注意。
+  │   六、1208-14地號土地為都市計畫範圍內之第二種住宅區。
+  │   七、487建號建物並未辦理建築物所有權第一次登記，拍定後無法逕持不動產權利移轉證書辦理
+  │   所有權移轉登記，且該建物若經建築主管機關認定係屬違章，拍定人應自行承受拆除之危險。
+  │   八、本件係拍賣不動產之應有部分，拍定後不點交，共有人有優先承買權，惟因本件為合併拍
+  │   賣，共有人行使優先承買權時，應就其所共有之各筆標的一併承買，不得僅就標別中之單一拍
+  │   賣標的單獨行使優先承買權。
+  └────────────────────────────────────────────────

@@ -1,0 +1,150 @@
+   📁 案號 Case Number: 113年司執字167652號
+   👤 財產所有人 Owner: 黃永松
+   ⏰ 投標日時間 Bidding Date & Time: 115/11/23 09:30
+   📍 開標地點 Opening Place: 臺灣臺北地方法院民事執行處投標室
+   🗂️ 股別: "快" 股
+   📦 共 2 個標別 (2 batches)
+==================================================
+  ┌─ 標別 Batch Number: 1 ──────────────────────────
+  │ 💵 保證金 Deposit: 10,400,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 51,960,000元 ✅ (土地+建物 Land+Building = 51,960,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │    本件因原占有人紅菱重工股份有限公司已遷離系爭房屋，而厚本機電有限公司於查封後始取得占有，故拍定後依現況點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 39.70 坪 (131.23 平方公尺)
+  │    樓層面積合計 Floor Area: 39.70 坪 (131.23 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 1,308,816.1 元/坪
+  │
+  │ 🎯 土地 Land (共 2 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                仁愛段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            138 地號 (Land No. 138)
+  │   ⚖️ 權利範圍 Ownership Scope:    4分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 3,020,000元
+  │   🏢 對應建號 Building Number:   138 建號 (Building No. 138)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                仁愛段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            143 地號 (Land No. 143)
+  │   ⚖️ 權利範圍 Ownership Scope:    4分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 48,350,000元
+  │   🏢 對應建號 Building Number:   138 建號 (Building No. 138)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       138 建號 (Building No. 138)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     臺北市大安區仁愛段四小段143地號
+  │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
+  │   📐 建物面積 Building Area:     39.70 坪 (131.23 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    39.70 坪 (131.23 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    1分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 590,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、138地號土地坐落在門牌號碼「295巷11號」前方道路即敦化南路一段之一半。又系爭房屋
+  │   即138建號建物於查封時曾為「紅菱重工股份有限公司」之辦公室，然本院至現場履勘時已由債
+  │   務人為負責人之「厚本機電有限公司」作為辦公室占有使用，惟屋內尚有擺放少數紅菱重工股
+  │   份有限公司所留動產；另系爭房屋有少數隔間分別供債務人自用及第三人楊小姐使用，債務人
+  │   稱與楊小姐簽有租賃契約，惟經本院合法通知債務人、第三人楊小姐提出租賃契約到院，迄今
+  │   仍未提出，租期起訖日及租金等狀況皆不明。本件因原占有人紅菱重工股份有限公司已遷離系
+  │   爭房屋，而厚本機電有限公司於查封後始取得占有，故拍定後依現況點交。
+  │   二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬
+  │   列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始
+  │   能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注意。
+  │   三、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價
+  │   稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍
+  │   定，縱為拍定，亦得撤銷，應買人不得異議。債務人亦得於開標前到場，得當場指定開標順
+  │   序。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：51,960,000元，以總價最高者得標。
+  │   三、保證金新台幣：10,400,000元。
+  └────────────────────────────────────────────────
+  ┌─ 標別 Batch Number: 2 ──────────────────────────
+  │ 💵 保證金 Deposit: 10,400,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 51,960,000元 ✅ (土地+建物 Land+Building = 51,960,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │    至本院履勘時查悉系爭房屋於前開租賃契約到期後仍有租客續租，惟依強制執行法第51條規定，該租賃更新契約對債權人不生效力，是本件仍於拍定後依現況點交，請第三人即系爭房屋之租客注意。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 39.70 坪 (131.23 平方公尺)
+  │    樓層面積合計 Floor Area: 39.70 坪 (131.23 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 1,308,816.1 元/坪
+  │
+  │ 🎯 土地 Land (共 3 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                仁愛段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            137 地號 (Land No. 137)
+  │   ⚖️ 權利範圍 Ownership Scope:    4分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 2,170,000元
+  │   🏢 對應建號 Building Number:   144 建號 (Building No. 144)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                仁愛段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            137-1 地號 (Land No. 137-1)
+  │   ⚖️ 權利範圍 Ownership Scope:    4分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 850,000元
+  │   🏢 對應建號 Building Number:   144 建號 (Building No. 144)
+  │ 【土地標的 Land Target 3】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           大安區
+  │   📍 段別 Section:                仁愛段
+  │   🔹 小段 Subsection:             四小段
+  │   📌 地號 Land Number:            144 地號 (Land No. 144)
+  │   ⚖️ 權利範圍 Ownership Scope:    4分之1
+  │   💰 最低拍賣價格 Land Minimal Price: 48,350,000元
+  │   🏢 對應建號 Building Number:   144 建號 (Building No. 144)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       144 建號 (Building No. 144)
+  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   📍 基地坐落 Base Location:     臺北市大安區仁愛段四小段144地號
+  │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
+  │   🚪 所在樓層 Located Floor:     4 樓 (4th Floor)
+  │   📐 建物面積 Building Area:     39.70 坪 (131.23 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    39.70 坪 (131.23 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    1分之1
+  │   💰 最低拍賣價格 Building Minimal Price: 590,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、137、137-1地號土地坐落在店名「洗心（門牌號碼9號）」之前方，前面道路即敦化南路一
+  │   段之一半。144建號建物於查封時債務人出租予他人，隔層5間，編號分別為401、402、403、40
+  │   5、406，惟所有房間之租約依卷內資料所示均已屆期。至本院履勘時查悉系爭房屋於前開租賃
+  │   契約到期後仍有租客續租，惟依強制執行法第51條規定，該租賃更新契約對債權人不生效力，
+  │   是本件仍於拍定後依現況點交，請第三人即系爭房屋之租客注意。
+  │   二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬
+  │   列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始
+  │   能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注意。
+  │   三、本件不動產依序拍賣，如其中一標或數標賣得價金足以清償優先受償之土地增值稅、地價
+  │   稅、房屋稅、本件執行費用、本件執行債權及其他優先債權時，其餘各標雖達底價，亦不予拍
+  │   定，縱為拍定，亦得撤銷，應買人不得異議。債務人亦得於開標前到場，得當場指定開標順
+  │   序。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產4宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：51,960,000元，以總價最高者得標。
+  │   三、保證金新台幣：10,400,000元。
+  └────────────────────────────────────────────────

@@ -1,0 +1,140 @@
+{
+  "caseNumber": "113年司執助字022153號",
+  "owner": "蘇莉宇(兼蘇陳寶珠之繼承人)、蘇彩琴(即蘇陳寶珠之繼承人)、姚詩韻(即蘇陳寶珠之繼承人)、姚咏欣(即蘇陳寶珠之繼承人)",
+  "biddingDateTime": "116/01/19 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "吉",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "owner": "蘇莉宇(兼蘇陳寶珠之繼承人)、蘇彩琴(即蘇陳寶珠之繼承人)、姚詩韻(即蘇陳寶珠之繼承人)、姚咏欣(即蘇陳寶珠之繼承人)",
+      "deposit": 64000,
+      "minimalPriceTotal": 320000,
+      "landBuildingPriceSum": 320000,
+      "buildingAreaSqm": 103.05,
+      "buildingAreaPing": 31.17,
+      "floorAreaSqm": 103.05,
+      "floorAreaPing": 31.17,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 10266.3,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "又10年前鄰房火災，故建物現場查封時房屋屋頂現為鐵皮，本件拍定後點交，本件僅拍賣建物，基地不在拍賣範圍，建物坐落基地之法律權源由拍定人自行解決。"
+      ],
+      "usage": "一、1491建號建物現場查封時，無人居住使用，屋內係堆放雜物，有一內梯似有閣樓，但入口\n已封住；又10年前鄰房火災，故建物現場查封時房屋屋頂現為鐵皮，本件拍定後點交，本件僅\n拍賣建物，基地不在拍賣範圍，建物坐落基地之法律權源由拍定人自行解決。\n二、基地所有權人中華民國（管理者：財政部國有財產署）陳報原與債務人訂立國有基地租賃\n契約，惟因債務人積欠租金達2年之總額，故已於106年6月5日終止租賃契約，現已為無權占\n有，請應買人注意。\n三、1491建號建物因未辦理建築物所有權第一次登記，於拍定後無法逕持不動產權利移轉證書\n辦理所有權移轉登記，且經臺北市建築管理工程處列為整幢違建，為既存違章建築，並列入分\n類分期處理，列管拆除，拍定人應自行負擔被拆除危險，不得異議，請應買人注意。\n四、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦非屬列管之海砂屋、輻射\n屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始能確認是否為海砂屋、有無輻射、\n有無地震受創，應由拍定人自行查明，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產1宗拍賣，請投標人出價。\n二、拍賣最低價額合計新台幣：320,000元，以總價最高者得標。\n三、保證金新台幣：64,000元。",
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "1491",
+          "scope": "全部",
+          "minimalPrice": 320000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "default",
+          "commonArea": false,
+          "floorAreaSqm": 103.05,
+          "floorAreaPing": 31.17,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 103.05,
+          "wholeAreaPing": 31.17,
+          "areaSqm": 103.05,
+          "areaPing": 31.17,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": null,
+        "locatedFloor": null,
+        "buildingType": "elevator",
+        "buildingTypeRule": "default"
+      },
+      "warnings": [
+        "本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)",
+        "主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)",
+        "主建物未解析到樓層資訊 (No floor information found for the main building)"
+      ]
+    },
+    {
+      "batchNumber": "2",
+      "owner": "蘇莉宇(兼蘇陳寶珠之繼承人)、蘇彩琴(即蘇陳寶珠之繼承人)、姚詩韻(即蘇陳寶珠之繼承人)、姚咏欣(即蘇陳寶珠之繼承人)",
+      "deposit": 92000,
+      "minimalPriceTotal": 460000,
+      "landBuildingPriceSum": 460000,
+      "buildingAreaSqm": 150.12,
+      "buildingAreaPing": 45.41,
+      "floorAreaSqm": 150.12,
+      "floorAreaPing": 45.41,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 10129.9,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、1492建號建物債務人之子在場稱原由債務人即被繼承人蘇陳寶珠居住使用，在場人稱整棟房屋為木造，2樓已無法使用，並有漏水情形，本件拍定後點交，本件僅拍賣建物，基地不在拍賣範圍，建物坐落基地之法律權源由拍定人自行解決。"
+      ],
+      "usage": "一、1492建號建物債務人之子在場稱原由債務人即被繼承人蘇陳寶珠居住使用，在場人稱整棟\n房屋為木造，2樓已無法使用，並有漏水情形，本件拍定後點交，本件僅拍賣建物，基地不在拍\n賣範圍，建物坐落基地之法律權源由拍定人自行解決。\n二、基地所有權人中華民國（管理者：財政部國有財產署）陳報506-4地號、506-60地號、564\n地號土地原與債務人訂立國有基地租賃契約，惟因債務人積欠租金達2年之總額，故已於106年6\n月5日終止租賃契約，現已為無權占有，請應買人注意。\n三、506-5地號基地所有權人如有主張土地法第104條或民法第426之2條之優先承買權，應檢附\n相關證明文件具狀向本院陳明。\n四、1492建號建物因未辦理建築物所有權第一次登記，於拍定後無法逕持不動產權利移轉證書\n辦理所有權移轉登記，且經臺北市建築管理工程處列為整幢違建，為既存違章建築，並列入分\n類分期處理，列管拆除，拍定人應自行負擔被拆除危險，不得異議，請應買人注意。\n五、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦非屬列管之海砂屋、輻射\n屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵測始能確認是否為海砂屋、有無輻射、\n有無地震受創，應由拍定人自行查明，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產1宗拍賣，請投標人出價。\n二、拍賣最低價額合計新台幣：460,000元，以總價最高者得標。\n三、保證金新台幣：92,000元。",
+      "landParcels": [],
+      "buildingUnits": [
+        {
+          "buNumber": "1492",
+          "scope": "全部",
+          "minimalPrice": 460000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "default",
+          "commonArea": false,
+          "floorAreaSqm": 150.12,
+          "floorAreaPing": 45.41,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 150.12,
+          "wholeAreaPing": 45.41,
+          "areaSqm": 150.12,
+          "areaPing": 45.41,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": null,
+        "locatedFloor": null,
+        "buildingType": "elevator",
+        "buildingTypeRule": "default"
+      },
+      "warnings": [
+        "本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)",
+        "主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)",
+        "主建物未解析到樓層資訊 (No floor information found for the main building)"
+      ]
+    }
+  ],
+  "warnings": []
+}

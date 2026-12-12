@@ -1,0 +1,86 @@
+{
+  "caseNumber": "114年司執字188512號",
+  "owner": "韓宏道",
+  "biddingDateTime": "115/09/15 09:30",
+  "openingPlace": "臺灣新北地方法院民事執行處投標室（地址：236新北市土城區青雲路152號6樓）",
+  "section": "竹",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "韓宏道",
+      "deposit": 790000,
+      "minimalPriceTotal": 3921000,
+      "landBuildingPriceSum": 3921000,
+      "buildingAreaSqm": 28.78,
+      "buildingAreaPing": 8.71,
+      "floorAreaSqm": 28.78,
+      "floorAreaPing": 8.71,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 450172.2,
+      "handover": "不點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "三、本件係拍賣應有部分，因查無債務人現實占有部分，拍定後不點交。"
+      ],
+      "usage": "一、民國115年1月8日現場執行時，債務人不在場，據地政人員指界稱：「928地號位於板橋後\n埔福德宮前之空地，其上有介壽段1979建號（建物謄本載門牌館前東路96、98號公共設施）占\n用」。現場為自助桌遊營業場所，經詢問其他店家，已無營業，除前開營業場所大門外，另有\n兩個大門。復據警局函復稱該址原經營24小時桌遊，惟大門深鎖，經訪問同址1樓住戶表示，該\n址目前係空屋狀態，無人居住使用。928、954地號使用分區為商業區。惟現在實際情形及使用\n限制（例如：公用地役關係、政府機關價購、徵收、法定空地）如何，請應買人自行查明注\n意。\n二、債權人、鑑定人、有關機關均未表示建物有海砂屋、輻射屋、地震受創、嚴重漏水、火災\n受損、非自然死亡之情事。惟實際情形如何，請應買人自行查明注意。若有上述情事，請儘速\n向本院陳報。\n三、本件係拍賣應有部分，因查無債務人現實占有部分，拍定後不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "三、本件係拍賣應有部分，因查無債務人現實占有部分，拍定後不點交。",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：3,921,000元，以總價最高者得標。\n三、保證金新台幣：790,000元。\n四、建物共有人有優先承買權，惟主張優先承買權之共有人，須就其有應有部分之標的一併行\n使，不得僅就其中一筆或數筆為之；但主張優先承買之共有人就其餘部分標的因無應有部分，\n而不得行使優先承買權時，拍定人或承受人就該部分標的不得拒絕買受或承受。\n五、抵押權登記拍定後塗銷。\n六、應買人應自行查明債務人有無積欠公寓大廈之管理費，並注意有無民法第826條之1第3項規\n定之適用。",
+      "landParcels": [
+        {
+          "diNumber": "928",
+          "scope": "100000分之219",
+          "minimalPrice": 213000,
+          "sortOrder": 0,
+          "shareSale": true
+        },
+        {
+          "diNumber": "954",
+          "scope": "100000分之219",
+          "minimalPrice": 2818000,
+          "sortOrder": 1,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1981",
+          "scope": "10000分之467",
+          "minimalPrice": 890000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "totalFloors": 11,
+          "locatedFloor": "B1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 616.38,
+          "floorAreaPing": 186.45,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 616.38,
+          "wholeAreaPing": 186.45,
+          "areaSqm": 28.78,
+          "areaPing": 8.71,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 11,
+        "locatedFloor": "B1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

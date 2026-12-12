@@ -1,0 +1,42 @@
+{
+  "caseNumber": "114年司執字183745號",
+  "biddingDateTime": "115/11/12 09:00",
+  "section": "令",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "deposit": 4050000,
+      "minimalPriceTotal": 13500000,
+      "buildingAreaSqm": 80.84,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "不點交",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "134",
+          "scope": "100000分之188",
+          "minimalPrice": 6900000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "273",
+          "scope": "全部",
+          "minimalPrice": 6600000,
+          "shareSale": false,
+          "totalFloors": 14,
+          "locatedFloor": "2",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 80.84,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

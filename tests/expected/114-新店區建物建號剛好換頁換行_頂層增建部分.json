@@ -1,0 +1,60 @@
+{
+  "caseNumber": "114年司執字165153號",
+  "biddingDateTime": "115/11/12 09:30",
+  "section": "未",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 4500000,
+      "minimalPriceTotal": 22490000,
+      "buildingAreaSqm": 105.78,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "555",
+          "scope": "96萬分之462",
+          "minimalPrice": 6360000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "556",
+          "scope": "37萬分之462",
+          "minimalPrice": 9620000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "844",
+          "scope": "全部",
+          "minimalPrice": 5320000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 105.78,
+          "unregistered": false
+        },
+        {
+          "buNumber": "4126",
+          "scope": "全部",
+          "minimalPrice": 1190000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 92.82,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

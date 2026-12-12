@@ -1,0 +1,42 @@
+{
+  "caseNumber": "114年司執字082465號",
+  "biddingDateTime": "115/11/09 09:30",
+  "section": "清",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 240000,
+      "minimalPriceTotal": 1188000,
+      "buildingAreaSqm": 4.08,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "4",
+          "scope": "400分之4",
+          "minimalPrice": 1140000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "392",
+          "scope": "100分之4",
+          "minimalPrice": 48000,
+          "shareSale": true,
+          "totalFloors": 4,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 4.08,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

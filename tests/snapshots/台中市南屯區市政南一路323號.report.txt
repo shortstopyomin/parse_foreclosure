@@ -1,0 +1,73 @@
+   📁 案號 Case Number: 115年司執字125891號
+   👤 財產所有人 Owner: 蕭宇筌
+   ⏰ 投標日時間 Bidding Date & Time: 115/10/29 13:30
+   📍 開標地點 Opening Place: 臺灣臺中地方法院民事執行處投開標室（任何一標櫃內）
+   🗂️ 股別: "果" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 12,828,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 42,760,000元 ✅ (土地+建物 Land+Building = 42,760,000元)
+  │ 📋 點交情形 Handover: 點交 (依內文 From text；點交情形欄 Field: 如備註或使用情形欄所示)
+  │ 🚗 停車位點交 Parking Handover: 不點交
+  │ 🏛️ 共有部分點交 Common Area Handover: 不點交
+  │    四、本件拍賣建物據社區保全人員表示裝修中，應買人請自行查明注意，拍定後依現況點交，共有部分及停車位則均不點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 29.11 坪 (96.22 平方公尺)
+  │    樓層面積合計 Floor Area: 26.31 坪 (86.97 平方公尺)
+  │    陽台/平台 Balcony/Platform: 2.80 坪 (9.25 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 1,468,911.0 元/坪
+  │
+  │ 🎯 土地 Land (共 2 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           南屯區
+  │   📍 段別 Section:                三富段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            18 地號 (Land No. 18)
+  │   ⚖️ 權利範圍 Ownership Scope:    100000分之1209
+  │   💰 最低拍賣價格 Land Minimal Price: 23,150,000元
+  │   🏢 對應建號 Building Number:   83 建號 (Building No. 83)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺中市
+  │   📍 鄉鎮市區 District:           南屯區
+  │   📍 段別 Section:                三富段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            9 地號 (Land No. 9)
+  │   ⚖️ 權利範圍 Ownership Scope:    100000分之1209
+  │   💰 最低拍賣價格 Land Minimal Price: 3,960,000元
+  │   🏢 對應建號 Building Number:   83 建號 (Building No. 83)
+  │
+  │ 🏢 建物 Building (共 1 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       83 建號 (Building No. 83)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺中市南屯區三富段18地號
+  │   🏢 房屋層數 Total Floors:      22 層 (22 Stories)
+  │   🚪 所在樓層 Located Floor:     16 樓 (16th Floor)
+  │   📐 建物面積 Building Area:     29.11 坪 (96.22 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    26.31 坪 (86.97 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 2.80 坪 (9.25 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 15,650,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   如備註欄所示
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產3宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：42,760,000元，以總價最高者得標。
+  │   三、保證金新台幣：12,828,000元。
+  │   四、本件拍賣建物據社區保全人員表示裝修中，應買人請自行查明注意，拍定後依現況點交，
+  │   共有部分及停車位則均不點交。
+  │   五、抵押權於拍定後塗銷。
+  │   六、建物有無積欠管理費用、有無停車位及其使用權，因欠缺公示資料，應買人請自行查明，
+  │   如有爭議，須由拍定人自理。
+  │   七、本件拍賣不動產之刑事禁止處分登記（依本院115年度聲扣字第12號刑事裁定辦理扣押）於
+  │   拍定後本處不通知地政機關塗銷，本處將依最高法院107年度台抗字第445號裁定意旨，函請本
+  │   件為扣押之機關、刑事案件繫屬之檢察署或法院通知地政機關塗銷禁止處分登記，惟上開機關
+  │   是否發函通知地政機關塗銷禁止處分登記，須由刑事案件繫屬之法院決定，請應買人注意。
+  └────────────────────────────────────────────────

@@ -1,0 +1,95 @@
+{
+  "caseNumber": "113年司執字167652號",
+  "biddingDateTime": "115/11/23 09:30",
+  "section": "快",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "deposit": 10400000,
+      "minimalPriceTotal": 51960000,
+      "buildingAreaSqm": 131.23,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "138",
+          "scope": "4分之1",
+          "minimalPrice": 3020000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "143",
+          "scope": "4分之1",
+          "minimalPrice": 48350000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "138",
+          "scope": "1分之1",
+          "minimalPrice": 590000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 131.23,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "2",
+      "deposit": 10400000,
+      "minimalPriceTotal": 51960000,
+      "buildingAreaSqm": 131.23,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "137",
+          "scope": "4分之1",
+          "minimalPrice": 2170000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "137-1",
+          "scope": "4分之1",
+          "minimalPrice": 850000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "144",
+          "scope": "4分之1",
+          "minimalPrice": 48350000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "144",
+          "scope": "1分之1",
+          "minimalPrice": 590000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 131.23,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,14 +1,14 @@
-`parser.jar` is a checked-in build artifact compiled from `../src/Main.kt`. It is not rebuilt automatically — there is no CI/build-step compilation for this trial (see `openspec/changes/replace-land-building-parser-with-kotlin/design.md`, decision on jar build strategy).
+`parser.jar` is a checked-in build artifact compiled from `../src/main/kotlin/Main.kt`. `api-core` runs it directly, so it must be rebuilt and committed after any change to the source.
 
-Rebuild after any change to `src/Main.kt`:
+Rebuild (Gradle, Java 8 bytecode, Kotlin runtime included, PDFBox excluded):
 
 ```
-kotlinc src/Main.kt -include-runtime \
-  -classpath "libs/pdfbox-2.0.31.jar:libs/fontbox-2.0.31.jar:libs/commons-logging-1.2.jar" \
-  -d dist/parser.jar
+./gradlew parserJar
 ```
 
-Then commit the updated `dist/parser.jar`. `api-core` invokes it as:
+CI runs `scripts/check-parser-jar.sh`, which fails if the committed jar's output differs from a fresh build's on any fixture.
+
+`api-core` invokes it as:
 
 ```
 java -cp "dist/parser.jar:libs/pdfbox-2.0.31.jar:libs/fontbox-2.0.31.jar:libs/commons-logging-1.2.jar" MainKt --json <pdf-path>

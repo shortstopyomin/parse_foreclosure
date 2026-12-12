@@ -1,0 +1,274 @@
+{
+  "caseNumber": "114年司執字196730號",
+  "owner": "徐林賽昭、林小昭、林博文",
+  "biddingDateTime": "115/11/10 14:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "壬",
+  "batches": [
+    {
+      "batchNumber": "乙",
+      "owner": "徐林賽昭、林小昭、林博文",
+      "deposit": 2160000,
+      "minimalPriceTotal": 10770700,
+      "landBuildingPriceSum": 10770700,
+      "buildingAreaSqm": 51.81,
+      "buildingAreaPing": 15.67,
+      "floorAreaSqm": 46.09,
+      "floorAreaPing": 13.94,
+      "balconySqm": 5.72,
+      "balconyPing": 1.73,
+      "pricePerPing": 687345.2,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "1、3155建號房屋目前無人使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。"
+      ],
+      "usage": "1、3155建號房屋目前無人使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分\n區均屬道路用地（公共設施用地），本件拍定後點交。\n2、本件拍賣標的，經向主管機關查詢結果，表示皆無海砂屋、地震、火災受創等足以影響交易\n之特殊情事，惟依台北市政府警察局大安分局函示，於112年11月23日曾因天花板漏水走廊積水\n情形受理報案，依強制執行法第69條規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人\n自行查明，不得於拍定後主張。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": true,
+      "partitionSaleEvidence": "四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有優先承買權，有二人以上行使優先承買權者，以抽籤定之。",
+      "partitionSaleType": "co-ownership",
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產11宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：10,770,700元，以總價最高者得標。\n三、保證金新台幣：2,160,000元。\n四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有\n優先承買權，有二人以上行使優先承買權者，以抽籤定之。\n五、拍賣之不動產無抵押權設定。",
+      "landParcels": [
+        {
+          "diNumber": "117",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 8720000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 124000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 234000,
+          "sortOrder": 2,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120",
+          "scope": "公同共有10000分之19",
+          "minimalPrice": 740000,
+          "sortOrder": 3,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 3200,
+          "sortOrder": 4,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 1300,
+          "sortOrder": 5,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-1",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 3200,
+          "sortOrder": 6,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-2",
+          "scope": "公同共有10000分之9",
+          "minimalPrice": 1300,
+          "sortOrder": 7,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-1",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 13000,
+          "sortOrder": 8,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-2",
+          "scope": "公同共有791000分之1528",
+          "minimalPrice": 700,
+          "sortOrder": 9,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3159",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 930000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 46.09,
+          "floorAreaPing": 13.94,
+          "balconySqm": 5.72,
+          "balconyPing": 1.73,
+          "wholeAreaSqm": 51.81,
+          "wholeAreaPing": 15.67,
+          "areaSqm": 51.81,
+          "areaPing": 15.67,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "5",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丙",
+      "owner": "徐林賽昭、林小昭、林博文",
+      "deposit": 940000,
+      "minimalPriceTotal": 4696600,
+      "landBuildingPriceSum": 4696600,
+      "buildingAreaSqm": 21.3,
+      "buildingAreaPing": 6.44,
+      "floorAreaSqm": 18.5,
+      "floorAreaPing": 5.6,
+      "balconySqm": 2.8,
+      "balconyPing": 0.85,
+      "pricePerPing": 729285.7,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "1、3155建號房屋目前無人使用，將陽台外推使用，117-1、117-2、118-1、119-1、120-1、120-2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。"
+      ],
+      "usage": "1、3155建號房屋目前無人使用，將陽台外推使用，117-1、117-2、118-1、119-1、120-1、120\n-2地號土地使用分區均屬道路用地（公共設施用地），本件拍定後點交。\n2、本件拍賣標的，經向主管機關查詢結果，表示皆無海砂屋、地震、火災受創等足以影響交易\n之特殊情事，依強制執行法第69條規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人自\n行查明，不得於拍定後主張。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": true,
+      "partitionSaleEvidence": "四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有優先承買權，有二人以上行使優先承買權者，以抽籤定之。",
+      "partitionSaleType": "co-ownership",
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產11宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：4,696,600元，以總價最高者得標。\n三、保證金新台幣：940,000元。\n四、本件係變價分割共有物案件，依民法第824條第7項規定，除買受人為共有人外，共有人有\n優先承買權，有二人以上行使優先承買權者，以抽籤定之。\n五、拍賣之不動產無抵押權設定。",
+      "landParcels": [
+        {
+          "diNumber": "117",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 3780000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 57000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 106000,
+          "sortOrder": 2,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120",
+          "scope": "公同共有10000分之8",
+          "minimalPrice": 339000,
+          "sortOrder": 3,
+          "shareSale": false
+        },
+        {
+          "diNumber": "118-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 1300,
+          "sortOrder": 4,
+          "shareSale": false
+        },
+        {
+          "diNumber": "119-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 700,
+          "sortOrder": 5,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-1",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 2000,
+          "sortOrder": 6,
+          "shareSale": false
+        },
+        {
+          "diNumber": "120-2",
+          "scope": "公同共有10000分之10",
+          "minimalPrice": 700,
+          "sortOrder": 7,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-1",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 3200,
+          "sortOrder": 8,
+          "shareSale": false
+        },
+        {
+          "diNumber": "117-2",
+          "scope": "公同共有791000分之620",
+          "minimalPrice": 700,
+          "sortOrder": 9,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3174",
+          "scope": "公同共有1分之1",
+          "minimalPrice": 406000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 18.5,
+          "floorAreaPing": 5.6,
+          "balconySqm": 2.8,
+          "balconyPing": 0.85,
+          "wholeAreaSqm": 21.3,
+          "wholeAreaPing": 6.44,
+          "areaSqm": 21.3,
+          "areaPing": 6.44,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "5",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

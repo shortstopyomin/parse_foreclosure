@@ -1,0 +1,105 @@
+{
+  "caseNumber": "115年司執字030189號",
+  "owner": "王威翔",
+  "biddingDateTime": "115/11/11 09:30",
+  "openingPlace": "臺灣高雄地方法院民事執行處投標室（地址：高雄市新興區中正三路25號10樓*財稅大樓*）",
+  "section": "天",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "王威翔",
+      "deposit": 858000,
+      "minimalPriceTotal": 4288000,
+      "landBuildingPriceSum": 4288000,
+      "buildingAreaSqm": 101.73,
+      "buildingAreaPing": 30.77,
+      "floorAreaSqm": 94.22,
+      "floorAreaPing": 28.5,
+      "balconySqm": 7.51,
+      "balconyPing": 2.27,
+      "pricePerPing": 139356.5,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [],
+      "usage": "本件於115年4月23日查封時，債務人不在場，經詢問鄰居表示該戶已很久沒看到人了，並表示\n該屋疑似有發生過非自然死亡情事，另大樓無需繳管理費，但抽到汽機車位的屋主需繳納汽機\n車位管理費，該費用兼維護公寓公共區域，另經地政人員指界稱1835-2地號土地上坐落武廟路6\n8巷7弄1、3、5、7號公寓；復於115年5月26日履勘時，債務人不在場，經入內查看為空屋，顯\n無人居住；另本件標的於前案（即112司執80510號執行案件）113年6月27日查封時，承租人王O\n凱在場表示自108年11月15承租，目前租期至114年11月30日止，承租人並稱汽、機車位由大樓\n住戶抽籤，無管理費及清潔費，另稱主臥及一間次臥均有漏水，另一間次臥無漏水，牆上有輕\n微壁癌，且稱房屋曾發生過非自然死亡情事，經本院函詢高雄市政府警察局苓雅分局函覆本\n院，本件房屋經派員查訪，疑似有非自然死亡案件發生，據受訪人二人稱聽說是房屋內有人上\n吊或吃藥或吃安眠藥後用保鮮膜封住口鼻死亡；惟實際使用情形，投標人應自行查明。",
+      "unnaturalDeath": true,
+      "unnaturalDeathEvidence": "五、本件標的房屋曾發生過非自然死亡情事，請投標人留意。",
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產4宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：4,288,000元，以總價最高者得標。\n三、保證金新台幣：858,000元（如二人以上共同投標，日後欲領回保證金時，除有符合司法院\n訂定「地方法院民事執行處撥匯案款參考要點」第4點第1項但書、第2項規定情形外，本國人僅\n以共同受款人之「聯名帳戶」為限，請投標人自行斟酌注意。）。\n四、設定他項權利情形：拍定後抵押權塗銷。\n五、本件標的房屋曾發生過非自然死亡情事，請投標人留意。\n六、請投標人自行查明是否有未繳納之工程受益費、差額地價，於辦理移轉時，應自行處理工\n程受益費、差額地價繳清事宜。\n七、本件拍賣標的物依強制執行法第69條之規定，拍賣物買受人就物之瑕疵無擔保請求權。請\n投標人自行查明，不得於拍定後主張。\n八、投標日期：中華民國115年11月11日上午9點30分到10點30分（第3次拍賣）。",
+      "landParcels": [
+        {
+          "diNumber": "1835-0001",
+          "scope": "10000分之186",
+          "minimalPrice": 1920000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "1835-0002",
+          "scope": "10000分之186",
+          "minimalPrice": 768000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "15272",
+          "scope": "全部",
+          "minimalPrice": 1472000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "4",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 94.22,
+          "floorAreaPing": 28.5,
+          "balconySqm": 7.51,
+          "balconyPing": 2.27,
+          "wholeAreaSqm": 101.73,
+          "wholeAreaPing": 30.77,
+          "areaSqm": 101.73,
+          "areaPing": 30.77,
+          "unregistered": false
+        },
+        {
+          "buNumber": "15289",
+          "scope": "10000分之186",
+          "minimalPrice": 128000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "walk-up",
+          "buildingTypeRule": "common-area:inherited",
+          "commonArea": true,
+          "floorAreaSqm": 456.01,
+          "floorAreaPing": 137.94,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": null,
+          "wholeAreaPing": null,
+          "areaSqm": null,
+          "areaPing": null,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "4",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

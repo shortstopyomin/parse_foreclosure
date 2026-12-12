@@ -1,0 +1,100 @@
+{
+  "caseNumber": "113年司執字247429號",
+  "owner": "李孟潔",
+  "biddingDateTime": "115/10/30 09:30",
+  "openingPlace": "臺灣臺北地方法院民事執行處投標室",
+  "section": "映",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "李孟潔",
+      "deposit": 12800000,
+      "minimalPriceTotal": 63960000,
+      "landBuildingPriceSum": 63960000,
+      "buildingAreaSqm": 69.46,
+      "buildingAreaPing": 21.01,
+      "floorAreaSqm": 61.27,
+      "floorAreaPing": 18.53,
+      "balconySqm": 8.19,
+      "balconyPing": 2.48,
+      "pricePerPing": 3044264.6,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、本件拍賣標的4727建號經本院現場查封，債務人之母在場稱，目前係出租予第三人，現由該第三人與債務人共同經營小吃店，並陳稱並無影響交易之特殊情事，拍定後不點交。"
+      ],
+      "usage": "一、本件拍賣標的4727建號經本院現場查封，債務人之母在場稱，目前係出租予第三人，現由\n該第三人與債務人共同經營小吃店，並陳稱並無影響交易之特殊情事，拍定後不點交。\n二、6048建號因未辦理建築物所有權第一次登記，拍定後拍定人無法逕持不動產權利移轉證書\n辦理所有權移轉登記，且經臺北市建築管理工程處114年3月28日北市都建查字第1146015514號\n函列為水平增建違章建築，屬新違章建築，限期強制拆除，拍定人應自行負擔被拆除危險，不\n得異議，請應買人注意。\n三、本件拍賣標的另經函詢相關主管機關後，查復無輻射屋、海砂屋、地震受創之紀錄，經臺\n北市政府消防局114年6月6日北市消調字第1143028645號函稱，於民國98年11月2日曾發生火\n災，經消防人員到現場處理為屋內燃燒雜物，未造成其他延燒，無死傷情形。另經臺北市政府\n警察局信義分局114年6月11日北市警信分刑字第1143043187號函稱其未建構非自然死亡案件資\n料庫系統，無法查詢是否發生非自然死亡案件。惟建物實際狀況仍須經專業人員辦理相關鑑定\n及偵測始能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注\n意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：63,960,000元，以總價最高者得標。\n三、保證金新台幣：12,800,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "119",
+          "scope": "192分之2",
+          "minimalPrice": 60780000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "4727",
+          "scope": "全部",
+          "minimalPrice": 2150000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 61.27,
+          "floorAreaPing": 18.53,
+          "balconySqm": 8.19,
+          "balconyPing": 2.48,
+          "wholeAreaSqm": 69.46,
+          "wholeAreaPing": 21.01,
+          "areaSqm": 69.46,
+          "areaPing": 21.01,
+          "unregistered": false
+        },
+        {
+          "buNumber": "6048",
+          "scope": "全部",
+          "minimalPrice": 1030000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 68.49,
+          "floorAreaPing": 20.72,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 68.49,
+          "wholeAreaPing": 20.72,
+          "areaSqm": 68.49,
+          "areaPing": 20.72,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}
