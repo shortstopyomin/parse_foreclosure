@@ -11,13 +11,13 @@
       "deposit": 1721000,
       "minimalPriceTotal": 8605000,
       "landBuildingPriceSum": 8605000,
-      "buildingAreaSqm": 200.04,
-      "buildingAreaPing": 60.51,
+      "buildingAreaSqm": 196.78,
+      "buildingAreaPing": 59.53,
       "floorAreaSqm": 181.35,
       "floorAreaPing": 54.86,
-      "balconySqm": 18.69,
-      "balconyPing": 5.65,
-      "pricePerPing": 142207.9,
+      "balconySqm": 15.43,
+      "balconyPing": 4.67,
+      "pricePerPing": 144549.0,
       "handover": "點交",
       "handoverField": "點交",
       "parkingHandover": "",
@@ -96,7 +96,7 @@
           "wholeAreaPing": 0.99,
           "areaSqm": 3.26,
           "areaPing": 0.99,
-          "unregistered": false
+          "unregistered": true
         }
       ],
       "property": {

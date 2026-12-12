@@ -14,10 +14,10 @@
   │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
   │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
   │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
-  │ 📐 建物面積 Building Area: 60.51 坪 (200.04 平方公尺)
+  │ 📐 建物面積 Building Area: 59.53 坪 (196.78 平方公尺)
   │    樓層面積合計 Floor Area: 54.86 坪 (181.35 平方公尺)
-  │    陽台/平台 Balcony/Platform: 5.65 坪 (18.69 平方公尺)
-  │ 🏷️ 每坪單價 Price per Ping: 142,207.9 元/坪
+  │    陽台/平台 Balcony/Platform: 4.67 坪 (15.43 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 144,549.0 元/坪
   │
   │ 🎯 土地 Land (共 3 筆土地標的)：
   │ 【土地標的 Land Target 1】
@@ -67,6 +67,7 @@
   │   📐 建物面積 Building Area:     0.99 坪 (3.26 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    0.00 坪 (0.00 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.99 坪 (3.26 平方公尺)
+  │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
   │   ⚖️ 權利範圍 Ownership Scope:    全部
   │   💰 最低拍賣價格 Building Minimal Price: 426,000元
   │

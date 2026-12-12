@@ -7,7 +7,7 @@
       "batchNumber": null,
       "deposit": 1721000,
       "minimalPriceTotal": 8605000,
-      "buildingAreaSqm": 200.04,
+      "buildingAreaSqm": 196.78,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -58,7 +58,7 @@
           "buildingType": "house",
           "commonArea": false,
           "areaSqm": 3.26,
-          "unregistered": false
+          "unregistered": true
         }
       ]
     }

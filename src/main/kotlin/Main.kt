@@ -466,8 +466,9 @@ fun parseBatch(
 ): Batch {
     val landResults = parseLandLocations(section.text, landCells, section.batchNumber, anyBatch)
     val unregisteredInText = unregisteredBuildingNumbers(extractUsage(section.text) + "\n" + extractRemarks(section.text))
+    // 表格的建號可能帶「暫編」(「暫編449」)，內文寫「暫編449建號建物，係未辦理…」只取得到 449，比對時去掉前綴
     val buildingResults = parseBuildings(section.text, buildingCells)
-        .map { if (it.buildingNumber in unregisteredInText) it.copy(unregistered = true) else it }
+        .map { if (it.buildingNumber.removePrefix("暫編") in unregisteredInText) it.copy(unregistered = true) else it }
     linkBuildingsToLand(landResults, buildingResults)
     val (caseNumber, owner) = extractCaseNumberAndOwner(section.text)
     // 備註是內文，換行可能斷在數字中間 (「新台幣：38,59」接「0,000元」)，接起各行再找
