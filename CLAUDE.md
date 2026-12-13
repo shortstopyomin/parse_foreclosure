@@ -67,7 +67,7 @@ txt 前端 txtNoticeText(decodeNoticeText(bytes))
 Notice（整份公告）→ noticeJson（`--json`）/ renderReport（主控台雙語報告，也放在 JSON 的 `report`）
 ```
 
-JSON 頂層 `court`：執行法院（「臺灣臺北地方法院」，extractCourt）；`source`：`court-pdf` / `tfasc-pdf` / `tfasc-txt`；`tfascCaseNumber`：金拍屋自己的案號（發文字號，「115北金職九字第133號」），法院公告是 null。
+JSON 頂層 `caseSource`：案件來源，`court`（地方法院拍賣）或 `tfasc`（金拍屋），網頁前端靠它把兩種案件分開顯示；`court`：執行法院（「臺灣臺北地方法院」，extractCourt）；`source`：`court-pdf` / `tfasc-pdf` / `tfasc-txt`；`tfascCaseNumber`：金拍屋自己的案號（發文字號，「115北金職九字第133號」），法院公告是 null。
 
 ```
 ```
@@ -108,7 +108,7 @@ JSON 頂層 `court`：執行法院（「臺灣臺北地方法院」，extractCou
 - 沒有標別編號的公告就是一個標別。
 - 只看該標別的使用情形、備註、表格備考：描述中有「應有部分」才算。
 - 不算：法條/程序宣告（優先承買「依共有人之應有部分比例共同承買」、「拍賣之應有部分，於核發權利移轉證書前…撤銷拍定」、民法/土地法條文）、假設（如/若/是否）、「全部持分/全部應有部分」（= 整筆拍賣）。
-- 備考裡單純的「持分」通常是公設/基地持分，不算。
+- 備考裡單純的「持分」通常是公設/基地持分，不算；「16174建號基地之應有部分」也是基地持分，不算（`BUILDING_BASE_SHARE`）。
 - 持分比例：第一筆建物是持分就用它的權利範圍，否則用第一筆持分的列（先建物，再土地）。
 - 每列的 `shareSale` 依說法講的種類：「拍賣**建物**所有權之應有部分」只涵蓋建物，土地即使權利範圍是分數也不算持分（2026-12-12，114-台北市中正區公寓一樓：土地 400分之4 否、建物 100分之4 是）；講土地/基地只涵蓋土地；「不動產之應有部分」兩者都算；指名地號/建號的只涵蓋那幾筆。相關：`shareSaleTargets`。
 - 相關：`SHARE_SALE`、`SHARE_LEGAL_DECLARATION`、`findShareSaleStatements`、`Batch.shareScope`。
@@ -130,13 +130,20 @@ JSON 頂層 `court`：執行法院（「臺灣臺北地方法院」，extractCou
 - `court` 統一寫成「臺灣臺北地方法院」（台 → 臺，補「臺灣」；金門、連江是「福建」）。法院公告取標題，金拍屋取主旨的「臺北地方法院案號」。
 - 這些由每份 fixture 的 **contract** 測試守著（`RegressionTest.contractProblems`）。相關：`extractSubjectCourtCase`、`splitCaseWord`、`extractCourt`。
 
+### 案件來源要明確區分：金拍屋 vs 地方法院（2026-12-13）
+- 網頁前端會把金拍屋和一般地方法院的法拍屋**分開顯示**，所以每份輸出都必須有 `caseSource`：`court` 或 `tfasc`，不能猜、不能空。
+- 判斷只看公告標頭（「主旨」之前）的發文機關：「台灣金融資產服務股份有限公司（南部分公司）（拍賣不動產）公告」→ `tfasc`；「臺灣○○地方法院公告」→ `court`。法院公告內文提到這家公司不算。
+- `source`（`court-pdf` / `tfasc-pdf` / `tfasc-txt`）是來源加檔案格式，開頭必須和 `caseSource` 一致；`tfascCaseNumber` 只有 `tfasc` 有值。
+- 每份 expected 都寫了 `caseSource`，contract 測試檢查上面這些一致性。新增 fixture 時要確認它的來源。
+- 相關：`CaseSource`、`caseSourceOf`、`RulesTest` 的「案件來源」。
+
 ### 金拍屋公告（2026-12-12）
 - 金拍屋自己的案號（發文字號）放 `tfascCaseNumber`。
 - 地號、建號**保留原字串**（「0062-0002」「08242-000」）；只有比對內文（「8242建號」）時去掉補零。
 - 權利範圍保留原字串「全部(1分之1)」，換算時是 1。
 - 附屬建物的地下層**不算**建物面積。「陽臺(面積：11.52平方公尺)」算陽台。
 - 金額可能只有大寫（「玖佰柒拾捌萬元」），`chineseAmountToLong` 換算。開標地點「本公司」換成公司全名。
-- 133 號：土地備考「16174建號基地之應有部分」照現行持分規則算持分拍賣（`shareSale: true`），使用者確認。
+- 133 號：土地備考「16174建號基地之應有部分」只是說明這筆土地是該建號的基地持分，**不是持分拍賣**（`shareSale: false`，2026-12-13 使用者確認；取代先前算持分的決定）。
 - 特別變賣公告（31 號）沒有投標日、開標地點，警示照出。
 - 相關：`isTfascNotice`、`txtNoticeText`、`extractTfascCells`、`normalizeTfascNumber`、`withYuan`、`src/test/kotlin/FormatTest.kt`。
 

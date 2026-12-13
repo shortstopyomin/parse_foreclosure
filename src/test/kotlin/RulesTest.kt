@@ -42,6 +42,18 @@ class RulesTest {
         assertEquals("", extractCourt("台灣金融資產服務股份有限公司公告", tfasc = true))
     }
 
+    // ---- 案件來源：金拍屋 vs 地方法院 (網頁前端分開顯示，2026-12-13) ----
+
+    @Test
+    fun `案件來源 - decided by the issuer in the heading, not by any mention in the body`() {
+        assertEquals(CaseSource.TFASC, caseSourceOf("例稿：3-3-TFASC-001 拍賣公告(1-3拍)\n台灣金融資產服務股份有限公司公告（第一次拍賣）\n發 文 字 號 ： 115北金職九字第 133號\n主旨：公告以投標方法拍賣本公司"))
+        assertEquals(CaseSource.TFASC, caseSourceOf("例稿名稱：台灣金融資產服務股份有限公司拍賣不動產公告\n（特別變賣程序）\n主旨：應買人得自本公告之日"))
+        assertEquals(CaseSource.TFASC, caseSourceOf("台灣金融資產服務股份有限公司南部分公司拍賣不動產公告（特別變賣程序）發文字號：115橋金職申字第344號主旨："))
+        assertEquals(CaseSource.COURT, caseSourceOf("臺灣臺北地方法院公告（稿）\n發文字號：北院信111司執辰字第144264號\n主旨：公告以現場投標方法拍賣本院"))
+        // 法院公告內文提到這家公司，仍是法院拍賣
+        assertEquals(CaseSource.COURT, caseSourceOf("臺灣臺北地方法院公告（稿）\n主旨：公告拍賣本院案件。\n說明：本件前經本院囑託台灣金融資產服務股份有限公司拍賣未拍定。"))
+    }
+
     @Test
     fun `全部(1分之1) is a complete whole scope`() {
         assertTrue(isCompleteRightScope("全部(1分之1)"))
@@ -146,6 +158,15 @@ class RulesTest {
         assert(t.coversBuilding(building))
         assert(t.coversLand(land))
         assert(!t.coversBuilding(building.copy(rightScope = "全部")))
+    }
+
+    @Test
+    fun `持分 - 備考的某建號基地之應有部分 is the building's land share, not a share sale`() {
+        // 金拍屋 133：土地備考說明這筆是 16174 建號的基地持分，使用者確認不是持分拍賣 (2026-12-13)
+        assertEquals(emptyList<ShareSaleStatement>(), findShareSaleStatements("16174建號基地之應有部分"))
+        assertEquals(emptyList<ShareSaleStatement>(), findShareSaleStatements("16189 建號基地應有部分"))
+        // 法院公告的「本件係拍賣建物及其基地之應有部分」仍是持分拍賣
+        assertEquals(1, findShareSaleStatements("二、本件係拍賣建物及其基地之應有部分，拍定後不點交。").size)
     }
 
     // ---- 建物型態 ----

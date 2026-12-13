@@ -1,3 +1,4 @@
+   🏷️ 案件來源 Case Source: 金拍屋 TFASC Auction (台灣金融資產服務股份有限公司)
    🏛️ 法院 Court: 臺灣臺北地方法院
    📁 案號 Case Number: 114年司執助字019489號
    🏦 金拍屋案號 TFASC Case Number: 115北金職九字第133號
@@ -15,8 +16,7 @@
   │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
   │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
   │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
-  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 是 Yes
-  │    16174建號基地之應有部分臺北市 松山區 民生 0062-0002    6,812.00 68120000分之 59,410,000。
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
   │ 📐 建物面積 Building Area: 68.08 坪 (225.07 平方公尺)
   │    樓層面積合計 Floor Area: 65.14 坪 (215.35 平方公尺)
   │    陽台/平台 Balcony/Platform: 2.94 坪 (9.72 平方公尺)
