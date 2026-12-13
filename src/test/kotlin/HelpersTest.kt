@@ -114,4 +114,12 @@ class HelpersTest {
     fun `jsonEscape escapes control characters`() {
         assertEquals("a\\\"b\\\\c\\nd", jsonEscape("a\"b\\c\nd"))
     }
+
+    @Test
+    fun `chineseAmountToLong reads 大寫 amounts`() {
+        assertEquals(9_780_000L, chineseAmountToLong("玖佰柒拾捌萬"))
+        assertEquals(1_956_000L, chineseAmountToLong("壹佰玖拾伍萬陸仟"))
+        assertEquals(120_003_400_500L, chineseAmountToLong("壹仟貳佰億零參佰肆拾萬零伍佰"))
+        assertNull(chineseAmountToLong(""))
+    }
 }

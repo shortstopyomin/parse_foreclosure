@@ -1,0 +1,63 @@
+{
+  "caseNumber": "114年司執助字019489號",
+  "court": "臺灣臺北地方法院",
+  "tfascCaseNumber": "115北金職九字第133號",
+  "source": "tfasc-pdf",
+  "biddingDateTime": "115/12/16 10:30",
+  "section": "申",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 22332000,
+      "minimalPriceTotal": 111660000,
+      "buildingAreaSqm": 225.07,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "0062-0002",
+          "scope": "68120000分之111205",
+          "minimalPrice": 45550000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "0062-0002",
+          "scope": "68120000分之145050",
+          "minimalPrice": 59410000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "16174-000",
+          "scope": "全部",
+          "minimalPrice": 2940000,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 98.65,
+          "unregistered": false
+        },
+        {
+          "buNumber": "16189-000",
+          "scope": "全部",
+          "minimalPrice": 3760000,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 126.42,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

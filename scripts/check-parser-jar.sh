@@ -14,7 +14,7 @@ mv dist/parser.jar "$FRESH"
 cp build/check/committed.jar dist/parser.jar   # leave the working tree untouched
 
 stale=0
-for pdf in tests/fixtures/*.pdf; do
+for pdf in tests/fixtures/*.pdf tests/fixtures/*.txt; do
   a=$(java -cp "dist/parser.jar:$LIBS" MainKt --json "$pdf" 2>&1 || true)
   b=$(java -cp "$FRESH:$LIBS" MainKt --json "$pdf" 2>&1 || true)
   if [[ "$a" != "$b" ]]; then echo "differs: $pdf"; stale=1; fi

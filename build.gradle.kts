@@ -67,7 +67,7 @@ tasks.test {
  * produced before), without PDFBox, which api-core supplies from libs/. Built reproducibly so
  * CI can check that the committed jar matches the source.
  */
-val parserJar by tasks.registering(Jar::class) {
+tasks.register<Jar>("parserJar") {
     group = "build"
     description = "Builds dist/parser.jar, the jar api-core runs."
     destinationDirectory.set(layout.projectDirectory.dir("dist"))

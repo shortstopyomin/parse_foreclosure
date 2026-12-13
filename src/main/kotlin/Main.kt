@@ -54,7 +54,7 @@ data class BuildingInfo(
  */
 fun scopeRatio(scope: String): BigDecimal? {
     val s = scope.replace(Regex("""公同共有|[()（）\s]"""), "")
-    if (s == "全部") return BigDecimal.ONE
+    if (s.startsWith("全部")) return BigDecimal.ONE // 「全部」「全部(1分之1)」
     val (numerator, denominator) = Regex("""^(\d+萬?)分之(\d+萬?)$""").matchEntire(s)?.let { it.groupValues[2] to it.groupValues[1] }
         ?: Regex("""^(\d+)/(\d+)$""").matchEntire(s)?.let { it.groupValues[1] to it.groupValues[2] }
         ?: return null
@@ -148,7 +148,10 @@ data class Notice(
     val openingPlace: String,      // 開標地點
     val section: String,           // 股別 (例如 "仁"，即「仁股」)；找不到為 ""
     val batches: List<Batch>,
-    val warnings: List<String>     // 整份公告層級的警示 (各標別的警示在 Batch.warnings)
+    val warnings: List<String>,    // 整份公告層級的警示 (各標別的警示在 Batch.warnings)
+    val tfascCaseNumber: String = "", // 金拍屋公告的發文字號 (例如 "115板金職二字第151號")；法院公告為 ""
+    val source: String = "",       // 來源："court-pdf" / "tfasc-pdf" / "tfasc-txt" (tfasc = 台灣金融資產服務公司，金拍屋)
+    val court: String = ""         // 執行法院 (例如 "臺灣臺北地方法院")；案號只在同一法院內唯一，court + caseNumber 才是唯一鍵
 )
 
 /** Minimal dependency-free JSON string escaper for the fixed `--json` output schema below. */
@@ -171,7 +174,8 @@ fun jsonString(s: String?): String = if (s == null) "null" else "\"${jsonEscape(
 
 /**
  * Emit the stable machine-readable contract for one PDF, layered like the notice itself:
- * the PDF-level fields (`caseNumber`, `owner`, `biddingDateTime`, `openingPlace`, `section` (股別, e.g. "仁"), `warnings`)
+ * the PDF-level fields (`caseNumber` (法院案號，不含股別), `court` (執行法院), `tfascCaseNumber` (金拍屋的發文字號, null for court notices),
+ * `source` ("court-pdf" / "tfasc-pdf" / "tfasc-txt"), `owner`, `biddingDateTime`, `openingPlace`, `section` (股別, e.g. "仁"), `warnings`)
  * and `batches`, one per 標別 — the unit a bid form is filled in for. `batchNumber` is null
  * when the PDF has no 標別 label (a single-batch notice).
  *
@@ -205,6 +209,9 @@ fun noticeJson(notice: Notice, report: String): String {
     val sb = StringBuilder()
     sb.append("{")
     sb.append("\"caseNumber\":${jsonString(notice.caseNumber.ifBlank { null })},")
+    sb.append("\"tfascCaseNumber\":${jsonString(notice.tfascCaseNumber.ifBlank { null })},")
+    sb.append("\"source\":${jsonString(notice.source.ifBlank { null })},")
+    sb.append("\"court\":${jsonString(notice.court.ifBlank { null })},")
     sb.append("\"owner\":${jsonString(notice.owner.ifBlank { null })},")
     sb.append("\"biddingDateTime\":${jsonString(notice.biddingDateTime.ifBlank { null })},")
     sb.append("\"openingPlace\":${jsonString(notice.openingPlace.ifBlank { null })},")
@@ -373,7 +380,8 @@ fun computeNoticeWarnings(
     sortedText: String,
     biddingDateTime: String,
     openingPlace: String,
-    batches: List<Batch>
+    batches: List<Batch>,
+    caseNumber: String = ""
 ): List<String> {
     val warnings = mutableListOf<String>()
     if (!sortedText.contains("附表")) {
@@ -386,7 +394,7 @@ fun computeNoticeWarnings(
         warnings.add("未解析到開標地點 (No bid opening place found)")
     }
     val caseNumbers = batches.map { it.caseNumber }.filter { it.isNotBlank() }.distinct()
-    if (caseNumbers.isEmpty()) {
+    if (caseNumbers.isEmpty() && caseNumber.isBlank()) {
         warnings.add("未解析到案號 (No case number found)")
     } else if (caseNumbers.size > 1) {
         warnings.add("各標別的案號不一致: ${caseNumbers.joinToString(", ")} (Batches have different case numbers)")
@@ -415,28 +423,406 @@ fun linkBuildingsToLand(landResults: List<LandLocation>, buildingResults: List<B
  * 解析一份拍賣公告 PDF：先依版面位置取文字，截取附表後依「標別」切段，
  * 每一段分別解析土地、建物、保證金、合計、點交情形與備註。
  */
-fun parseNotice(document: PDDocument): Notice {
+fun parseNotice(document: PDDocument): Notice = parseNotice(pdfNoticeText(document))
+
+/**
+ * 一份公告解析前的樣子，不論來源是 PDF 或 txt：
+ * `fullText` 是原文 (找投標日時)，`sortedText` 是依版面排好的文字 (附表每列各欄以空白隔開，同 PDF 的 [extractPositionSortedText])，
+ * 土地與建物表格依欄位取出的格子，以及 `format` ("pdf" / "txt")。
+ */
+data class NoticeText(
+    val format: String,
+    val fullText: String,
+    val sortedText: String,
+    val landCells: List<LandCells>,
+    val buildingCells: List<BuildingCells>
+)
+
+/**
+ * PDF：文字依版面位置排序，土地與建物格子依字的 x 座標切欄。
+ * 法院公告的資料靠左對齊表頭 ([extractLandCells]、[extractBuildingCells])；金拍屋公告的資料置中 ([extractTfascCells])。
+ */
+fun pdfNoticeText(document: PDDocument): NoticeText {
+    val positioned = positionedLines(document)
     val fullText = PDFTextStripper().getText(document)
-    val sortedText = extractPositionSortedText(document)
+    val (landCells, buildingCells) = if (isTfascNotice(fullText)) extractTfascCells(positioned)
+        else Pair(extractLandCells(positioned), extractBuildingCells(positioned))
+    return NoticeText(
+        format = "pdf",
+        fullText = fullText,
+        sortedText = extractPositionSortedText(document),
+        landCells = landCells,
+        buildingCells = buildingCells
+    )
+}
+
+/** 一行裡連在一起的一段字，例如「臺北市」「0062-0002」「68120000分之」。 */
+data class Token(val text: String, val left: Float, val right: Float) {
+    val center: Float get() = (left + right) / 2
+}
+
+/**
+ * 把一行字切成連在一起的段落。字的 x 是起點，中文字寬約 10、半形字約 5；
+ * 和前一字的終點空出超過 3 就是新的一段 (「476 64,000,000」差 8、「15.02 全部」差 9，同一段內差 0~3)。
+ */
+fun tokens(line: List<Glyph>): List<Token> {
+    fun width(g: Glyph) = if (g.text.all { it.code < 0x2E80 }) 5f * g.text.length else 10f * g.text.length
+    val result = mutableListOf<Token>()
+    var start = 0
+    for (i in 1..line.size) {
+        if (i == line.size || line[i].x - line[i - 1].x - width(line[i - 1]) > 3f) {
+            val part = line.subList(start, i)
+            result.add(Token(part.joinToString("") { it.text }, part.first().x, part.last().x))
+            start = i
+        }
+    }
+    return result
+}
+
+/** 表頭文字 `word` (例如「地號」) 在 `lines` 中第一次出現的中心 x 座標。 */
+fun headerCenter(lines: List<List<Glyph>>, vararg words: String): Float? {
+    for (word in words) for (line in lines) {
+        val i = lineText(line).indexOf(word)
+        if (i >= 0) return (line[i].x + line[i + word.length - 1].x) / 2
+    }
+    return null
+}
+
+/**
+ * 金拍屋 PDF 的土地與建物格子。資料在欄內置中 (不像法院公告靠左對齊表頭)，所以每一段字歸給中心最近的表頭欄位。
+ * - 土地：一列從地號欄有數字的那一行起 (編號「1」在該列的第二行)，到「備考」為止；
+ *   例如「臺北市 松山區 民生 0062-0002 6,812.00 68120000分之 45,550,000」接「1 111205」→ 地號 0062-0002、權利範圍 68120000分之111205。
+ * - 建物：一列從編號欄有數字的那一行起，到「備考」為止；建號「16174-」接「000」→ 16174-000。
+ * 價格不寫「元」、號碼補零，在 [parseNotice] 統一 ([withYuan]、[normalizeTfascNumber])。
+ */
+fun extractTfascCells(lines: List<List<Glyph>>): Pair<List<LandCells>, List<BuildingCells>> {
+    val landCells = mutableListOf<LandCells>()
+    val buildingCells = mutableListOf<BuildingCells>()
+    var table = ""                                      // "land" / "building" / ""
+    var columns: List<Pair<String, Float>> = emptyList() // 欄名與中心 x
+    var row: MutableMap<String, MutableList<String>>? = null
+    var inRemark = false
+    var batch: String? = null
+
+    fun finishRow() {
+        val r = row ?: return
+        row = null
+        fun joined(name: String) = r[name]?.joinToString("") ?: ""
+        if (table == "land") {
+            landCells.add(LandCells(joined("landNo"), joined("scope"), joined("price"), batch))
+        } else if (table == "building") {
+            buildingCells.add(
+                BuildingCells(
+                    buildingNumber = joined("bldgNo"),
+                    floorArea = joinCellLines(r["floor"] ?: emptyList()),
+                    annex = joinCellLines(r["annex"] ?: emptyList()),
+                    location = joined("base"),
+                    structure = joined("structure"),
+                    scope = joined("scope"),
+                    price = joined("price")
+                )
+            )
+        }
+    }
+
+    for ((index, line) in lines.withIndex()) {
+        val t = lineText(line)
+        BATCH_HEADER_REGEX.find(t)?.let { finishRow(); table = ""; batch = batchLabel(it) }
+        val header = lines.subList(maxOf(0, index - 3), minOf(lines.size, index + 4)).filter { l -> lineText(l).none { it.isDigit() } }
+        if (t.contains("鄉鎮市區") && t.contains("地號")) {
+            finishRow()
+            table = "land"
+            columns = listOfNotNull(
+                "no" to line.first().x,
+                headerCenter(header, "縣市")?.let { "county" to it },
+                headerCenter(header, "鄉鎮市區")?.let { "district" to it },
+                headerCenter(header, "小段")?.let { "subSection" to it },
+                headerCenter(header, "地號")?.let { "landNo" to it },
+                headerCenter(header, "平方公尺")?.let { "area" to it },
+                headerCenter(header, "範圍")?.let { "scope" to it },
+                headerCenter(header, "(新臺幣元)", "（新臺幣元）")?.let { "price" to it }
+            )
+            continue
+        }
+        if (t.contains("附屬建物主")) {
+            finishRow()
+            table = "building"
+            columns = listOfNotNull(
+                headerCenter(header, "編")?.let { "no" to it },
+                headerCenter(header, "建號")?.let { "bldgNo" to it },
+                headerCenter(header, "基地座落", "基地坐落")?.let { "base" to it },
+                headerCenter(header, "樣主要", "建築材")?.let { "structure" to it },
+                headerCenter(header, "樓層面積")?.let { "floor" to it },
+                headerCenter(header, "附屬建物主")?.let { "annex" to it },
+                headerCenter(header, "權利")?.let { "scope" to it },
+                headerCenter(header, "最低拍賣價格", "應買價格")?.let { "price" to it }
+            )
+            continue
+        }
+        if (table.isEmpty()) continue
+        if (PAGE_MARK_LINE.matches(t)) continue
+        if (Regex("""點交|使用情形|備註""").containsMatchIn(t)) { finishRow(); table = ""; continue }
+        // 表頭的其他行 (沒有數字)
+        if (t.none { it.isDigit() } && !t.startsWith("備")) continue
+        if (t.startsWith("備考") || t.startsWith("備")) { inRemark = true; continue }
+
+        // 建號和基地座落連在一起 (「16174-臺北市松山區民生」)：拆出建號
+        val lineTokens = tokens(line).flatMap { tok ->
+            val m = Regex("""^(\d{5}-\d{0,3})(\D.*)$""").matchEntire(tok.text)
+            if (table == "building" && m != null) listOf(tok.copy(text = m.groupValues[1]), tok.copy(text = m.groupValues[2])) else listOf(tok)
+        }
+        val cells = lineTokens.map { tok ->
+            tok to (if (table == "building" && Regex("""\d{5}-\d{0,3}""").matches(tok.text)) "bldgNo"
+                else columns.minByOrNull { kotlin.math.abs(it.second - tok.center) }!!.first)
+        }
+        val startsRow = if (table == "land") cells.any { (tok, col) -> col == "landNo" && tok.text.any { it.isDigit() } } && (row == null || inRemark)
+            else cells.any { (tok, col) -> col == "no" && tok.text.all { it.isDigit() } }
+        if (startsRow) { finishRow(); row = mutableMapOf(); inRemark = false }
+        val current = row ?: continue
+        if (inRemark) continue
+        for ((tok, col) in cells) current.getOrPut(col) { mutableListOf() }.add(tok.text)
+    }
+    finishRow()
+    return Pair(landCells, buildingCells)
+}
+
+/** 依副檔名解析一個檔案：`.txt` 是文字檔公告 (金拍屋等)，其餘當 PDF。 */
+fun parseNoticeFile(file: File): Notice =
+    if (file.name.lowercase().endsWith(".txt")) parseNotice(txtNoticeText(decodeNoticeText(file.readBytes())))
+    else PDDocument.load(file).use { parseNotice(it) }
+
+fun parseNotice(input: NoticeText): Notice {
+    val fullText = input.fullText
+    val sortedText = input.sortedText
     val biddingDateTime = extractBiddingDateTime(fullText)
     val openingPlace = extractOpeningPlace(sortedText)
 
-    val positioned = positionedLines(document)
-    val landCells = CellPool(extractLandCells(positioned))
-    val buildingCells = CellPool(extractBuildingCells(positioned))
+    val tfasc = isTfascNotice(fullText)
+    val landCells = CellPool(if (tfasc) input.landCells.map { it.copy(price = withYuan(it.price)) } else input.landCells)
+    val buildingCells = CellPool(
+        if (tfasc) input.buildingCells.map { it.copy(buildingNumber = normalizeTfascNumber(it.buildingNumber), price = withYuan(it.price)) }
+        else input.buildingCells
+    )
     val sections = splitBatches(getAttachmentText(sortedText))
+    // 金拍屋的建號在解析時去掉補零 (內文寫「8242建號」才比對得到)，輸出時換回表格原字串「08242-000」
+    val originalBuildingNumbers = input.buildingCells.associate { normalizeTfascNumber(it.buildingNumber) to it.buildingNumber }
     val batches = sections.map { parseBatch(it, landCells, buildingCells, anyBatch = sections.size == 1) }
-    val caseNumber = batches.map { it.caseNumber }.firstOrNull { it.isNotBlank() } ?: ""
+        .map { b ->
+            if (!tfasc) b
+            else b.copy(buildingResults = b.buildingResults.map { it.copy(buildingNumber = originalBuildingNumbers[it.buildingNumber] ?: it.buildingNumber) })
+        }
+    // 金拍屋公告的法院案號以主旨為準：附表標題可能少了「助」(133 號主旨「司執助申字」、附表「司執字」)；
+    // 主旨字別裡的股別拿掉，和法院公告的案號寫法一致
+    val (subjectCase, subjectSection) = if (tfasc) extractSubjectCourtCase(fullText) else Pair("", "")
+    val caseNumber = subjectCase.ifBlank {
+        batches.map { it.caseNumber }.firstOrNull { it.isNotBlank() } ?: ""
+    }
     val owners = batches.map { it.owner }.filter { it.isNotBlank() }.distinct()
     return Notice(
         caseNumber = caseNumber,
         owner = owners.singleOrNull() ?: "",
         biddingDateTime = biddingDateTime,
         openingPlace = openingPlace,
-        section = extractSection(sortedText),
+        // 金拍屋公告沒有「股別：」那一行，股別在法院案號的字別裡 (「司執凌字」→ 凌)
+        section = extractSection(sortedText).ifBlank { subjectSection },
         batches = batches,
-        warnings = computeNoticeWarnings(sortedText, biddingDateTime, openingPlace, batches)
+        warnings = computeNoticeWarnings(sortedText, biddingDateTime, openingPlace, batches, caseNumber),
+        tfascCaseNumber = if (tfasc) extractTfascCaseNumber(fullText) else "",
+        source = (if (tfasc) "tfasc-" else "court-") + input.format,
+        court = extractCourt(fullText, tfasc)
     )
+}
+
+// ---------------------------------------------------------------------------------------------
+// txt 公告 (金拍屋：台灣金融資產服務公司的拍賣公告)
+// ---------------------------------------------------------------------------------------------
+
+/**
+ * txt 公告的位元組轉成文字：UTF-8 (不合法就不是) 或 Big5 (Windows CP950，金拍屋的 txt 是這個)。
+ * 開頭的 UTF-8 BOM 去掉。
+ */
+fun decodeNoticeText(bytes: ByteArray): String {
+    val utf8 = try {
+        Charsets.UTF_8.newDecoder()
+            .onMalformedInput(java.nio.charset.CodingErrorAction.REPORT)
+            .onUnmappableCharacter(java.nio.charset.CodingErrorAction.REPORT)
+            .decode(java.nio.ByteBuffer.wrap(bytes)).toString()
+    } catch (e: java.nio.charset.CharacterCodingException) {
+        null
+    }
+    return (utf8 ?: String(bytes, charset("x-windows-950"))).removePrefix("﻿")
+}
+
+/** txt 排版系統的控制碼行 (「~T40X0L2」「~T64X4L25;」)，不是公告內容。 */
+val TXT_LAYOUT_CODE = Regex("""^~T[0-9A-Z;]*$""")
+
+fun isBoxChar(c: Char) = c in '─'..'╿'
+
+/** 全形數字轉半形 (「１５９８建號」→「1598建號」)。 */
+fun halfWidthDigits(s: String): String = s.map { if (it in '０'..'９') it - '０'.code + '0'.code else it }.joinToString("")
+
+/** 去掉前後空白，含全形空白。 */
+fun trimAll(s: String): String = s.trim { it.isWhitespace() || it == '　' }
+
+/**
+ * 框線表格的一行切成各欄 (以「│」分隔，左右框線外不算)；只有框線字元的欄 (「├───┼」) 是空的。
+ * 「│１│新北市│土城區  │石門  │      │196 …│」→ ["1"…] 由呼叫端先轉半形；這裡回傳 ["１", "新北市", "土城區", "石門", "", "196", …]。
+ */
+fun gridCells(line: String): List<String> {
+    val parts = line.split('│').drop(1)
+    val cells = if (line.trimEnd().endsWith('│')) parts.dropLast(1) else parts
+    return cells.map { cell -> trimAll(cell).takeUnless { it.all { c -> isBoxChar(c) || c.isWhitespace() || c == '　' } } ?: "" }
+}
+
+/**
+ * txt 公告：框線表格每一行的各欄以空白接起來，變成和 PDF 依版面排序後一樣的文字；框線行與排版控制碼去掉，
+ * 全形數字轉半形、全形空白轉一般空白。土地與建物表格依欄位直接取出格子 (欄內拆行接回)，不用猜欄位位置：
+ * - 土地：編號 縣市 鄉鎮市區 段 小段 地號 地目 面積 權利範圍 最低拍賣價格；
+ * - 建物：編號 建號 基地坐落/建物門牌 建築式樣 樓層面積 附屬建物 權利範圍 最低拍賣價格。
+ * 每列從編號欄有數字的那一行起，到「備考」為止。
+ */
+fun txtNoticeText(raw: String): NoticeText {
+    val lines = raw.replace("\r\n", "\n").replace('\r', '\n').lines()
+        .map { halfWidthDigits(it) }
+        .filterNot { TXT_LAYOUT_CODE.matches(trimAll(it)) }
+
+    val sorted = mutableListOf<String>()
+    val landCells = mutableListOf<LandCells>()
+    val buildingCells = mutableListOf<BuildingCells>()
+    var table = ""          // "land" / "building" / ""
+    var batch: String? = null
+    var row: MutableList<MutableList<String>>? = null   // 這一列每一欄逐行的片段
+    var inRemark = false
+
+    fun finishRow() {
+        val r = row ?: return
+        row = null
+        fun joined(i: Int) = r.getOrNull(i)?.joinToString("") ?: ""
+        if (table == "land") {
+            landCells.add(LandCells(joined(5), joined(8), joined(9), batch))
+        } else if (table == "building") {
+            buildingCells.add(
+                BuildingCells(
+                    buildingNumber = joined(1),
+                    floorArea = joinCellLines(r.getOrNull(4) ?: emptyList()),
+                    annex = joinCellLines(r.getOrNull(5) ?: emptyList()),
+                    location = joined(2),
+                    structure = joined(3),
+                    scope = joined(6),
+                    price = joined(7)
+                )
+            )
+        }
+    }
+
+    for (line in lines) {
+        if (!line.contains('│')) {
+            // 框線行 (「├─┼──┤」「┌───┐」) 不是內容
+            if (line.any { isBoxChar(it) } && line.all { isBoxChar(it) || it.isWhitespace() || it == '　' }) continue
+            sorted.add(line.replace('　', ' '))
+            continue
+        }
+        val cells = gridCells(line)
+        val text = cells.filter { it.isNotEmpty() }.joinToString(" ") { it.replace('　', ' ') }
+        if (text.isNotEmpty()) sorted.add(text)
+
+        val compact = cells.joinToString("").replace(Regex("""[\s　]"""), "")
+        BATCH_HEADER_REGEX.find(compact)?.let { finishRow(); batch = batchLabel(it) }
+        when {
+            compact.contains("鄉鎮市區") && compact.contains("地號") -> { finishRow(); table = "land"; continue }
+            compact.contains("附屬建物") -> { finishRow(); table = "building"; continue }
+            Regex("""^(?:點交|使用情形|備註)""").containsMatchIn(compact) -> { finishRow(); table = ""; continue }
+        }
+        if (table.isEmpty()) continue
+        val columns = if (table == "land") 10 else 8
+        if (cells.size < columns) {
+            // 只有兩三欄的是「備考」列，這一列到此為止
+            if (cells.any { it.replace(Regex("""\s"""), "") == "備考" }) inRemark = true
+            continue
+        }
+        if (cells[0].isNotEmpty() && cells[0].all { it.isDigit() }) {
+            finishRow(); row = MutableList(columns) { mutableListOf() }; inRemark = false
+        }
+        val current = row ?: continue
+        if (inRemark) continue
+        for (i in 0 until columns) cells[i].takeIf { it.isNotEmpty() }?.let { current[i].add(it.replace('　', ' ').trim()) }
+    }
+    finishRow()
+
+    val text = sorted.joinToString("\n")
+    return NoticeText("txt", text, text, landCells, buildingCells)
+}
+
+// ---------------------------------------------------------------------------------------------
+// 金拍屋公告 (txt 與 PDF 共用)
+// ---------------------------------------------------------------------------------------------
+
+/** 金拍屋表格的價格不寫「元」(「45,550,000」)，補上才和法院公告的「45,550,000元」一樣。 */
+fun withYuan(price: String): String = if (price.matches(Regex("""\d{1,3}(?:,\d{3})+|\d+"""))) price + "元" else price
+
+/**
+ * 金拍屋的地號、建號補零到固定位數 (地號 4+4 位、建號 5+3 位)，去掉補的零：
+ * 「0062-0002」→「62-2」、「0742-0000」→「742」、「08242-000」→「8242」、「16174-」→「16174」。其他寫法不變。
+ * 只用在比對 (內文寫「8242建號」)；輸出的地號、建號保留原字串 (使用者確認，2026-12-12)。
+ */
+fun normalizeTfascNumber(number: String): String {
+    val m = Regex("""^(\d{4,5})-(\d{0,4})$""").matchEntire(number) ?: return number
+    val main = m.groupValues[1].trimStart('0').ifEmpty { "0" }
+    val sub = m.groupValues[2].trimStart('0')
+    return if (sub.isEmpty()) main else "$main-$sub"
+}
+
+/** 台灣金融資產服務公司 (金拍屋) 的公告：發文單位不是法院，主旨同時有該公司的案號與法院案號。 */
+fun isTfascNotice(fullText: String): Boolean =
+    Regex("""[台臺]灣金融資產服務股份有限公司""").containsMatchIn(fullText.replace(Regex("""\s+"""), ""))
+
+/**
+ * 案號統一成法院附表的寫法：(「114」,「司執」,「176422」)、(「115」,「司執助」,「19489」)
+ * → 「114年司執字176422號」「115年司執助字019489號」(不寫「度」「第」，號碼補到 6 位)。
+ */
+fun normalizeCaseNumber(year: String, word: String, number: String): String = "${year}年${word}字${number.padStart(6, '0')}號"
+
+/**
+ * 金拍屋案號的字別 = 法院字別 + 股別：「司執凌」→ (司執, 凌)、「司執助申」→ (司執助, 申) (助 = 囑託，法院公告也寫「司執助字」)。
+ * 法院公告的案號不含股別 (股別另寫在「股別：凌股」)，去掉股別後同一案件兩邊的案號才一樣。
+ * 不是「司執」開頭的字別原樣保留、股別為 ""。
+ */
+fun splitCaseWord(word: String): Pair<String, String> {
+    if (!word.startsWith("司執")) return Pair(word, "")
+    val base = if (word.startsWith("司執助")) "司執助" else "司執"
+    return Pair(base, word.removePrefix(base))
+}
+
+/**
+ * 金拍屋主旨中的法院案號與股別：「（新北地方法院案號：114年度司執凌字第176422號）」→ ("114年司執字176422號", "凌")；
+ * 找不到為 ("", "")。
+ */
+fun extractSubjectCourtCase(fullText: String): Pair<String, String> {
+    val compact = halfWidthDigits(fullText).replace(Regex("""[\s　]+"""), "")
+    val m = Regex("""法院案號[:：](?<year>\d{2,3})年度?(?<word>[^\d字]{1,8})字第?(?<number>\d+)號""").find(compact) ?: return Pair("", "")
+    val (word, section) = splitCaseWord(m.groups["word"]!!.value)
+    return Pair(normalizeCaseNumber(m.groups["year"]!!.value, word, m.groups["number"]!!.value), section)
+}
+
+/** 福建省的地方法院；其餘都是「臺灣○○地方法院」。 */
+val FUJIAN_COURTS = setOf("金門", "連江")
+
+/**
+ * 執行法院，統一寫成「臺灣臺北地方法院」(台 → 臺，補上「臺灣」/「福建」)。
+ * 法院公告取標題 (「臺灣臺北地方法院公告」)；金拍屋取主旨的「臺北地方法院案號」(常省略「臺灣」)。找不到為 ""。
+ */
+fun extractCourt(fullText: String, tfasc: Boolean): String {
+    val compact = fullText.replace(Regex("""[\s　]+"""), "")
+    val regex = if (tfasc) Regex("""(?<name>[^\d（(：:，。、]{2})地方法院案號""")
+        else Regex("""(?:[臺台]灣|福建)(?<name>[^\d（(：:，。、]{2})地方法院""")
+    val name = regex.find(compact)?.groups?.get("name")?.value?.replace('台', '臺') ?: return ""
+    return (if (name in FUJIAN_COURTS) "福建" else "臺灣") + name + "地方法院"
+}
+
+/** 金拍屋的發文字號 (「發文字號：115板金職二字第151號」「發 文 字 號 ： 115北金職九字第 136號」)；找不到為 ""。 */
+fun extractTfascCaseNumber(fullText: String): String {
+    val compact = halfWidthDigits(fullText).replace(Regex("""[ \t　]+"""), "")
+    return Regex("""發文字號[:：](?<no>\d{2,3}\S{1,10}?字第?\d+號)""").find(compact)?.groups?.get("no")?.value ?: ""
 }
 
 /** 使用情形、備註說是未登記建物的句子。 */
@@ -520,6 +906,9 @@ fun parseBatch(
     )
 }
 
+/** 可以解析的公告檔：PDF 或 txt。 */
+fun isNoticeFile(file: File): Boolean = file.name.lowercase().let { it.endsWith(".pdf") || it.endsWith(".txt") }
+
 fun main(args: Array<String>) {
     // 徹底關閉 PDFBox / FontBox 冗長 Log 與 Warning
     System.setProperty("org.apache.commons.logging.Log", "org.apache.commons.logging.impl.NoOpLog")
@@ -546,10 +935,8 @@ fun main(args: Array<String>) {
             kotlin.system.exitProcess(1)
         }
         try {
-            PDDocument.load(pdfFile).use { document ->
-                val notice = parseNotice(document)
-                printJson(notice, renderReport(notice))
-            }
+            val notice = parseNoticeFile(pdfFile)
+            printJson(notice, renderReport(notice))
         } catch (e: Exception) {
             System.err.println("Error parsing file $pdfPath: ${e.message}")
             kotlin.system.exitProcess(1)
@@ -563,10 +950,10 @@ fun main(args: Array<String>) {
     println("==================================================")
 
     val pdfFiles = if (fileArgs.isNotEmpty()) {
-        fileArgs.map { File(it) }.filter { it.exists() && it.name.lowercase().endsWith(".pdf") }
+        fileArgs.map { File(it) }.filter { it.exists() && isNoticeFile(it) }
     } else {
         val projectDir = File("tests/fixtures")
-        projectDir.listFiles { _, name -> name.lowercase().endsWith(".pdf") }?.sortedBy { it.name } ?: emptyList()
+        projectDir.listFiles { f -> isNoticeFile(f) }?.sortedBy { it.name } ?: emptyList()
     }
 
     if (pdfFiles.isEmpty()) {
@@ -581,9 +968,7 @@ fun main(args: Array<String>) {
         println("📄 檔案 File [${fileIndex + 1}/${pdfFiles.size}]：${pdfFile.name}")
 
         try {
-            PDDocument.load(pdfFile).use { document ->
-                print(renderReport(parseNotice(document)))
-            }
+            print(renderReport(parseNoticeFile(pdfFile)))
         } catch (e: Exception) {
             println("==================================================")
             println("解析檔案 File ${pdfFile.name} 時發生錯誤 (Error parsing file)：" + e.message)
@@ -611,7 +996,9 @@ fun renderReport(notice: Notice): String {
     val separator = "=================================================="
 
     // PDF 層 (一位債務人的一個拍賣案)
+    if (notice.court.isNotBlank()) line("   🏛️ 法院 Court: " + notice.court)
     if (notice.caseNumber.isNotBlank()) line("   📁 案號 Case Number: " + notice.caseNumber)
+    if (notice.tfascCaseNumber.isNotBlank()) line("   🏦 金拍屋案號 TFASC Case Number: " + notice.tfascCaseNumber)
     if (notice.owner.isNotBlank()) line("   👤 財產所有人 Owner: " + notice.owner)
     if (notice.biddingDateTime.isNotBlank()) line("   ⏰ 投標日時間 Bidding Date & Time: " + notice.biddingDateTime)
     if (notice.openingPlace.isNotBlank()) line("   📍 開標地點 Opening Place: " + notice.openingPlace)
@@ -939,9 +1326,9 @@ fun extractSplitRightScope(lines: List<String>, rowIndex: Int): String {
 const val RIGHT_SCOPE_HEAD =
     """(?<![\d.,])(?:公同共有(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)?|公同共|公同|公|(?:全部|\d+/\d+|\d+(?:\s*萬)?(?:\s*分(?:\s*之(?:\s*\d+)?)?)?)(?:[(（][公同共有]*[)）]?)?)"""
 
-/** 完整的權利範圍：「全部」「1/2」「X分之Y」(X 可寫成「96萬」)，可帶「公同共有」前綴或「(公同共有)」後綴。 */
+/** 完整的權利範圍：「全部」「全部(1分之1)」「1/2」「X分之Y」(X 可寫成「96萬」)，可帶「公同共有」前綴或「(公同共有)」後綴。 */
 fun isCompleteRightScope(scope: String): Boolean =
-    scope.matches(Regex("""(?:公同共有)?(?:全部|\d+/\d+|\d+萬?分之\d+)(?:[(（]公同共有[)）])?"""))
+    scope.matches(Regex("""(?:公同共有)?(?:全部(?:[(（]1分之1[)）])?|\d+/\d+|\d+萬?分之\d+)(?:[(（]公同共有[)）])?"""))
 
 // 提取最低拍賣價格 (如：717,000元, 3,072,000元, 8,300,000元)
 fun extractMinimalPrice(text: String): String {
@@ -965,9 +1352,10 @@ fun extractPositionSortedText(document: PDDocument): String {
     }
     stripper.sortByPosition = true
     // 不換行空白 (U+00A0) 不算 \s：「吳興 \u00A0三 61-6」這種列會整列比對不到，先換成一般空白
-    return stripper.getText(document).replace('\u00A0', ' ').lines()
+    // 全形空白 (U+3000) 也一樣 (金拍屋表格「　　　4,526.00」)
+    return stripper.getText(document).replace('\u00A0', ' ').replace('\u3000', ' ').lines()
         .map { it.trim() }
-        .filterNot { it.matches(Regex("""第[一二三四五六七八九十\d]{1,4}頁|[(（]續上頁[)）]""")) }
+        .filterNot { PAGE_MARK_LINE.matches(it) }
         .joinToString("\n")
 }
 
@@ -979,10 +1367,17 @@ fun normalizeBatchNumber(raw: String): String =
     raw.map { c -> if (c in '０'..'９' || c in 'Ａ'..'Ｚ' || c in 'ａ'..'ｚ') (c.code - 0xFEE0).toChar() else c }
         .joinToString("").uppercase()
 
-/** 「標別: X」標題。X 可為數字 (1, 2, 10)、天干 (甲乙丙丁…)、或英文字母 (A, B, C…)。 */
+/**
+ * 標別標題：法院公告的「標別: X」(X 可為數字 1、2、10，天干甲乙丙丁…，或英文字母 A、B、C…)，
+ * 或金拍屋公告自成一行的「1標：」「2標：」。標別用 [batchLabel] 取出。
+ */
 val BATCH_HEADER_REGEX = Regex(
-    """標[ \t]*別[ \t]*[:：][ \t]*(?<batch>[0-9０-９]+|[甲乙丙丁戊己庚辛壬癸]|[A-Za-zＡ-Ｚａ-ｚ])(?![0-9０-９A-Za-zＡ-Ｚａ-ｚ])"""
+    """(?m)標[ \t]*別[ \t]*[:：][ \t]*(?<batch>[0-9０-９]+|[甲乙丙丁戊己庚辛壬癸]|[A-Za-zＡ-Ｚａ-ｚ])(?![0-9０-９A-Za-zＡ-Ｚａ-ｚ])""" +
+        """|^[ \t]*(?<tfascBatch>[0-9０-９]+|[甲乙丙丁戊己庚辛壬癸])[ \t]*標[ \t]*[:：][ \t]*$"""
 )
+
+/** [BATCH_HEADER_REGEX] 比對到的標別 (已轉半形大寫)。 */
+fun batchLabel(m: MatchResult): String = normalizeBatchNumber((m.groups["batch"] ?: m.groups["tfascBatch"])!!.value)
 
 /**
  * 附表區塊：自「附表：」(附表表格的標題) 起；找不到時退回第一個「附表」，再找不到則為全文。
@@ -1008,19 +1403,57 @@ fun splitBatches(attachmentText: String): List<BatchSection> {
     if (headers.isEmpty()) return listOf(BatchSection(null, attachmentText))
     return headers.mapIndexed { i, m ->
         val end = if (i + 1 < headers.size) headers[i + 1].range.first else attachmentText.length
-        BatchSection(normalizeBatchNumber(m.groups["batch"]!!.value), attachmentText.substring(m.range.last + 1, end))
+        BatchSection(batchLabel(m), attachmentText.substring(m.range.last + 1, end))
     }
 }
 
 /** 保證金金額 (如：「三、保證金新台幣：154,000元。」→ "154,000元")；找不到為 ""。 */
 fun extractDeposit(text: String): String =
     Regex("""保\s*證\s*金\s*(?:金\s*額)?\s*[:：]?\s*(?:新\s*[台臺]\s*幣)?\s*[:：]?\s*(?<amount>\d{1,3}(?:,\d{3})+|\d+)\s*元""")
-        .find(text)?.let { it.groups["amount"]!!.value + "元" } ?: ""
+        .find(text)?.let { it.groups["amount"]!!.value + "元" }
+        ?: chineseAmountAfter(Regex("""保\s*證\s*金\s*(?:金\s*額)?\s*[:：]?\s*(?:新\s*[台臺]\s*幣)?\s*[:：]?\s*"""), text)
 
 /** 拍賣最低價額合計 (如：「二、拍賣最低價額合計新台幣：42,760,000元」→ "42,760,000元")；找不到為 ""。 */
 fun extractMinimalPriceTotal(text: String): String =
-    Regex("""最\s*低\s*(?:拍\s*賣\s*)?價\s*額?\s*合\s*計\s*(?:新\s*[台臺]\s*幣)?\s*[:：]?\s*(?<amount>\d{1,3}(?:,\d{3})+|\d+)\s*元""")
-        .find(text)?.let { it.groups["amount"]!!.value + "元" } ?: ""
+    Regex("""(?:最\s*低\s*(?:拍\s*賣\s*)?|應\s*買\s*)價\s*額?\s*合\s*計\s*(?:新\s*[台臺]\s*幣)?\s*[:：]?\s*(?<amount>\d{1,3}(?:,\d{3})+|\d+)\s*元""")
+        .find(text)?.let { it.groups["amount"]!!.value + "元" }
+        ?: chineseAmountAfter(Regex("""(?:最\s*低\s*(?:拍\s*賣\s*)?|應\s*買\s*)價\s*額?\s*合\s*計\s*(?:新\s*[台臺]\s*幣)?\s*[:：]?\s*"""), text)
+
+/** 中文大寫或小寫數字的金額字元。 */
+const val CHINESE_AMOUNT_CHARS = "零〇壹貳參叁肆伍陸柒捌玖拾佰仟萬億一二兩三四五六七八九十百千"
+
+/**
+ * 中文數字的金額換成整數：「玖佰柒拾捌萬」→ 9780000、「壹佰玖拾伍萬陸仟」→ 1956000、「貳仟肆佰柒拾肆萬壹仟」→ 24741000；
+ * 有不認得的字時為 null。
+ */
+fun chineseAmountToLong(s: String): Long? {
+    val digits = mapOf(
+        '零' to 0, '〇' to 0, '壹' to 1, '一' to 1, '貳' to 2, '二' to 2, '兩' to 2, '參' to 3, '叁' to 3, '三' to 3,
+        '肆' to 4, '四' to 4, '伍' to 5, '五' to 5, '陸' to 6, '六' to 6, '柒' to 7, '七' to 7, '捌' to 8, '八' to 8, '玖' to 9, '九' to 9
+    )
+    val units = mapOf('拾' to 10L, '十' to 10L, '佰' to 100L, '百' to 100L, '仟' to 1000L, '千' to 1000L)
+    if (s.isEmpty()) return null
+    var yi = 0L         // 億的部分
+    var wan = 0L        // 萬的部分
+    var section = 0L    // 目前這一段 (萬以下)
+    var digit = -1L     // 還沒乘上單位的數字
+    for (c in s) {
+        when {
+            c in digits -> digit = digits[c]!!.toLong()
+            c in units -> { section += (if (digit < 0) 1 else digit) * units[c]!!; digit = -1 }
+            c == '萬' -> { wan = section + maxOf(digit, 0); section = 0; digit = -1 }
+            c == '億' -> { yi = wan * 10_000 + section + maxOf(digit, 0); wan = 0; section = 0; digit = -1 }
+            else -> return null
+        }
+    }
+    return yi * 100_000_000 + wan * 10_000 + section + maxOf(digit, 0)
+}
+
+/** `label` 之後的中文數字金額 (「保證金新台幣：壹佰玖拾伍萬陸仟元」) 寫成「1,956,000元」；找不到為 ""。 */
+fun chineseAmountAfter(label: Regex, text: String): String {
+    val m = Regex(label.pattern + "(?<amount>[$CHINESE_AMOUNT_CHARS]+)\\s*元").find(text) ?: return ""
+    return chineseAmountToLong(m.groups["amount"]!!.value)?.let { formatYuan(it) } ?: ""
+}
 
 /**
  * 附表表頭的案號與財產所有人 (如：「115年司執字125891號 財產所有人：蕭宇筌」)。
@@ -1028,7 +1461,7 @@ fun extractMinimalPriceTotal(text: String): String =
  */
 fun extractCaseNumberAndOwner(text: String): Pair<String, String> {
     val lines = text.lines()
-    val headerRegex = Regex("""(?<case>\d{2,3}\s*年\s*度?\s*\S{0,8}?字\s*第?\s*\d+\s*號)\s*(?:財\s*產\s*所\s*有\s*人|債\s*務\s*人)\s*[:：]\s*(?<owner>.*)$""")
+    val headerRegex = Regex("""(?<case>\d{2,3}\s*年\s*度?\s*\S{0,8}?字\s*第?\s*\d+\s*號)[\s\u3000]*(?:財\s*產\s*所\s*有\s*人|債\s*務\s*人)\s*[:：]\s*(?<owner>.*)$""")
     for ((i, line) in lines.withIndex()) {
         val m = headerRegex.find(line) ?: continue
         val owner = StringBuilder(m.groups["owner"]!!.value.trim())
@@ -1450,7 +1883,7 @@ fun shareSaleTargets(statements: List<ShareSaleStatement>): ShareSaleTargets {
 
 /** 權利範圍是全部 (「全部」「1分之1」「公同共有1分之1」「1分之1(公同共有)」)，不是應有部分。 */
 fun isWholeScope(scope: String): Boolean =
-    scope.matches(Regex("""(?:公同共有)?(?:全部|1分之1)(?:[(（]公同共有[)）])?"""))
+    scope.matches(Regex("""(?:公同共有)?(?:全部(?:[(（]1分之1[)）])?|1分之1)(?:[(（]公同共有[)）])?"""))
 
 /**
  * 在文字中找符合 `pattern` 的說法 (如「本件係變價分割共有物，依民法第830條第2項準用第824條第7項規定，共有人有優先承買權…」)：
@@ -1536,23 +1969,29 @@ fun extractSection(text: String): String {
     return Regex("""股別[:：](?<name>[^股:：]{1,3})股""").find(compact)?.groups?.get("name")?.value ?: ""
 }
 
+/** 金拍屋公告的「本公司」換成公司名稱 (「本公司投開標室」→「台灣金融資產服務股份有限公司投開標室」)。 */
+fun withCompanyName(place: String, compact: String): String =
+    if (isTfascNotice(compact)) place.replace("本公司", "台灣金融資產服務股份有限公司") else place
+
 fun extractRawOpeningPlace(text: String): String {
     val compact = text.replace(Regex("""\s+"""), "")
     val opening = Regex("""開標日[、，]?時及場所[:：].*?在(?<place>.+?)當眾開標""").find(compact)
         ?.groups?.get("place")?.value ?: return ""
     val biddingPlace = Regex("""投標日[、，]?時及場所[:：].*?投入(?<place>[^。]+)""").find(compact)
         ?.groups?.get("place")?.value?.replace(Regex("""(?:標匭|標櫃)?內$"""), "") ?: ""
-    if (opening.contains("前開處所") && biddingPlace.isNotBlank()) return biddingPlace
+    if ((opening.contains("前開處所") || opening.contains("同上")) && biddingPlace.isNotBlank()) return withCompanyName(biddingPlace, compact)
     val address = Regex("""[（(]地址[:：][^）)]+[）)]""").find(biddingPlace)?.value
     if (address != null) return opening.replace(Regex("""[（(]地址同投標場所[）)]"""), address)
-    return opening
+    return withCompanyName(opening, compact)
 }
 
 /** 地下樓層標成 B1、B2… (「地下一層」「地下2樓」「地下三層」→ B1、B2、B3)；層數不是數字時保留「地下X樓」。 */
 fun basementFloor(num: Int?, raw: String): String = if (num != null) "B$num" else "地下${raw}樓"
 
 // 提取總樓層與所在樓層資訊
-fun extractFloorInfo(blockText: String): Pair<Int?, String> {
+fun extractFloorInfo(text: String): Pair<Int?, String> {
+    // 樓層面積欄的冒號有半形也有全形 (「7層:」「1層 ：73.86」「二層：92.35」)，統一成半形再比對
+    val blockText = text.replace('：', ':')
     if (blockText.contains("共同使用部分") || blockText.contains("公設")) {
         return Pair(null, "")
     }
@@ -1679,7 +2118,7 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
     }
 
     // 計算面積欄位中出現的樓層數 (例如 一層: ..., 二層: ..., 三層: ...)
-    val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*:""").findAll(blockText).toList()
+    val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*[:：]""").findAll(blockText).toList()
     val distinctAreaFloors = areaFloorMatches.size
 
     // 規則 1: 關鍵字明確標註。面積欄的項目 (「電梯樓梯間: 6.14」「騎樓: 15.12」) 是空間的用途，不是建物型態，
@@ -1763,6 +2202,7 @@ fun parseLandLocations(
     val lines = attachmentText.lines()
 
     var isInsideLandTable = false
+    val seenLines = mutableSetOf<Int>()
 
     val regexes = listOf(
         Regex("""(?:\d+\s+)?(?:(?<county>[\u4e00-\u9fa5]{2,3}[縣市]))?\s*(?:(?<district>[\u4e00-\u9fa5]{2,4}[區市鎮鄉]))?\s*(?<section>[\u4e00-\u9fa5]{2,8})(?:段)?\s+(?:(?<subSection>[\u4e00-\u9fa50-9]+小段)?\s+)?(?<landNo>\d+(?:-\d+)?)\s+"""),
@@ -1819,7 +2259,11 @@ fun parseLandLocations(
                         
                         val fullSection = section + "段"
 
-                        if (results.any { it.section == fullSection && it.landNumber == landNo }) continue
+                        // 同一地號已經有了就跳過 (同一行被兩個 regex 都比對到)；但表格格子還有這個地號，
+                        // 代表表格真的有兩列同地號 (金拍屋 133：0062-0002 分成兩列，各是不同建號的基地持分)
+                        if (results.any { it.section == fullSection && it.landNumber == landNo } &&
+                            (seenLines.contains(index) || !landCells.has { it.landNumber == landNo })) continue
+                        seenLines.add(index)
 
                         val windowText = (index..minOf(index + 15, lines.size - 1)).joinToString(" ") { lines[it] }
                         // 依欄位位置取出的地號、權利範圍與價格 (拆行已接回) 優先，不完整時才用版面排序的文字
@@ -1881,7 +2325,8 @@ fun extractBuildingArea(rowText: String): Pair<BigDecimal?, BigDecimal> {
     val total = Regex("""合\s*計\s*[:：]\s*(?<v>$number)""").find(rowText)
         ?.groups?.get("v")?.value?.toBigDecimal() ?: return Pair(null, BigDecimal.ZERO)
     // 「陽台7.14」「陽台: 25.37」「陽臺，面積15.43」「平台8.19」「平台:5.41」「平台(8.51)」
-    val balconies = Regex("""[陽平]\s*[台臺]\s*(?:[，,]\s*)?(?:面\s*積\s*)?[:：(（]?\s*(?<v>$number)""").findAll(rowText)
+    // 金拍屋：「陽臺(面積：11.52平方公尺)」
+    val balconies = Regex("""[陽平]\s*[台臺]\s*(?:[，,(（]\s*)?(?:面\s*積\s*)?[:：(（]?\s*(?<v>$number)""").findAll(rowText)
         .map { it.groups["v"]!!.value.toBigDecimal() }.toList()
     val balcony = balconies.fold(BigDecimal.ZERO, BigDecimal::add)
     // 樓層面積欄 (「標示: 數字」) 除合計以外的加總剛好等於合計，代表其中的陽台已算進合計
@@ -1934,7 +2379,7 @@ fun extractLandCells(lines: List<List<Glyph>>): List<LandCells> {
     }
     for ((index, line) in lines.withIndex()) {
         val t = lineText(line)
-        BATCH_HEADER_REGEX.find(t)?.let { finishRow(); batch = normalizeBatchNumber(it.groups["batch"]!!.value) }
+        BATCH_HEADER_REGEX.find(t)?.let { finishRow(); batch = batchLabel(it) }
         if (t.contains("鄉鎮市區") && t.contains("地號")) {
             finishRow()
             val header = lines.subList(maxOf(0, index - 2), minOf(lines.size, index + 3)).filter { l -> lineText(l).none { it.isDigit() } }
@@ -1973,6 +2418,7 @@ fun extractLandCells(lines: List<List<Glyph>>): List<LandCells> {
 class CellPool<T>(items: List<T>) {
     private val remaining = items.toMutableList()
     fun take(predicate: (T) -> Boolean): T? = remaining.firstOrNull(predicate)?.also { remaining.remove(it) }
+    fun has(predicate: (T) -> Boolean): Boolean = remaining.any(predicate)
 }
 
 /** 欄位裡的價格要是完整的「1,920,000元」才用。 */
@@ -2030,8 +2476,8 @@ fun xOfWord(line: List<Glyph>, word: String, from: Int = 0): Float? {
 /** 欄的文字：x 在 [from, to) 之間的字 (左緣容許 3 的誤差)。 */
 fun cellText(line: List<Glyph>, from: Float, to: Float) = line.filter { it.x >= from - 3 && it.x < to - 3 }.joinToString("") { it.text }
 
-/** 頁碼與「(續上頁)」：不屬於表格的任何一欄。 */
-val PAGE_MARK_LINE = Regex("""^(?:第[一二三四五六七八九十\d]{1,4}頁|[(（]續上頁[)）])$""")
+/** 頁碼與「(續上頁)」：不屬於表格的任何一欄。金拍屋的頁尾還帶組別 (「第 三 頁 九 組」)。 */
+val PAGE_MARK_LINE = Regex("""^(?:第\s*[一二三四五六七八九十\d]{1,4}\s*頁(?:\s*[一二三四五六七八九十]{1,3}\s*組)?|[(（]續上頁[)）])$""")
 
 fun extractBuildingCells(lines: List<List<Glyph>>): List<BuildingCells> {
     fun text(line: List<Glyph>) = lineText(line)
@@ -2161,6 +2607,8 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
     val bldgIndices = mutableListOf<Pair<Int, String>>()
     var endIdx = lines.size
     val bldgRowRegex = Regex("""^(?:(?<itemNo>\d+)\s+)?(?<bldgNo>\d{2,5})\s+(?<rest>.*)$""")
+    // 金拍屋的建號寫成 5 位建號加 3 位子號，子號常拆到下一行：「1 16174- 臺北市松山區民生 …」接「000 ----」
+    val tfascRowRegex = Regex("""^(?:(?<itemNo>\d+)\s+)?(?<bldgNo>\d{5})-(?:\d{3})?\s+(?<rest>.*)$""")
     // 暫編建號接在下一行開頭時，那一行是同一列的延續，不是另一個建物
     val wrappedTempNumberLines = mutableSetOf<Int>()
 
@@ -2189,6 +2637,11 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
                     continue
                 }
             }
+            val tfasc = tfascRowRegex.find(trimmed)
+            if (tfasc != null) {
+                bldgIndices.add(Pair(i, tfasc.groups["bldgNo"]!!.value.trimStart('0')))
+                continue
+            }
             val m = bldgRowRegex.find(trimmed)
             if (m != null) {
                 val bldgNo = m.groups["bldgNo"]?.value ?: ""
@@ -2209,7 +2662,7 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
         val blockText = blockLines.joinToString("\n")
         
         val firstLine = lines[start].trim()
-        val firstMatch = TEMP_BUILDING_ROW.find(firstLine) ?: bldgRowRegex.find(firstLine)
+        val firstMatch = TEMP_BUILDING_ROW.find(firstLine) ?: tfascRowRegex.find(firstLine) ?: bldgRowRegex.find(firstLine)
         // 暫編建號在下一行開頭 (「449 仙段876、885、8 56、二層陽」) 時，基地坐落從號碼之後接起
         val continuation = blockLines.drop(1).mapIndexed { j, l ->
             if (j == 0 && start + 1 in wrappedTempNumberLines) l.trim().replaceFirst(Regex("""^\d{1,5}\s*"""), "") else l

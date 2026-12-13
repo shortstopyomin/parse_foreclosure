@@ -1,0 +1,103 @@
+{
+  "caseNumber": "114年司執字212117號",
+  "tfascCaseNumber": "115北金職二字第71號",
+  "source": "tfasc-txt",
+  "court": "臺灣臺北地方法院",
+  "owner": "陳薪羽",
+  "biddingDateTime": "115/12/23 10:30",
+  "openingPlace": "台灣金融資產服務股份有限公司投開標室台北市忠孝東路四段300號10樓",
+  "section": "智",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "陳薪羽",
+      "deposit": 4949000,
+      "minimalPriceTotal": 24741000,
+      "landBuildingPriceSum": 24741000,
+      "buildingAreaSqm": 106.01,
+      "buildingAreaPing": 32.07,
+      "floorAreaSqm": 90.55,
+      "floorAreaPing": 27.39,
+      "balconySqm": 15.46,
+      "balconyPing": 4.68,
+      "pricePerPing": 771468.7,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "三、本件係拍賣5404、7368建號建物所有權全部，現由委託人居住使用，參酌司法院編印100年度民事執行實務問題研究專輯第12號之研討結果，因委託人乃實質上債務人，故拍定後點交；"
+      ],
+      "usage": "一、本件拍賣標的5404建號建物據法院現場查封時由委託人林毓琪及其家人同住，有供奉神像及\n祖先牌位，委託人表示無影響交易之特殊情事。經地政人員確認增建部分位於前方，地下室無增建，\n屋內有內梯可通往地下室。債務人林毓琪之姐在場，表示無停車位。50地號土地使用分區為第三種\n住宅區。\n二、本件拍賣標的經向主管機關查詢有無海砂屋、輻射屋、地震或火災受創及建物內有非自然死亡等\n足以影響交易之特殊情事，經臺北市政府消防局115年7月29日北市消調字第11530389\n58號函覆，自95年迄今無火災發生紀錄；經核能安全委員會115年7月28日核輻字第115\n0010831號函覆，非屬放射性污染建築物；經臺北市政府警察局大安分局115年7月29日\n北市警安分刑字第1153074954號函覆，未有非自然死亡之案件；經臺北市建築管理工程處\n115年7月28日北市都建使字第1156149727號函覆，非該處列管之海砂屋或震損建築\n物。\n三、本件係拍賣5404、7368建號建物所有權全部，現由委託人居住使用，參酌司法院編印1\n00年度民事執行實務問題研究專輯第12號之研討結果，因委託人乃實質上債務人，故拍定後點交\n；另7368建號建物因未辦理建築物所有權第一次登記，拍定後無法逕持不動產權利移轉證書辦理\n所有權移轉登記；又依臺北市建築管理工程處115年6月1日北市都建查字第115602476\n6號函，7368建號建物為水平增建既存違章建築(違建位置：停車空間及其他法定空地)，列入分\n期分類處理，列管拆除，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：貳仟肆佰柒拾肆萬壹仟元，以總價最高者得標。\n三、保證金新台幣：肆佰玖拾肆萬玖仟元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "50",
+          "scope": "9700分之380",
+          "minimalPrice": 22656000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "5404",
+          "scope": "全部",
+          "minimalPrice": 2023000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 7,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 90.55,
+          "floorAreaPing": 27.39,
+          "balconySqm": 15.46,
+          "balconyPing": 4.68,
+          "wholeAreaSqm": 106.01,
+          "wholeAreaPing": 32.07,
+          "areaSqm": 106.01,
+          "areaPing": 32.07,
+          "unregistered": false
+        },
+        {
+          "buNumber": "7368",
+          "scope": "全部",
+          "minimalPrice": 62000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 7,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 28.1,
+          "floorAreaPing": 8.5,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 28.1,
+          "wholeAreaPing": 8.5,
+          "areaSqm": 28.1,
+          "areaPing": 8.5,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 7,
+        "locatedFloor": "1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

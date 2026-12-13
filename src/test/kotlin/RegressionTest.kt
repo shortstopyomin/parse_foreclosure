@@ -5,7 +5,6 @@ import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonObject
-import org.apache.pdfbox.pdmodel.PDDocument
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.DynamicContainer
@@ -14,7 +13,7 @@ import org.junit.jupiter.api.TestFactory
 import java.io.File
 
 /**
- * Regression tests over every PDF in tests/fixtures, at two levels:
+ * Regression tests over every notice (PDF or txt) in tests/fixtures, at two levels:
  *
  * 1. **Expected** (`tests/expected/<name>.json`): the fields the user has checked by hand — 標別, 地號,
  *    建號, 權利範圍, 最低拍賣價格, 凶宅, 持分… Only the keys written there are compared; arrays must
@@ -22,6 +21,10 @@ import java.io.File
  * 2. **Snapshot** (`tests/snapshots/<name>.json` + `<name>.report.txt`): the whole `--json` output,
  *    so any change at all shows up. When a change is intended, regenerate with
  *    `./gradlew test -PupdateSnapshots` and review the git diff.
+ *
+ * 3. **Contract**: what api-core relies on, the same for every source (法院 PDF、金拍屋 PDF、金拍屋 txt):
+ *    the same keys at every level, `caseNumber` written one way (no 股別, so one case from two sources
+ *    gets one number), `court` and `section` present, land + building prices adding up to the total.
  *
  * `./gradlew test -PdraftExpected` writes `tests/expected/<name>.json` for fixtures that have none,
  * from the current output — a draft the user must review before it is committed.
@@ -35,7 +38,7 @@ class RegressionTest {
     private val pretty = Json { prettyPrint = true; prettyPrintIndent = "  " }
 
     private fun pdfs(): List<File> =
-        fixtures.listFiles { f -> f.name.lowercase().endsWith(".pdf") }!!.sortedBy { it.name }
+        fixtures.listFiles { f -> isNoticeFile(f) }!!.sortedBy { it.name }
 
     @TestFactory
     fun fixtures(): List<DynamicContainer> {
@@ -49,17 +52,18 @@ class RegressionTest {
                 name, listOf(
                     DynamicTest.dynamicTest("expected") { checkExpected(name, parsed.first) },
                     DynamicTest.dynamicTest("snapshot") { checkSnapshot(name, parsed.first, parsed.second) },
+                    DynamicTest.dynamicTest("contract") { checkContract(name, parsed.first) },
                 )
             )
         }
     }
 
     /** The `--json` output without `report`, and `report` on its own (so its diffs stay readable). */
-    private fun parse(pdf: File): Pair<JsonObject, String> = PDDocument.load(pdf).use { document ->
-        val notice = parseNotice(document)
+    private fun parse(file: File): Pair<JsonObject, String> {
+        val notice = parseNoticeFile(file)
         val report = renderReport(notice)
         val json = Json.parseToJsonElement(noticeJson(notice, report)).jsonObject
-        JsonObject(json - "report") to report
+        return JsonObject(json - "report") to report
     }
 
     private fun checkSnapshot(name: String, json: JsonObject, report: String) {
@@ -75,6 +79,11 @@ class RegressionTest {
         assertTrue(jsonFile.exists(), "no snapshot for $name: run ./gradlew test -PupdateSnapshots")
         assertEquals(jsonFile.readText(), actualJson, "$name JSON output changed (see git diff after -PupdateSnapshots)")
         assertEquals(reportFile.readText(), report, "$name report changed (see git diff after -PupdateSnapshots)")
+    }
+
+    private fun checkContract(name: String, json: JsonObject) {
+        val problems = contractProblems(json)
+        if (problems.isNotEmpty()) throw AssertionError("$name breaks the JSON contract:\n  " + problems.joinToString("\n  "))
     }
 
     private fun checkExpected(name: String, json: JsonObject) {
@@ -96,7 +105,7 @@ class RegressionTest {
 
     companion object {
         /** The fields a drafted expected file keeps: the core of what the parser is for. */
-        val NOTICE_FIELDS = listOf("caseNumber", "biddingDateTime", "section")
+        val NOTICE_FIELDS = listOf("caseNumber", "court", "tfascCaseNumber", "source", "biddingDateTime", "section")
         val BATCH_FIELDS = listOf(
             "batchNumber", "deposit", "minimalPriceTotal", "buildingAreaSqm",
             "handover", "parkingHandover", "commonAreaHandover",
@@ -107,6 +116,67 @@ class RegressionTest {
             "buNumber", "scope", "minimalPrice", "shareSale", "totalFloors", "locatedFloor",
             "buildingType", "commonArea", "areaSqm", "unregistered",
         )
+
+        // ---- JSON contract (api-core) ----
+        val NOTICE_KEYS = setOf(
+            "caseNumber", "court", "tfascCaseNumber", "source", "owner", "biddingDateTime", "openingPlace",
+            "section", "warnings", "batches",
+        )
+        val BATCH_KEYS = setOf(
+            "batchNumber", "owner", "deposit", "minimalPriceTotal", "landBuildingPriceSum",
+            "buildingAreaSqm", "buildingAreaPing", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing", "pricePerPing",
+            "handover", "handoverField", "parkingHandover", "commonAreaHandover", "handoverEvidence",
+            "usage", "unnaturalDeath", "unnaturalDeathEvidence", "partitionSale", "partitionSaleEvidence", "partitionSaleType",
+            "shareSale", "shareSaleEvidence", "remarks", "landParcels", "buildingUnits", "property", "warnings",
+        )
+        val LAND_KEYS = setOf("diNumber", "scope", "minimalPrice", "sortOrder", "shareSale")
+        val BUILDING_KEYS = setOf(
+            "buNumber", "scope", "minimalPrice", "sortOrder", "shareSale", "totalFloors", "locatedFloor",
+            "buildingType", "buildingTypeRule", "commonArea", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing",
+            "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregistered",
+        )
+        val SOURCES = setOf("court-pdf", "tfasc-pdf", "tfasc-txt")
+
+        /** 法院案號的唯一寫法：「114年司執字184796號」「113年司執助字002577號」(不含股別；股別在 section)。 */
+        val CASE_NUMBER = Regex("""^\d{2,3}年司執助?字\d{6}號$""")
+        val COURT = Regex("""^(?:臺灣|福建)[^\s]{2}地方法院$""")
+
+        private fun str(o: JsonObject, k: String) = (o[k] as? JsonPrimitive)?.takeIf { it.isString }?.content
+
+        /** Everything in [json] that breaks the contract; empty when it holds. */
+        fun contractProblems(json: JsonObject): List<String> {
+            val out = mutableListOf<String>()
+            fun keys(path: String, obj: JsonObject, wanted: Set<String>) {
+                val missing = wanted - obj.keys
+                val extra = obj.keys - wanted
+                if (missing.isNotEmpty()) out += "$path: missing $missing"
+                if (extra.isNotEmpty()) out += "$path: unexpected $extra (new field? add it to the contract)"
+            }
+            keys("notice", json, NOTICE_KEYS)
+            val source = str(json, "source")
+            if (source !in SOURCES) out += "source: $source"
+            val caseNumber = str(json, "caseNumber")
+            if (caseNumber == null || !CASE_NUMBER.matches(caseNumber)) out += "caseNumber: $caseNumber (want e.g. 114年司執字184796號)"
+            val court = str(json, "court")
+            if (court == null || !COURT.matches(court)) out += "court: $court (want e.g. 臺灣臺北地方法院)"
+            if (str(json, "section").isNullOrBlank()) out += "section (股別) is missing"
+            val tfascCase = str(json, "tfascCaseNumber")
+            if (source?.startsWith("tfasc") == true && tfascCase == null) out += "tfascCaseNumber is missing for $source"
+            if (source == "court-pdf" && tfascCase != null) out += "tfascCaseNumber should be null for court-pdf, was $tfascCase"
+            val batches = json["batches"] as? JsonArray
+            if (batches.isNullOrEmpty()) out += "no batches"
+            batches?.forEachIndexed { i, b ->
+                val batch = b.jsonObject
+                val p = "batches[$i]"
+                keys(p, batch, BATCH_KEYS)
+                (batch["landParcels"] as? JsonArray)?.forEachIndexed { j, x -> keys("$p.landParcels[$j]", x.jsonObject, LAND_KEYS) }
+                (batch["buildingUnits"] as? JsonArray)?.forEachIndexed { j, x -> keys("$p.buildingUnits[$j]", x.jsonObject, BUILDING_KEYS) }
+                val total = (batch["minimalPriceTotal"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
+                val sum = (batch["landBuildingPriceSum"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
+                if (total != null && (sum == null || total.compareTo(sum) != 0)) out += "$p: land + building prices $sum != minimalPriceTotal $total"
+            }
+            return out
+        }
 
         fun pick(obj: JsonObject, keys: List<String>) = JsonObject(keys.filter { it in obj }.associateWith { obj[it]!! })
 

@@ -1,9 +1,18 @@
-# land_number_parse — 法院拍賣公告 PDF 解析器
+# land_number_parse — 法院拍賣公告解析器（PDF、txt）
 
 解析台灣各地方法院民事執行處的**不動產拍賣公告 PDF**（法拍屋、土地），擷取每個**標別**的地號、建號、權利範圍、最低拍賣價格、保證金、點交、凶宅、持分、分割變價等欄位。
 
+也解析**金拍屋**（台灣金融資產服務股份有限公司，TFASC，受法院囑託拍賣；https://www.tfasc.com.tw/Product/BuzRealEstate/?id=6）的公告，兩種格式：
+- `.txt`：Big5（CP950）編碼、框線字元（│ ─ ┼）畫的表格，有 `~T40X0L2` 這種排版控制碼。
+- PDF：版面和法院公告類似，但表格資料**置中**、價格不寫「元」、地號建號補零（`0062-0002`、`08242-000`）、標別寫成「1標：」、頁尾「第 三 頁 九 組」。
+
+**兩個資料來源，同一種案件（2026-12-13）**：法院公告和金拍屋公告只是兩個資料來源，案件都是各地方法院的強制執行案，同一案件可能兩邊都有。所以：
+- 輸出同一份 JSON、同一套判斷規則；只有「讀檔案」的前端依格式不同（`pdfNoticeText`、`txtNoticeText`、`extractTfascCells`）。
+- 不要為某個來源另開一套規則或測試；測試依「格式／規則」分層（見「測試」）。
+- 同一案件兩邊的 `court` + `caseNumber` 必須相同（見「案號、股別、法院」）。
+
 - 單一 Kotlin 檔：`src/main/kotlin/Main.kt`（PDFBox 2.0.31 讀 PDF，沒有其他執行期相依）。
-- 下游：**`api-core`**（另一個 repo）用 subprocess 執行 `dist/parser.jar --json <pdf>`，讀 stdout 的 JSON。**JSON 欄位就是對外契約**：改名、刪欄位、改型別都會影響 api-core，務必先問使用者。新增欄位可以。
+- 下游：**`api-core`**（另一個 repo）用 subprocess 執行 `dist/parser.jar --json <pdf 或 txt>`，讀 stdout 的 JSON。**JSON 欄位就是對外契約**：改名、刪欄位、改型別都會影響 api-core，務必先問使用者。新增欄位可以。
 - 對話用繁體中文。程式註解以中文為主，夾英文。
 
 ## 指令
@@ -15,7 +24,7 @@
 ./gradlew test -PdraftExpected     # 為還沒有 expected 的 fixture 產生草稿（需使用者確認）
 ./gradlew parserJar                # 重編 dist/parser.jar（改完 Main.kt 一定要做並 commit）
 ./scripts/check-parser-jar.sh      # 確認 dist/parser.jar 和原始碼行為一致（CI 也跑）
-./gradlew run --args="--json tests/fixtures/<檔名>.pdf"   # 看單一 PDF 的 JSON
+./gradlew run --args="--json tests/fixtures/<檔名>.pdf"   # 看單一 PDF (或 .txt) 的 JSON
 ./gradlew run --args="tests/fixtures/<檔名>.pdf"          # 看人看的雙語報告；不給檔名則跑 tests/fixtures 全部
 ```
 
@@ -26,15 +35,23 @@ IntelliJ：從 `build.gradle.kts` 匯入成 Gradle 專案（不要用舊的 `.im
 ## 解析流程（`Main.kt`）
 
 ```
-PDF
+parseNoticeFile(file)：依副檔名選前端，產生 NoticeText(format, fullText, sortedText, landCells, buildingCells)
+
+PDF 前端 pdfNoticeText
  ├─ PDFTextStripper().getText           → fullText（找投標日時 extractBiddingDateTime）
- ├─ extractPositionSortedText            → 依座標排序的文字（去掉左邊行號、頁碼）
- │    ├─ getAttachmentText               → 從「附表：」開始
- │    └─ splitBatches                    → 依「標別: X」切成 BatchSection（沒標別 → 1 段，batchNumber = null）
+ ├─ extractPositionSortedText            → 依座標排序的文字（去掉左邊行號、頁碼 PAGE_MARK_LINE）
  └─ positionedLines (Glyph 帶 x,y)
-      ├─ extractLandCells                → 依欄位 x 座標切出土地表格的格子（地號/權利範圍/價格）
-      └─ extractBuildingCells            → 建物表格的格子
-           （放進 CellPool，各標別依序 take，處理跨行/跨頁的格子）
+      ├─ 法院：extractLandCells / extractBuildingCells   依表頭 x 座標 (資料靠左) 切出格子
+      └─ 金拍屋：extractTfascCells       tokens 切段，每段歸給中心最近的表頭欄位 (資料置中)
+txt 前端 txtNoticeText(decodeNoticeText(bytes))
+ └─ gridCells 依「│」切欄；表格各欄以空白接成 sortedText，格子直接依欄位取 (土地 10 欄、建物 8 欄)
+
+共用後端 parseNotice(NoticeText)
+ ├─ isTfascNotice → 法院案號與股別取主旨 (extractSubjectCourtCase)、tfascCaseNumber、source；價格補「元」(withYuan)；
+ │                  建號去補零比對 (normalizeTfascNumber)，輸出換回原字串
+ ├─ getAttachmentText                    → 從「附表：」開始
+ ├─ splitBatches                         → 依「標別: X」或「1標：」切成 BatchSection（沒標別 → 1 段，batchNumber = null）
+ └─ 格子放進 CellPool，各標別依序 take，處理跨行/跨頁的格子
 
 每個 BatchSection → parseBatch：
   parseLandLocations   土地：地號、權利範圍、最低價
@@ -48,6 +65,11 @@ PDF
   computeBatchWarnings 給人工檢查的警示（缺值、合計對不上…）
 
 Notice（整份公告）→ noticeJson（`--json`）/ renderReport（主控台雙語報告，也放在 JSON 的 `report`）
+```
+
+JSON 頂層 `court`：執行法院（「臺灣臺北地方法院」，extractCourt）；`source`：`court-pdf` / `tfasc-pdf` / `tfasc-txt`；`tfascCaseNumber`：金拍屋自己的案號（發文字號，「115北金職九字第133號」），法院公告是 null。
+
+```
 ```
 
 資料模型：`Notice` → `batches: List<Batch>` → `landResults: List<LandLocation>`、`buildingResults: List<BuildingInfo>`。JSON 中土地和建物是兩個獨立陣列，**不輸出**建物與土地的對應（`linkBuildingsToLand` 只給主控台顯示用）。
@@ -100,23 +122,44 @@ Notice（整份公告）→ noticeJson（`--json`）/ renderReport（主控台�
 - 「繼承持分拍賣」（繼承人繼承來的應有部分被拍賣）是持分拍賣，不是分割變價。例：113 信義虎林，主旨寫分割遺產，但內文只有 824 + 共有物全部持分 → 共有物分割。
 - 相關：`PARTITION_SALE`、`ESTATE_PARTITION`、`partitionSaleType`。
 
+### 案號、股別、法院：同一案件不論來源都一樣（2026-12-13）
+- 法院案號在**同一法院內**唯一；`court` + `caseNumber` 才是唯一鍵。同一個執行案可能同時出現在法院公告和金拍屋公告，兩邊輸出必須相同。
+- `caseNumber` 只有一種寫法：「114年司執字184796號」「113年司執助字002577號」（去「度」「第」，號碼補到 6 位，**不含股別**；「助」是囑託案的字別，要保留）。
+- 金拍屋的字別 = 法院字別 + 股別：「司執公字」= 司執 + 公股、「司執助申字」= 司執助 + 申股。股別拿掉放進 `section`（`splitCaseWord`）。（取代 2026-12-12「保留凌」的決定。）
+- `section`（股別）必須有值：法院公告取結尾「股別：仁股」，金拍屋取案號字別。
+- `court` 統一寫成「臺灣臺北地方法院」（台 → 臺，補「臺灣」；金門、連江是「福建」）。法院公告取標題，金拍屋取主旨的「臺北地方法院案號」。
+- 這些由每份 fixture 的 **contract** 測試守著（`RegressionTest.contractProblems`）。相關：`extractSubjectCourtCase`、`splitCaseWord`、`extractCourt`。
+
+### 金拍屋公告（2026-12-12）
+- 金拍屋自己的案號（發文字號）放 `tfascCaseNumber`。
+- 地號、建號**保留原字串**（「0062-0002」「08242-000」）；只有比對內文（「8242建號」）時去掉補零。
+- 權利範圍保留原字串「全部(1分之1)」，換算時是 1。
+- 附屬建物的地下層**不算**建物面積。「陽臺(面積：11.52平方公尺)」算陽台。
+- 金額可能只有大寫（「玖佰柒拾捌萬元」），`chineseAmountToLong` 換算。開標地點「本公司」換成公司全名。
+- 133 號：土地備考「16174建號基地之應有部分」照現行持分規則算持分拍賣（`shareSale: true`），使用者確認。
+- 特別變賣公告（31 號）沒有投標日、開標地點，警示照出。
+- 相關：`isTfascNotice`、`txtNoticeText`、`extractTfascCells`、`normalizeTfascNumber`、`withYuan`、`src/test/kotlin/FormatTest.kt`。
+
 ## 測試
 
 | 層級 | 位置 | 用途 |
 |---|---|---|
 | 單元 | `src/test/kotlin/HelpersTest.kt` | 純函式（權利範圍換算、中文數字、日期、價格…） |
+| 格式 | `src/test/kotlin/FormatTest.kt` | 輸入格式的前端：Big5 txt、框線表格、PDF 置中表格切段。**測試依「格式／規則」分層，不依來源分** |
 | 規則 | `src/test/kotlin/RulesTest.kt` | 上面的判斷規則，用真實公告的句子 |
 | Expected | `tests/expected/<名>.json` | **使用者確認過的規格**：只比對檔案裡寫到的欄位，陣列長度要一樣 |
 | Snapshot | `tests/snapshots/<名>.json`、`.report.txt` | 完整輸出；任何改變都會被抓到 |
+| Contract | `RegressionTest.contractProblems`（每份 fixture 都跑） | api-core 的契約，不分來源：各層欄位一樣、案號寫法、court/section 有值、價格加總 = 合計。新增 JSON 欄位要加進這裡 |
 
 - **Expected 是規格**：沒有使用者同意，不准為了讓測試通過而改 expected。測試失敗代表 code 改壞了，除非使用者說新行為才是對的。
 - **Snapshot 是變化偵測器**：有意的改動用 `-PupdateSnapshots` 重產，並在回報中列出哪些 fixture、哪些欄位變了。
-- 每個 `tests/fixtures/*.pdf` 都必須有 expected，否則測試失敗。
+- 每個 `tests/fixtures/*.pdf` 和 `*.txt` 都必須有 expected，否則測試失敗。
+- **Contract 的價格加總**（土地＋建物 = 拍賣最低價額合計）目前所有 fixture 都成立。新 fixture 對不上時，先查是不是解析錯（漏列、價格拆行）；確定公告本身就對不上，才問使用者要不要把這條放寬成只出警示。
 
 ## 加新功能 / 修 bug 的流程
 
 1. 先跑 `./gradlew test`，確認一開始是綠的。
-2. 有新 PDF 就用 `/add-case <pdf>`：放進 `tests/fixtures/`、產生草稿、**列給使用者確認**、寫入 expected。
+2. 有新 PDF 或 txt 就用 `/add-case <檔案>`：放進 `tests/fixtures/`、產生草稿、**列給使用者確認**、寫入 expected。
 3. 先寫會失敗的測試（新 fixture 的 expected，或 `RulesTest` 的句子），再改 `Main.kt`。
 4. `./gradlew test`；snapshot 有變就逐一確認是不是預期的，然後 `-PupdateSnapshots`。
 5. `./gradlew parserJar`，commit `dist/parser.jar`。
