@@ -1,0 +1,364 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "114年司執助字004586號",
+  "tfascCaseNumber": "115板金職九字第324號",
+  "source": "tfasc-pdf",
+  "court": "臺灣新北地方法院",
+  "owner": "裕章化學企業股份有限公司",
+  "biddingDateTime": "115/12/23 10:30",
+  "openingPlace": "台灣金融資產服務股份有限公司投開標室台北市大安區忠孝東路四段300號10樓",
+  "section": "火",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "owner": "裕章化學企業股份有限公司",
+      "deposit": 6680000,
+      "minimalPriceTotal": 33400000,
+      "landBuildingPriceSum": 33400000,
+      "buildingAreaSqm": 120.38,
+      "buildingAreaPing": 36.41,
+      "floorAreaSqm": 108.49,
+      "floorAreaPing": 32.82,
+      "balconySqm": 11.89,
+      "balconyPing": 3.6,
+      "pricePerPing": 917330.4,
+      "handover": "點交",
+      "handoverField": "",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使用，拍定後點交，抵押權拍定後均塗銷。",
+        "另因系爭停車位係屬建物之共用部分，故縱確有停車位，拍定後仍不點交，請應買人注意。"
+      ],
+      "usage": "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務\n人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使\n用，拍定後點交，抵押權拍定後均塗銷。\n二、另依建物謄本所示，本件建號建物之共有部分有一停車位，車位編號 333，惟系爭停車位\n之實際狀況及就系爭停車位有無分管約定或其他使用協議等情事，均請投標人於投標前自\n行查明，且應買人於拍定後不得以系爭車位之有無或得否使用系爭停車位為由向法院爭\n執、異議、請求減少價金或聲請撤銷拍定。另因系爭停車位係屬建物之共用部分，故縱確\n有停車位，拍定後仍不點交，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：33,400,000元，以總價最高者得標。\n三、保證金新台幣：6,680,000元。\n四、本件如債務人未事先或未於拍賣時到場指定開標順序時，則依各標順序依序開標，於拍賣\n所得之價金已足清償執行費用、依法優先扣繳之稅款及本件債權額時，其餘各標即不予拍\n定，縱已拍定亦可撤銷拍定。\n五、刊登於新聞紙之公告、法院郵寄之通知、網路公告或以其他方式或管道標示之內容，如與\n法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容為準。\n六、本件標的物原所有權人或使用人如有積欠工程受益等費用，應由拍定人自行查明後與相關\n單位洽商解決。\n七、為維護交易秩序，保障當事人合理權益：（1）若有停止、撤回、撤銷、延緩強制執行之事\n由，而其事由確實發生於本案標的拍定日或拍定日前，縱已拍定，法院亦得撤銷拍定，無\n息返還已經繳交之款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人\n請勿參與本案投標，請另行透過其他方式或管道購買不動產。（2）因虛偽、未據實、及時\n陳述及提供資料、隱匿資料、偽造文書、詐欺等故意或過失行為（均包括口頭說明及書面\n文件），致新北地院及所屬承辦人員，受有損害賠償之請求，債權人、債務人應對新北地\n院及其所屬承辦人員所受之損害，負擔賠償責任。（3）拍定人持法院核發之權利移轉證\n書，若有無法辦理拍賣標的所有權移轉登記之情形，得由法院撤銷拍定，無息退還拍定人\n繳交款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人請勿參與投\n標，請另行透過其他方式或管道購買不動產。\n八、本拍賣公告所載不動產面積，係以查封時之謄本為依據，如地政機關於查封後實施重測，\n則其面積應以重測結果為準。經拍定後，債權人、債務人、拍定人或其他關係人，均不得\n以實際坐落地點、重測後面積與公告不符，聲請增減價金或撤銷拍賣。",
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之48",
+          "minimalPrice": 18400000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00299-000",
+          "scope": "1分之1",
+          "minimalPrice": 15000000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 108.49,
+          "floorAreaPing": 32.82,
+          "balconySqm": 11.89,
+          "balconyPing": 3.6,
+          "wholeAreaSqm": 120.38,
+          "wholeAreaPing": 36.41,
+          "areaSqm": 120.38,
+          "areaPing": 36.41,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "11",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "乙",
+      "owner": "裕章化學企業股份有限公司",
+      "deposit": 6360000,
+      "minimalPriceTotal": 31800000,
+      "landBuildingPriceSum": 31800000,
+      "buildingAreaSqm": 107.97,
+      "buildingAreaPing": 32.66,
+      "floorAreaSqm": 101.56,
+      "floorAreaPing": 30.72,
+      "balconySqm": 6.41,
+      "balconyPing": 1.94,
+      "pricePerPing": 973668.1,
+      "handover": "點交",
+      "handoverField": "",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使用，拍定後點交，抵押權拍定後均塗銷。",
+        "另因系爭停車位係屬建物之共用部分，故縱確有停車位，拍定後仍不點交，請應買人注意。"
+      ],
+      "usage": "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務\n人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使\n用，拍定後點交，抵押權拍定後均塗銷。\n二、另依建物謄本所示，本件建號建物之共有部分有一停車位，車位編號 330，惟系爭停車位\n之實際狀況及就系爭停車位有無分管約定或其他使用協議等情事，均請投標人於投標前自\n行查明，且應買人於拍定後不得以系爭車位之有無或得否使用系爭停車位為由向法院爭\n執、異議、請求減少價金或聲請撤銷拍定。另因系爭停車位係屬建物之共用部分，故縱確\n有停車位，拍定後仍不點交，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：31,800,000元，以總價最高者得標。\n三、保證金新台幣：6,360,000元。\n四、本件如債務人未事先或未於拍賣時到場指定開標順序時，則依各標順序依序開標，於拍賣\n所得之價金已足清償執行費用、依法優先扣繳之稅款及本件債權額時，其餘各標即不予拍\n定，縱已拍定亦可撤銷拍定。\n五、刊登於新聞紙之公告、法院郵寄之通知、網路公告或以其他方式或管道標示之內容，如與\n法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容為準。\n六、本件標的物原所有權人或使用人如有積欠工程受益等費用，應由拍定人自行查明後與相關\n單位洽商解決。\n七、為維護交易秩序，保障當事人合理權益：（1）若有停止、撤回、撤銷、延緩強制執行之事\n由，而其事由確實發生於本案標的拍定日或拍定日前，縱已拍定，法院亦得撤銷拍定，無\n息返還已經繳交之款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人\n請勿參與本案投標，請另行透過其他方式或管道購買不動產。（2）因虛偽、未據實、及時\n陳述及提供資料、隱匿資料、偽造文書、詐欺等故意或過失行為（均包括口頭說明及書面\n文件），致新北地院及所屬承辦人員，受有損害賠償之請求，債權人、債務人應對新北地\n院及其所屬承辦人員所受之損害，負擔賠償責任。（3）拍定人持法院核發之權利移轉證\n書，若有無法辦理拍賣標的所有權移轉登記之情形，得由法院撤銷拍定，無息退還拍定人\n繳交款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人請勿參與投\n標，請另行透過其他方式或管道購買不動產。\n八、本拍賣公告所載不動產面積，係以查封時之謄本為依據，如地政機關於查封後實施重測，\n則其面積應以重測結果為準。經拍定後，債權人、債務人、拍定人或其他關係人，均不得\n以實際坐落地點、重測後面積與公告不符，聲請增減價金或撤銷拍賣。",
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之45",
+          "minimalPrice": 17300000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00300-000",
+          "scope": "1分之1",
+          "minimalPrice": 14500000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "12",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 101.56,
+          "floorAreaPing": 30.72,
+          "balconySqm": 6.41,
+          "balconyPing": 1.94,
+          "wholeAreaSqm": 107.97,
+          "wholeAreaPing": 32.66,
+          "areaSqm": 107.97,
+          "areaPing": 32.66,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "12",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丙",
+      "owner": "裕章化學企業股份有限公司",
+      "deposit": 4540000,
+      "minimalPriceTotal": 22700000,
+      "landBuildingPriceSum": 22700000,
+      "buildingAreaSqm": 76.41,
+      "buildingAreaPing": 23.11,
+      "floorAreaSqm": 76.41,
+      "floorAreaPing": 23.11,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 982258.8,
+      "handover": "點交",
+      "handoverField": "",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、法院會同債權人及債務人代理人到場履勘時，由債務人代理人開門入內，現場為空屋，尚無人使用，拍定後點交，抵押權拍定後均塗銷。",
+        "另因系爭停車位係屬建物之共用部分，故縱確有停車位，拍定後仍不點交，請應買人注意。"
+      ],
+      "usage": "一、法院會同債權人及債務人代理人到場履勘時，由債務人代理人開門入內，現場為空屋，尚\n無人使用，拍定後點交，抵押權拍定後均塗銷。\n二、另依建物謄本所示，本件建號建物之共有部分有一停車位，車位編號 332，惟系爭停車位\n之實際狀況及就系爭停車位有無分管約定或其他使用協議等情事，均請投標人於投標前自\n行查明，且應買人於拍定後不得以系爭車位之有無或得否使用系爭停車位為由向法院爭\n執、異議、請求減少價金或聲請撤銷拍定。另因系爭停車位係屬建物之共用部分，故縱確\n有停車位，拍定後仍不點交，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：22,700,000元，以總價最高者得標。\n三、保證金新台幣：4,540,000元。\n四、本件如債務人未事先或未於拍賣時到場指定開標順序時，則依各標順序依序開標，於拍賣\n所得之價金已足清償執行費用、依法優先扣繳之稅款及本件債權額時，其餘各標即不予拍\n定，縱已拍定亦可撤銷拍定。\n五、刊登於新聞紙之公告、法院郵寄之通知、網路公告或以其他方式或管道標示之內容，如與\n法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容為準。\n六、本件標的物原所有權人或使用人如有積欠工程受益等費用，應由拍定人自行查明後與相關\n單位洽商解決。\n七、為維護交易秩序，保障當事人合理權益：（1）若有停止、撤回、撤銷、延緩強制執行之事\n由，而其事由確實發生於本案標的拍定日或拍定日前，縱已拍定，法院亦得撤銷拍定，無\n息返還已經繳交之款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人\n請勿參與本案投標，請另行透過其他方式或管道購買不動產。（2）因虛偽、未據實、及時\n陳述及提供資料、隱匿資料、偽造文書、詐欺等故意或過失行為（均包括口頭說明及書面\n文件），致新北地院及所屬承辦人員，受有損害賠償之請求，債權人、債務人應對新北地\n院及其所屬承辦人員所受之損害，負擔賠償責任。（3）拍定人持法院核發之權利移轉證\n書，若有無法辦理拍賣標的所有權移轉登記之情形，得由法院撤銷拍定，無息退還拍定人\n繳交款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人請勿參與投\n標，請另行透過其他方式或管道購買不動產。\n八、本拍賣公告所載不動產面積，係以查封時之謄本為依據，如地政機關於查封後實施重測，\n則其面積應以重測結果為準。經拍定後，債權人、債務人、拍定人或其他關係人，均不得\n以實際坐落地點、重測後面積與公告不符，聲請增減價金或撤銷拍賣。",
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之33",
+          "minimalPrice": 12700000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00309-000",
+          "scope": "1分之1",
+          "minimalPrice": 10000000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 76.41,
+          "floorAreaPing": 23.11,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 76.41,
+          "wholeAreaPing": 23.11,
+          "areaSqm": 76.41,
+          "areaPing": 23.11,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "11",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丁",
+      "owner": "裕章化學企業股份有限公司",
+      "deposit": 6360000,
+      "minimalPriceTotal": 31800000,
+      "landBuildingPriceSum": 31800000,
+      "buildingAreaSqm": 114.39,
+      "buildingAreaPing": 34.6,
+      "floorAreaSqm": 103.57,
+      "floorAreaPing": 31.33,
+      "balconySqm": 10.82,
+      "balconyPing": 3.27,
+      "pricePerPing": 919075.1,
+      "handover": "點交",
+      "handoverField": "",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使用，拍定後點交，抵押權拍定後均塗銷。",
+        "另因系爭停車位係屬建物之共用部分，故縱確有停車位，拍定後仍不點交，請應買人注意。"
+      ],
+      "usage": "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務\n人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使\n用，拍定後點交，抵押權拍定後均塗銷。\n二、另依建物謄本所示，本件建號建物之共有部分有一停車位，車位編號 333A，惟系爭停車\n位之實際狀況及就系爭停車位有無分管約定或其他使用協議等情事，均請投標人於投標前\n自行查明，且應買人於拍定後不得以系爭車位之有無或得否使用系爭停車位為由向法院爭\n執、異議、請求減少價金或聲請撤銷拍定。另因系爭停車位係屬建物之共用部分，故縱確\n有停車位，拍定後仍不點交，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：31,800,000元，以總價最高者得標。\n三、保證金新台幣：6,360,000元。\n四、本件如債務人未事先或未於拍賣時到場指定開標順序時，則依各標順序依序開標，於拍賣\n所得之價金已足清償執行費用、依法優先扣繳之稅款及本件債權額時，其餘各標即不予拍\n定，縱已拍定亦可撤銷拍定。\n五、刊登於新聞紙之公告、法院郵寄之通知、網路公告或以其他方式或管道標示之內容，如與\n法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容為準。\n六、本件標的物原所有權人或使用人如有積欠工程受益等費用，應由拍定人自行查明後與相關\n單位洽商解決。\n七、為維護交易秩序，保障當事人合理權益：（1）若有停止、撤回、撤銷、延緩強制執行之事\n由，而其事由確實發生於本案標的拍定日或拍定日前，縱已拍定，法院亦得撤銷拍定，無\n息返還已經繳交之款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人\n請勿參與本案投標，請另行透過其他方式或管道購買不動產。（2）因虛偽、未據實、及時\n陳述及提供資料、隱匿資料、偽造文書、詐欺等故意或過失行為（均包括口頭說明及書面\n文件），致新北地院及所屬承辦人員，受有損害賠償之請求，債權人、債務人應對新北地\n院及其所屬承辦人員所受之損害，負擔賠償責任。（3）拍定人持法院核發之權利移轉證\n書，若有無法辦理拍賣標的所有權移轉登記之情形，得由法院撤銷拍定，無息退還拍定人\n繳交款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人請勿參與投\n標，請另行透過其他方式或管道購買不動產。\n八、本拍賣公告所載不動產面積，係以查封時之謄本為依據，如地政機關於查封後實施重測，\n則其面積應以重測結果為準。經拍定後，債權人、債務人、拍定人或其他關係人，均不得\n以實際坐落地點、重測後面積與公告不符，聲請增減價金或撤銷拍賣。",
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之46",
+          "minimalPrice": 17600000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00320-000",
+          "scope": "1分之1",
+          "minimalPrice": 14200000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 103.57,
+          "floorAreaPing": 31.33,
+          "balconySqm": 10.82,
+          "balconyPing": 3.27,
+          "wholeAreaSqm": 114.39,
+          "wholeAreaPing": 34.6,
+          "areaSqm": 114.39,
+          "areaPing": 34.6,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "11",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "戊",
+      "owner": "裕章化學企業股份有限公司",
+      "deposit": 7220000,
+      "minimalPriceTotal": 36100000,
+      "landBuildingPriceSum": 36100000,
+      "buildingAreaSqm": 124.58,
+      "buildingAreaPing": 37.69,
+      "floorAreaSqm": 118.5,
+      "floorAreaPing": 35.85,
+      "balconySqm": 6.08,
+      "balconyPing": 1.84,
+      "pricePerPing": 957813.7,
+      "handover": "點交",
+      "handoverField": "",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使用，拍定後點交，抵押權拍定後均塗銷。",
+        "另因系爭停車位係屬建物之共用部分，故縱確有停車位，拍定後仍不點交，請應買人注意。"
+      ],
+      "usage": "一、法院會同債權人及債務人代理人到場履勘時，因債權人表示雖已將標的不動產售予債務\n人，並已辦理過戶，惟尚未交屋，其內為空屋，債權人仍持有標的建物鑰匙，尚無人使\n用，拍定後點交，抵押權拍定後均塗銷。\n二、另依建物謄本所示，本件建號建物之共有部分有一停車位，車位編號 331，惟系爭停車位\n之實際狀況及就系爭停車位有無分管約定或其他使用協議等情事，均請投標人於投標前自\n行查明，且應買人於拍定後不得以系爭車位之有無或得否使用系爭停車位為由向法院爭\n執、異議、請求減少價金或聲請撤銷拍定。另因系爭停車位係屬建物之共用部分，故縱確\n有停車位，拍定後仍不點交，請應買人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：36,100,000元，以總價最高者得標。\n三、保證金新台幣：7,220,000元。\n四、本件如債務人未事先或未於拍賣時到場指定開標順序時，則依各標順序依序開標，於拍賣\n所得之價金已足清償執行費用、依法優先扣繳之稅款及本件債權額時，其餘各標即不予拍\n定，縱已拍定亦可撤銷拍定。\n五、刊登於新聞紙之公告、法院郵寄之通知、網路公告或以其他方式或管道標示之內容，如與\n法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容為準。\n六、本件標的物原所有權人或使用人如有積欠工程受益等費用，應由拍定人自行查明後與相關\n單位洽商解決。\n七、為維護交易秩序，保障當事人合理權益：（1）若有停止、撤回、撤銷、延緩強制執行之事\n由，而其事由確實發生於本案標的拍定日或拍定日前，縱已拍定，法院亦得撤銷拍定，無\n息返還已經繳交之款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人\n請勿參與本案投標，請另行透過其他方式或管道購買不動產。（2）因虛偽、未據實、及時\n陳述及提供資料、隱匿資料、偽造文書、詐欺等故意或過失行為（均包括口頭說明及書面\n文件），致新北地院及所屬承辦人員，受有損害賠償之請求，債權人、債務人應對新北地\n院及其所屬承辦人員所受之損害，負擔賠償責任。（3）拍定人持法院核發之權利移轉證\n書，若有無法辦理拍賣標的所有權移轉登記之情形，得由法院撤銷拍定，無息退還拍定人\n繳交款項，應買人、拍定人、債權人、債務人均不得異議，不同意之應買人請勿參與投\n標，請另行透過其他方式或管道購買不動產。\n八、本拍賣公告所載不動產面積，係以查封時之謄本為依據，如地政機關於查封後實施重測，\n則其面積應以重測結果為準。經拍定後，債權人、債務人、拍定人或其他關係人，均不得\n以實際坐落地點、重測後面積與公告不符，聲請增減價金或撤銷拍賣。",
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之52",
+          "minimalPrice": 20000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00321-000",
+          "scope": "1分之1",
+          "minimalPrice": 16100000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "12",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 118.5,
+          "floorAreaPing": 35.85,
+          "balconySqm": 6.08,
+          "balconyPing": 1.84,
+          "wholeAreaSqm": 124.58,
+          "wholeAreaPing": 37.69,
+          "areaSqm": 124.58,
+          "areaPing": 37.69,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 12,
+        "locatedFloor": "12",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

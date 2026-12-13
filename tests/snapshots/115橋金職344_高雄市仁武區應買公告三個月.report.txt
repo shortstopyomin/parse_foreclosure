@@ -1,0 +1,82 @@
+   🏷️ 案件來源 Case Source: 金拍屋 TFASC Auction (台灣金融資產服務股份有限公司)
+   🏛️ 法院 Court: 臺灣橋頭地方法院
+   📁 案號 Case Number: 115年司執字036383號
+   🏦 金拍屋案號 TFASC Case Number: 115橋金職申字第344號
+   👤 財產所有人 Owner: 楊智淵
+   🗂️ 股別: "蘭" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 5,869,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 29,344,000元 ✅ (土地+建物 Land+Building = 29,344,000元)
+  │ 📋 點交情形 Handover: 點交
+  │    五、本件係於查封行為(民國 114年 12月 17日)後始由第三人好翫網路科技有限公司承租使第 三 頁 申 組用，依法仍予點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 否 No
+  │ 📐 建物面積 Building Area: 56.13 坪 (185.54 平方公尺)
+  │    樓層面積合計 Floor Area: 56.13 坪 (185.54 平方公尺)
+  │    陽台/平台 Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 522,786.4 元/坪
+  │
+  │ 🎯 土地 Land (共 1 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            高雄市
+  │   📍 鄉鎮市區 District:           仁武區
+  │   📍 段別 Section:                慈惠段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            1032-0002 地號 (Land No. 1032-0002)
+  │   ⚖️ 權利範圍 Ownership Scope:    10000分之312
+  │   💰 最低拍賣價格 Land Minimal Price: 8,320,000元
+  │   🏢 對應建號 Building Number:   748 建號 (Building No. 748), 847 建號 (Building No. 847)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       00748-000 建號 (Building No. 00748-000)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     高雄市仁武區慈惠
+  │   🏢 房屋層數 Total Floors:      15 層 (15 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 建物面積 Building Area:     56.13 坪 (185.54 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    56.13 坪 (185.54 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 13,184,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       00847-000 建號 (Building No. 00847-000)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     高雄市仁武區慈惠
+  │   ⚖️ 權利範圍 Ownership Scope:    10000分之176
+  │   💰 最低拍賣價格 Building Minimal Price: 7,840,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   民國 115年 6月 18日查封時，據在場之第三人陳稱標的建物係由其所屬公司承租作為營業使
+  │   用，又據大樓管理員表示未積欠管理費，該租約自民國 115年 3月起承租，無足以影響交易之
+  │   特殊情事；另於民國 114年 12月 17日假扣押查封時，據大樓管理員表示未積欠管理費，惟標
+  │   的建物已一段時間無人使用，因位於大樓外一樓，出入不用進出管理室大廳，無法確切掌握使
+  │   用情形，惟實際使用情形，投標人應自行查明。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產 3宗合併應買，請應買人分別出價。
+  │   二、應買價額合計新台幣：29,344,000元，以 應買書狀最先到達本公司者為優先，如無法分
+  │   辨先後時，以抽籤決定。
+  │   三、保證金新台幣：5,869,000元。
+  │   四、設定他項權利情形：拍定後抵押權塗銷。
+  │   五、本件係於查封行為(民國 114年 12月 17日)後始由第三人好翫網路科技有限公司承租使
+  │   第 三 頁 申 組
+  │   用，依法仍予點交。
+  │   六、本件拍賣標的物依強制執行法第 69條之規定，拍賣物買受人就物之瑕疵無擔保請求權。
+  │   請投標人自行查明，不得於拍定後主張。
+  │   七、本件據第三人陳稱未積欠管理費，惟實際情形請投標人自行查明。
+  │   八、本件標的尚無海砂屋、輻射屋、地震受創、火災受損、非自然死亡等特殊情事，惟實際情
+  │   形投標人應自行查明。
+  │   九、請投標人自行查明是否有未繳納之工程受益費、差額地價，於辦理移轉時，應自行處理工
+  │   程受益費、差額地價繳清事宜。
+  │   十、公司地址：高雄市前鎮區中山二路 91號 18樓之八。公司網址：
+  │   http://www.tfasc.com.tw
+  │   第 四 頁 申 組
+  └────────────────────────────────────────────────
+⚠️ 整份公告警示 Notice Warnings:
+  - 未解析到投標日時間 (No bidding date/time found)
+  - 未解析到開標地點 (No bid opening place found)

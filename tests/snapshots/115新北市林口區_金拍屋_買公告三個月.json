@@ -1,0 +1,108 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "115年司執字080548號",
+  "tfascCaseNumber": "115板金職二字第274號",
+  "source": "tfasc-txt",
+  "court": "臺灣新北地方法院",
+  "owner": "紀雅明",
+  "biddingDateTime": null,
+  "openingPlace": null,
+  "section": "松",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "紀雅明",
+      "deposit": 10368000,
+      "minimalPriceTotal": 51840000,
+      "landBuildingPriceSum": 51840000,
+      "buildingAreaSqm": 252.06,
+      "buildingAreaPing": 76.25,
+      "floorAreaSqm": 240.39,
+      "floorAreaPing": 72.72,
+      "balconySqm": 11.67,
+      "balconyPing": 3.53,
+      "pricePerPing": 679868.9,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "一、本件拍賣標的於現場查封時，債務人之配偶在場，其自述該建物日後會出租，但於查封時並無出租之情事且為空屋，故建物部分拍定後點交。",
+        "但車位屬於建物之共有部分，故車位部分拍定後不點交。"
+      ],
+      "usage": "一、本件拍賣標的於現場查封時，債務人之配偶在場，其自述該建物日後會出租，但於查封時並無出\n租之情事且為空屋，故建物部分拍定後點交。\n二、依照執行名義及建物謄本所載，本件拍賣標的僅為該棟建物之一樓及二樓（含車位編號1至4號\n），均為機械車位。但車位屬於建物之共有部分，故車位部分拍定後不點交。\n三、另依鑑價報告及新北市政府警察局林口分局函復所載，本件標的經初步調查無海砂屋、輻射屋、\n地震受創、火災受損或非自然死亡等情形，惟仍無法排除有此可能，應買人應於「應買前」自行向當\n地里長、鄰居、社區管委會、派出所等相關人士查明，此部分請應買人斟酌注意，審慎考量後再行應\n買。拍定後，債權人、債務人、拍定人或其他關係人均不得以執行法院就上開事由所載使用情形不明\n或未盡調查能事等理由請求增減價金或聲請撤銷拍賣。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產3宗合併應買，請應買人分別出價。\n二、應買價額合計新台幣：伍仟壹佰捌拾肆萬元，以應買書狀最先到達本公司者為優先，如無法分辨\n先後時，以抽籤決定。\n三、保證金新台幣：壹仟零參拾陸萬捌仟元。\n四、有抵押權設定，抵押權登記拍定後全部塗銷。\n五、本件標的物原所有權人或使用人如有水電、瓦斯或管理費等費用，應由拍定人自行與相關單位洽\n商解決。又如依不動產登記謄本所示，本件標的須繳清登記費等費用始得核發書狀等情事者，則請投\n標人自行注意該項記載。若有積欠完納重劃差額地價、重劃工程費及工程受益費等始得辦移轉登記；\n其所需繳納之數額應向各縣市政府地政局查明。\n六、刊登之公告內容如與法院公告欄張貼之公告內容不符時，一律以法院公告欄張貼之拍賣公告內容\n為準。\n七、投標人應攜帶國民身分證、印章、如委任他人代為投標，應提出委任狀與受任人之身分證、印章\n。投標人為外國人者，應檢具相關文件，依土地法地20條第1項，向土地或建物所在地縣市政府申\n請核准得購買該不動產之資格證明，於投標時一併提出。\n八、若有停止、撤回、撤銷、延緩強制執行之事由，而其事由確實發生於本案執行標的拍定日或拍定\n日前，縱已拍定，法院亦得撤銷拍定，無息返還已經繳交之款項，應買人、拍定人、債權人、債務人\n均不得異議，不同意之應買人請勿參與本件標的之應買。",
+      "landParcels": [
+        {
+          "diNumber": "648",
+          "scope": "10000分之5007",
+          "minimalPrice": 36480000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3074",
+          "scope": "全部",
+          "minimalPrice": 8320000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 105.11,
+          "floorAreaPing": 31.8,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 105.11,
+          "wholeAreaPing": 31.8,
+          "areaSqm": 105.11,
+          "areaPing": 31.8,
+          "unregistered": false
+        },
+        {
+          "buNumber": "3075",
+          "scope": "全部",
+          "minimalPrice": 7040000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 135.28,
+          "floorAreaPing": 40.92,
+          "balconySqm": 11.67,
+          "balconyPing": 3.53,
+          "wholeAreaSqm": 146.95,
+          "wholeAreaPing": 44.45,
+          "areaSqm": 146.95,
+          "areaPing": 44.45,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "1",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "未解析到投標日時間 (No bidding date/time found)",
+    "未解析到開標地點 (No bid opening place found)"
+  ]
+}

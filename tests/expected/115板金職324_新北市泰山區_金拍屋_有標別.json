@@ -1,0 +1,186 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "114年司執助字004586號",
+  "court": "臺灣新北地方法院",
+  "tfascCaseNumber": "115板金職九字第324號",
+  "source": "tfasc-pdf",
+  "biddingDateTime": "115/12/23 10:30",
+  "section": "火",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "deposit": 6680000,
+      "minimalPriceTotal": 33400000,
+      "buildingAreaSqm": 120.38,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之48",
+          "minimalPrice": 18400000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00299-000",
+          "scope": "1分之1",
+          "minimalPrice": 15000000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 120.38,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "乙",
+      "deposit": 6360000,
+      "minimalPriceTotal": 31800000,
+      "buildingAreaSqm": 107.97,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之45",
+          "minimalPrice": 17300000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00300-000",
+          "scope": "1分之1",
+          "minimalPrice": 14500000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "12",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 107.97,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "丙",
+      "deposit": 4540000,
+      "minimalPriceTotal": 22700000,
+      "buildingAreaSqm": 76.41,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之33",
+          "minimalPrice": 12700000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00309-000",
+          "scope": "1分之1",
+          "minimalPrice": 10000000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 76.41,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "丁",
+      "deposit": 6360000,
+      "minimalPriceTotal": 31800000,
+      "buildingAreaSqm": 114.39,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之46",
+          "minimalPrice": 17600000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00320-000",
+          "scope": "1分之1",
+          "minimalPrice": 14200000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 114.39,
+          "unregistered": false
+        }
+      ]
+    },
+    {
+      "batchNumber": "戊",
+      "deposit": 7220000,
+      "minimalPriceTotal": 36100000,
+      "buildingAreaSqm": 124.58,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0008-0000",
+          "scope": "10000分之52",
+          "minimalPrice": 20000000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00321-000",
+          "scope": "1分之1",
+          "minimalPrice": 16100000,
+          "shareSale": false,
+          "totalFloors": 12,
+          "locatedFloor": "12",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 124.58,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}
