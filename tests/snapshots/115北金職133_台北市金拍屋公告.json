@@ -1,0 +1,110 @@
+{
+  "caseNumber": "114年司執助字019489號",
+  "tfascCaseNumber": "115北金職九字第133號",
+  "source": "tfasc-pdf",
+  "court": "臺灣臺北地方法院",
+  "owner": "吳慶文",
+  "biddingDateTime": "115/12/16 10:30",
+  "openingPlace": "台灣金融資產服務股份有限公司投開標室台北市大安區忠孝東路四段300號10樓",
+  "section": "申",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "吳慶文",
+      "deposit": 22332000,
+      "minimalPriceTotal": 111660000,
+      "landBuildingPriceSum": 111660000,
+      "buildingAreaSqm": 225.07,
+      "buildingAreaPing": 68.08,
+      "floorAreaSqm": 215.35,
+      "floorAreaPing": 65.14,
+      "balconySqm": 9.72,
+      "balconyPing": 2.94,
+      "pricePerPing": 1640129.3,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "嗣本件執行再至現場履勘時，債務人在場稱 16174、16189建號兩戶打通，水電均有，公司仍在辦公，格局為一大辦公空間、2房間、1廁所，然本件拍賣標的現為泰吉室內設計工程有限公司占有使用，該公司之占有使用核屬查封後之占有使用，故本件拍定後點交。"
+      ],
+      "usage": "一、本件拍賣標的即 16174、16189建號建物於保全執行程序（111年度司執全字第 398號）\n查封時，該 2建物打通，第三人鄭 00在場稱係由債務人之公司即奇蛙室內裝修設計工程\n有限公司作辦公室使用。嗣本件執行再至現場履勘時，債務人在場稱 16174、16189建號\n兩戶打通，水電均有，公司仍在辦公，格局為一大辦公空間、2房間、1廁所，然本件拍\n賣標的現為泰吉室內設計工程有限公司占有使用，該公司之占有使用核屬查封後之占有使\n用，故本件拍定後點交。至 2建物之隔間牆打通是否回復原建物狀態，應由拍定人自行處\n理。\n二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬\n列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵\n測始能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注\n意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "16174建號基地之應有部分臺北市 松山區 民生 0062-0002    6,812.00 68120000分之 59,410,000。",
+      "remarks": "一、上開不動產 4宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：111,660,000元，以總價最高者得標。\n三、保證金新台幣：22,332,000元。\n四、拍定後抵押權均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "0062-0002",
+          "scope": "68120000分之111205",
+          "minimalPrice": 45550000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "0062-0002",
+          "scope": "68120000分之145050",
+          "minimalPrice": 59410000,
+          "sortOrder": 1,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "16174-000",
+          "scope": "全部",
+          "minimalPrice": 2940000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 94.45,
+          "floorAreaPing": 28.57,
+          "balconySqm": 4.2,
+          "balconyPing": 1.27,
+          "wholeAreaSqm": 98.65,
+          "wholeAreaPing": 29.84,
+          "areaSqm": 98.65,
+          "areaPing": 29.84,
+          "unregistered": false
+        },
+        {
+          "buNumber": "16189-000",
+          "scope": "全部",
+          "minimalPrice": 3760000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 120.9,
+          "floorAreaPing": 36.57,
+          "balconySqm": 5.52,
+          "balconyPing": 1.67,
+          "wholeAreaSqm": 126.42,
+          "wholeAreaPing": 38.24,
+          "areaSqm": 126.42,
+          "areaPing": 38.24,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 15,
+        "locatedFloor": "1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

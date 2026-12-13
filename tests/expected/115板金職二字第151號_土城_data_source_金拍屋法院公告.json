@@ -1,0 +1,57 @@
+{
+  "caseNumber": "114年司執字176422號",
+  "court": "臺灣新北地方法院",
+  "tfascCaseNumber": "115板金職二字第151號",
+  "source": "tfasc-txt",
+  "biddingDateTime": "115/12/23 10:30",
+  "section": "凌",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 1956000,
+      "minimalPriceTotal": 9780000,
+      "buildingAreaSqm": 81.25,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "196",
+          "scope": "5分之1",
+          "minimalPrice": 8704000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "623",
+          "scope": "全部",
+          "minimalPrice": 717000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 81.25,
+          "unregistered": false
+        },
+        {
+          "buNumber": "1598",
+          "scope": "全部",
+          "minimalPrice": 359000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 14.76,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "caseNumber": "115年司執字040323號",
+  "court": "臺灣臺北地方法院",
+  "tfascCaseNumber": "115北金職九字第136號",
+  "source": "tfasc-pdf",
+  "biddingDateTime": "115/12/16 10:30",
+  "section": "天",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 3860000,
+      "minimalPriceTotal": 19300000,
+      "buildingAreaSqm": 103.87,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0742-0000",
+          "scope": "10000分之486",
+          "minimalPrice": 17860000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "08242-000",
+          "scope": "全部(1分之1)",
+          "minimalPrice": 1370000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 103.87,
+          "unregistered": false
+        },
+        {
+          "buNumber": "13580-000",
+          "scope": "全部(1分之1)",
+          "minimalPrice": 70000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": null,
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 7.42,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

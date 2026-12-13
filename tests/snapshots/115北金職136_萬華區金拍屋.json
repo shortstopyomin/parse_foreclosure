@@ -1,0 +1,103 @@
+{
+  "caseNumber": "115年司執字040323號",
+  "tfascCaseNumber": "115北金職九字第136號",
+  "source": "tfasc-pdf",
+  "court": "臺灣臺北地方法院",
+  "owner": "陳昱銓、陳信榮(原名：陳福榮)",
+  "biddingDateTime": "115/12/16 10:30",
+  "openingPlace": "台灣金融資產服務股份有限公司投開標室台北市大安區忠孝東路四段300號10樓",
+  "section": "天",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "陳昱銓、陳信榮(原名：陳福榮)",
+      "deposit": 3860000,
+      "minimalPriceTotal": 19300000,
+      "landBuildingPriceSum": 19300000,
+      "buildingAreaSqm": 103.87,
+      "buildingAreaPing": 31.42,
+      "floorAreaSqm": 92.35,
+      "floorAreaPing": 27.94,
+      "balconySqm": 11.52,
+      "balconyPing": 3.48,
+      "pricePerPing": 614258.4,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "本件拍定後點交。"
+      ],
+      "usage": "一、本件拍賣標的 8242建號建物據法院現場查封時在場債務人前妻稱，現由其與債務人陳信\n榮及小女兒居住，無出租。本件拍定後點交。\n二、本件拍賣標的 13580建號建物因未辦理建築物所有權第一次登記，拍定後無法逕持不動產\n權利移轉證書辦理所有權移轉登記，且依據臺北市建築管理工程處 115年 6月 3日北市都\n建查字第 1156127184號函覆認定為垂直增建違章建，已拍照存證，故拍定人須自行承擔\n被拆除之風險，請應買人注意。\n三、本件拍賣標的經向主管機關查詢有無海砂屋、輻射屋、地震或火災受創及建物內有非自然\n死亡等足以影響交易之特殊情事，經臺北市政府消防局 115年 6月 8日北市消調字第\n1153031507號函覆，自 95年至今無發生火災紀錄；經核能安全委員會 115年 6月 9日核\n輻字第 1150008244號函覆，未包含於該會放射性污染建築物偵測紀錄中；經臺北市政府\n警察局萬華分局 115年 6月 17日北市警萬分刑字第 1153036543號函覆，查訪未發現有非\n自然死亡情事；經臺北市建築管理工程處 115年 6月 9日北市都建使字第 1156130903號\n函覆，非該處列管之海砂屋或震損建築物，惟該建築物是否有海砂屋或震損等異常情形，\n仍應依實際鑑定結果為準。另債權人債務人若有影響交易之情事，應檢附相關文件到院以\n利發布公告。依強制執行法第 69條之規定，拍賣物買受人就物之瑕疵無擔保請求權，請\n應買人自行查明，不得於拍定後主張。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：19,300,000元，以總價最高者得標。\n三、保證金新台幣：3,860,000元。\n四、抵押權拍定後均塗銷。",
+      "landParcels": [
+        {
+          "diNumber": "0742-0000",
+          "scope": "10000分之486",
+          "minimalPrice": 17860000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "08242-000",
+          "scope": "全部(1分之1)",
+          "minimalPrice": 1370000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 92.35,
+          "floorAreaPing": 27.94,
+          "balconySqm": 11.52,
+          "balconyPing": 3.48,
+          "wholeAreaSqm": 103.87,
+          "wholeAreaPing": 31.42,
+          "areaSqm": 103.87,
+          "areaPing": 31.42,
+          "unregistered": false
+        },
+        {
+          "buNumber": "13580-000",
+          "scope": "全部(1分之1)",
+          "minimalPrice": 70000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": null,
+          "buildingType": "walk-up",
+          "buildingTypeRule": "floors<=5:single-floor",
+          "commonArea": false,
+          "floorAreaSqm": 7.42,
+          "floorAreaPing": 2.24,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 7.42,
+          "wholeAreaPing": 2.24,
+          "areaSqm": 7.42,
+          "areaPing": 2.24,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 5,
+        "locatedFloor": "2",
+        "buildingType": "walk-up",
+        "buildingTypeRule": "floors<=5:single-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,87 @@
+   🏛️ 法院 Court: 臺灣臺北地方法院
+   📁 案號 Case Number: 114年司執助字019489號
+   🏦 金拍屋案號 TFASC Case Number: 115北金職九字第133號
+   👤 財產所有人 Owner: 吳慶文
+   ⏰ 投標日時間 Bidding Date & Time: 115/12/16 10:30
+   📍 開標地點 Opening Place: 台灣金融資產服務股份有限公司投開標室台北市大安區忠孝東路四段300號10樓
+   🗂️ 股別: "申" 股
+   📦 共 1 個標別 (1 batch)
+==================================================
+  ┌─ 標別 Batch Number: (未標示) ──────────────────────
+  │ 💵 保證金 Deposit: 22,332,000元
+  │ 💰 拍賣最低價額合計 Minimal Price Total: 111,660,000元 ✅ (土地+建物 Land+Building = 111,660,000元)
+  │ 📋 點交情形 Handover: 點交
+  │    嗣本件執行再至現場履勘時，債務人在場稱 16174、16189建號兩戶打通，水電均有，公司仍在辦公，格局為一大辦公空間、2房間、1廁所，然本件拍賣標的現為泰吉室內設計工程有限公司占有使用，該公司之占有使用核屬查封後之占有使用，故本件拍定後點交。
+  │ ☠️ 非自然死亡 (凶宅) Unnatural Death: 否 No
+  │ ⚖️ 遺產分割變價拍賣 Estate Partition Sale: 否 No
+  │ ⚖️ 共有物分割變價拍賣 Co-ownership Partition Sale: 否 No
+  │ 🧩 拍賣持分 Share(僅拍賣應有部分): 是 Yes
+  │    16174建號基地之應有部分臺北市 松山區 民生 0062-0002    6,812.00 68120000分之 59,410,000。
+  │ 📐 建物面積 Building Area: 68.08 坪 (225.07 平方公尺)
+  │    樓層面積合計 Floor Area: 65.14 坪 (215.35 平方公尺)
+  │    陽台/平台 Balcony/Platform: 2.94 坪 (9.72 平方公尺)
+  │ 🏷️ 每坪單價 Price per Ping: 1,640,129.3 元/坪
+  │
+  │ 🎯 土地 Land (共 2 筆土地標的)：
+  │ 【土地標的 Land Target 1】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           松山區
+  │   📍 段別 Section:                民生段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            0062-0002 地號 (Land No. 0062-0002)
+  │   ⚖️ 權利範圍 Ownership Scope:    68120000分之111205
+  │   💰 最低拍賣價格 Land Minimal Price: 45,550,000元
+  │   🏢 對應建號 Building Number:   16174 建號 (Building No. 16174), 16189 建號 (Building No. 16189)
+  │ 【土地標的 Land Target 2】
+  │   📍 縣市 City/County:            臺北市
+  │   📍 鄉鎮市區 District:           松山區
+  │   📍 段別 Section:                民生段
+  │   🔹 小段 Subsection:             (無小段 / 空白 None/Blank)
+  │   📌 地號 Land Number:            0062-0002 地號 (Land No. 0062-0002)
+  │   ⚖️ 權利範圍 Ownership Scope:    68120000分之145050
+  │   💰 最低拍賣價格 Land Minimal Price: 59,410,000元
+  │   🏢 對應建號 Building Number:   16174 建號 (Building No. 16174), 16189 建號 (Building No. 16189)
+  │
+  │ 🏢 建物 Building (共 2 筆建物標的)：
+  │ 【建物標的 Building Target 1】
+  │   🏢 建號 Building Number:       16174-000 建號 (Building No. 16174-000)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市松山區民生
+  │   🏢 房屋層數 Total Floors:      15 層 (15 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 建物面積 Building Area:     29.84 坪 (98.65 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    28.57 坪 (94.45 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 1.27 坪 (4.20 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 2,940,000元
+  │ 【建物標的 Building Target 2】
+  │   🏢 建號 Building Number:       16189-000 建號 (Building No. 16189-000)
+  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   📍 基地坐落 Base Location:     臺北市松山區民生
+  │   🏢 房屋層數 Total Floors:      15 層 (15 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 建物面積 Building Area:     38.24 坪 (126.42 平方公尺)
+  │      樓層面積合計 (整筆) Floor Area:    36.57 坪 (120.90 平方公尺)
+  │      陽台/平台 (整筆) Balcony/Platform: 1.67 坪 (5.52 平方公尺)
+  │   ⚖️ 權利範圍 Ownership Scope:    全部
+  │   💰 最低拍賣價格 Building Minimal Price: 3,760,000元
+  │
+  │ 🏠 使用情形 Usage:
+  │   一、本件拍賣標的即 16174、16189建號建物於保全執行程序（111年度司執全字第 398號）
+  │   查封時，該 2建物打通，第三人鄭 00在場稱係由債務人之公司即奇蛙室內裝修設計工程
+  │   有限公司作辦公室使用。嗣本件執行再至現場履勘時，債務人在場稱 16174、16189建號
+  │   兩戶打通，水電均有，公司仍在辦公，格局為一大辦公空間、2房間、1廁所，然本件拍
+  │   賣標的現為泰吉室內設計工程有限公司占有使用，該公司之占有使用核屬查封後之占有使
+  │   用，故本件拍定後點交。至 2建物之隔間牆打通是否回復原建物狀態，應由拍定人自行處
+  │   理。
+  │   二、拍賣標的經查相關主管機關後，並無發生非自然死亡情形，亦無發生過火災事件，亦非屬
+  │   列管之海砂屋、輻射屋、地震受損屋，惟建物實際狀況仍須經專業人員辦理相關鑑定及偵
+  │   測始能確認是否為海砂屋、有無輻射、有無地震受創，應由拍定人自行查明，請應買人注
+  │   意。
+  │
+  │ 📝 備註 Remarks:
+  │   一、上開不動產 4宗合併拍賣，請投標人分別出價。
+  │   二、拍賣最低價額合計新台幣：111,660,000元，以總價最高者得標。
+  │   三、保證金新台幣：22,332,000元。
+  │   四、拍定後抵押權均塗銷。
+  └────────────────────────────────────────────────

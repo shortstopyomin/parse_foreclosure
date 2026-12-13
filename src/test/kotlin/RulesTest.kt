@@ -1,3 +1,5 @@
+import java.math.BigDecimal
+import org.junit.jupiter.api.Assertions.assertTrue
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNotEquals
 import org.junit.jupiter.api.Test
@@ -7,6 +9,53 @@ import org.junit.jupiter.api.Test
  * If one of these fails, the rule changed: confirm with the user before editing the test.
  */
 class RulesTest {
+
+    // ---- 案號、股別、法院：同一案件不論從哪個來源來，caseNumber 都一樣 (2026-12-13) ----
+    // 法院 PDF「114年司執字184796號」+「股別：公股」；金拍屋「114年度司執公字第184796號」(字別 = 法院字別 + 股別)
+
+    @Test
+    fun `court case number comes from the subject, written like court PDFs`() {
+        val subject = "主旨：公告以投標方法拍賣本公司 115 北金職九字第 133 號（臺灣臺\n北地方法院案號：114 年度司執助申字第 19489 號）給付票款"
+        // 字別「司執助申」= 法院字別「司執助」(囑託) + 申股：案號和法院 PDF 一樣不含股別，股別另外放
+        assertEquals(Pair("114年司執助字019489號", "申"), extractSubjectCourtCase(subject))
+        assertEquals("115北金職九字第133號", extractTfascCaseNumber("發 文 字 號 ： 115北金職九字第 133號"))
+    }
+
+    @Test
+    fun `the 股 in a TFASC case word is split off`() {
+        // 同一案件：法院 PDF「114年司執字184796號」、金拍屋「114年度司執公字第184796號」
+        assertEquals(Pair("司執", "公"), splitCaseWord("司執公"))
+        assertEquals(Pair("司執助", "申"), splitCaseWord("司執助申"))
+        assertEquals(Pair("司執", ""), splitCaseWord("司執"))
+        assertEquals("114年司執字184796號", normalizeCaseNumber("114", splitCaseWord("司執公").first, "184796"))
+    }
+
+    @Test
+    fun `court is written in full`() {
+        assertEquals("臺灣臺北地方法院", extractCourt("臺灣臺北地方法院公告（稿）", tfasc = false))
+        assertEquals("臺灣臺中地方法院", extractCourt("臺 灣 臺 中 地 方 法 院 不動產拍賣公告", tfasc = false))
+        assertEquals("臺灣新北地方法院", extractCourt("本公司115板金職二字第151號（新北地方法院案號：114年度司執凌字第176422號）", tfasc = true))
+        assertEquals("臺灣臺北地方法院", extractCourt("（台北地方法院案號：114年度", tfasc = true))
+        assertEquals("福建金門地方法院", extractCourt("福建金門地方法院公告", tfasc = false))
+        assertEquals("", extractCourt("台灣金融資產服務股份有限公司公告", tfasc = true))
+    }
+
+    @Test
+    fun `全部(1分之1) is a complete whole scope`() {
+        assertTrue(isCompleteRightScope("全部(1分之1)"))
+        assertTrue(isWholeScope("全部(1分之1)"))
+        assertEquals(0, BigDecimal.ONE.compareTo(scopeRatio("全部(1分之1)")))
+    }
+
+    @Test
+    fun `the contract rejects a case number that still carries the 股`() {
+        val notice = kotlinx.serialization.json.Json.parseToJsonElement(
+            """{"caseNumber":"114年司執公字184796號","court":"臺灣臺北地方法院","tfascCaseNumber":"115北金職一字第31號",
+               "source":"tfasc-pdf","owner":null,"biddingDateTime":null,"openingPlace":null,"section":"公","warnings":[],"batches":[]}"""
+        ).let { it as kotlinx.serialization.json.JsonObject }
+        val problems = RegressionTest.contractProblems(notice)
+        assertTrue(problems.any { it.startsWith("caseNumber") }, problems.toString())
+    }
 
     // ---- 凶宅：無法明確確認的，一律判定為非凶宅 ----
 

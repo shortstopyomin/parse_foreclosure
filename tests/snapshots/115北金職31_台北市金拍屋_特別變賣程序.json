@@ -1,0 +1,198 @@
+{
+  "caseNumber": "114年司執字184796號",
+  "tfascCaseNumber": "115北金職一字第31號",
+  "source": "tfasc-pdf",
+  "court": "臺灣臺北地方法院",
+  "owner": null,
+  "biddingDateTime": null,
+  "openingPlace": null,
+  "section": "公",
+  "batches": [
+    {
+      "batchNumber": "1",
+      "owner": "黃國洲",
+      "deposit": 15081000,
+      "minimalPriceTotal": 75400000,
+      "landBuildingPriceSum": 75400000,
+      "buildingAreaSqm": 308.34,
+      "buildingAreaPing": 93.27,
+      "floorAreaSqm": 278.92,
+      "floorAreaPing": 84.37,
+      "balconySqm": 29.42,
+      "balconyPing": 8.9,
+      "pricePerPing": 808405.7,
+      "handover": "點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "五、本件係拍賣標的 11510、11508建號建物所有權全部，拍定後點交；",
+        "另標的 11171建號係拍賣停車位，故建物共有人無優先承買權，因租期業已屆至，故拍定後點交，請投標人注意。"
+      ],
+      "usage": "一、本件拍賣標的 11510、11508建號建物位於臺北市松山區「建成花園廣場 D棟」，現由債務\n人及其家屬居住使用，無出租予他人；系爭建物兩戶相通，共用一大門，依法院 114年 10\n月 2日不動產查封筆錄所載，臥室有因地震造成多處牆面龜裂情形。另該建物配賦有一坡\n道平面停車位即標的 11171建號建物，位於地下二層，車位編號 52號，為固定車位，據\n債務人稱出租予第三人林 O霖，租期自民國 114年 4月 15日起至 115年 4月 14日止，每\n月租金新臺幣 8,000元。土地使用分區為第三種商業區(民生社區特定專用區)。\n二、本件拍賣標的經向主管機關查詢有無海砂屋、地震或火災受創及建物內有非自然死亡等足\n以影響交易之特殊情事，經臺北市政府消防局 114年 10月 8日北市消調字第 1143047948\n號函覆，自 95年迄今無發生火災紀錄；經臺北市政府警察局松山分局 114年 10月 15日\n北市警松分刑字第 1143054048號函覆，查於 104年迄今期間 110報案紀錄，該建物內皆\n未發生非自然死亡案件。\n三、依臺北市建築管理工程處 114年 10月 9日北市都建使字第 1146167463號函覆，該建物非\n該處列管之海砂屋，惟其中 11508、11510建號係屬本市 403地震黃單列管建築物。因債\n務人表示臺北市 403地震列管黃單建築物清冊(更新日期 115年 5月 7日)已解除 11508、\n11510建號之黃單列管，法院乃再次向主管機關查詢，經臺北市建築管理工程處 115年 6\n月 25日北市都建使字第 1156029441號函覆，本件建物均非列管震損建物，惟該建物是否\n屬地震受損建築物，仍應依實際鑑定結果為準，請應買人注意。\n四、債權人債務人若有影響交易之情事，應檢附相關文件到院以利發布公告。依強制執行法第\n69條之規定，拍賣物買受人就物之瑕疵無擔保請求權，請應買人自行查明，不得於拍定後\n主張。\n五、本件係拍賣標的 11510、11508建號建物所有權全部，拍定後點交；另標的 11171建號係\n拍賣停車位，故建物共有人無優先承買權，因租期業已屆至，故拍定後點交，請投標人注\n意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 4宗合併應買，請應買人分別出價。\n二、應買價額合計新台幣：75,400,000元，以 應買書狀最先到達本公司者為優先，如無法分\n辨先後時，以抽籤決定。\n三、保證金新台幣：15,081,000元。\n四、抵押權拍定後塗銷。\n五、本件按各標順序依序開標，於賣得價金已足清償本件執行債權總額、執行費用、稅捐金額\n時，其餘標的即停止拍賣，縱已拍定亦可撤銷拍定，債務人於開標前到場時，得當場指定\n各標開標順序。",
+      "landParcels": [
+        {
+          "diNumber": "0053-0000",
+          "scope": "100000分之476",
+          "minimalPrice": 64000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "11510-000",
+          "scope": "全部",
+          "minimalPrice": 5200000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 20,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 124.05,
+          "floorAreaPing": 37.53,
+          "balconySqm": 15.02,
+          "balconyPing": 4.54,
+          "wholeAreaSqm": 139.07,
+          "wholeAreaPing": 42.07,
+          "areaSqm": 139.07,
+          "areaPing": 42.07,
+          "unregistered": false
+        },
+        {
+          "buNumber": "11508-000",
+          "scope": "全部",
+          "minimalPrice": 5192000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 20,
+          "locatedFloor": "5",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 124.02,
+          "floorAreaPing": 37.52,
+          "balconySqm": 14.4,
+          "balconyPing": 4.36,
+          "wholeAreaSqm": 138.42,
+          "wholeAreaPing": 41.87,
+          "areaSqm": 138.42,
+          "areaPing": 41.87,
+          "unregistered": false
+        },
+        {
+          "buNumber": "11171-000",
+          "scope": "10000分之46",
+          "minimalPrice": 1008000,
+          "sortOrder": 2,
+          "shareSale": false,
+          "totalFloors": 20,
+          "locatedFloor": "B1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 6705.84,
+          "floorAreaPing": 2028.52,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 6705.84,
+          "wholeAreaPing": 2028.52,
+          "areaSqm": 30.85,
+          "areaPing": 9.33,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 20,
+        "locatedFloor": "5",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "2",
+      "owner": "黃林彥主",
+      "deposit": 583000,
+      "minimalPriceTotal": 2912000,
+      "landBuildingPriceSum": 2912000,
+      "buildingAreaSqm": 43.8,
+      "buildingAreaPing": 13.25,
+      "floorAreaSqm": 43.8,
+      "floorAreaPing": 13.25,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 219773.6,
+      "handover": "部分點交",
+      "handoverField": "如備註或使用情形欄所示",
+      "parkingHandover": "點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "三、本件標的 18382建號建物係拍賣停車位，故建物共有人無優先承買權，雖占有人賀舜工業股份有限公司早於法院查封(114年 9月 8日)前即因使用借貸關係占有本件執行標的，惟前開使用借貸關係經法院以違反禁反言原則並影響抵押權之實行而除去，應俟當事人或利害關係人於本件拍賣標的拍定前均無異議，或有異議而遭駁回確定，方為點交；",
+        "反之則不點交，請投標人注意。"
+      ],
+      "usage": "一、本件拍賣標的 18382建號建物位於臺北市松山區「新光民生廣場華廈」地下一層，現為停\n車場，債務人所有一坡道平面停車位，車位編號 46號；據債務人稱系爭車位現由債務人\n經營之公司即賀舜工業股份有限公司無償使用，約二十年前開始使用迄今。土地使用分區\n為第三種商業區(民生社區特定專用區)。\n二、本件拍賣標的經向主管機關查詢有無海砂屋、地震受創等足以影響交易之特殊情事，經臺\n北市建築管理工程處 114年 10月 9日北市都建使字第 1146167463號函覆，該建物非該處\n列管之海砂屋、非震損建築物。另債權人債務人若有影響交易之情事，應檢附相關文件到\n院以利發布公告。依強制執行法第 69條之規定，拍賣物買受人就物之瑕疵無擔保請求\n權，請應買人自行查明，不得於拍定後主張。\n三、本件標的 18382建號建物係拍賣停車位，故建物共有人無優先承買權，雖占有人賀舜工業\n股份有限公司早於法院查封(114年 9月 8日)前即因使用借貸關係占有本件執行標的，惟\n前開使用借貸關係經法院以違反禁反言原則並影響抵押權之實行而除去，應俟當事人或利\n害關係人於本件拍賣標的拍定前均無異議，或有異議而遭駁回確定，方為點交；反之則不\n點交，請投標人注意。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗合併應買，請應買人分別出價。\n二、應買價額合計新台幣：2,912,000元，以 應買書狀最先到達本公司者為優先，如無法分\n辨先後時，以抽籤決定。\n三、保證金新台幣：583,000元。\n四、抵押權拍定後塗銷。\n五、本件按各標順序依序開標，於賣得價金已足清償本件執行債權總額、執行費用、稅捐金額\n時，其餘標的即停止拍賣，縱已拍定亦可撤銷拍定，債務人於開標前到場時，得當場指定\n各標開標順序。",
+      "landParcels": [
+        {
+          "diNumber": "0053-0002",
+          "scope": "10000分之9",
+          "minimalPrice": 2624000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "18382-000",
+          "scope": "65分之1",
+          "minimalPrice": 288000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 16,
+          "locatedFloor": "B1",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 2846.78,
+          "floorAreaPing": 861.15,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 2846.78,
+          "wholeAreaPing": 861.15,
+          "areaSqm": 43.8,
+          "areaPing": 13.25,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 16,
+        "locatedFloor": "B1",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "未解析到投標日時間 (No bidding date/time found)",
+    "未解析到開標地點 (No bid opening place found)"
+  ]
+}
