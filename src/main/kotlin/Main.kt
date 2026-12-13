@@ -994,36 +994,40 @@ fun main(args: Array<String>) {
     println("  Court Auction Announcement - Land & Building Parser  ")
     println("==================================================")
 
-    val pdfFiles = if (fileArgs.isNotEmpty()) {
+    val noticeFiles = if (fileArgs.isNotEmpty()) {
         fileArgs.map { File(it) }.filter { it.exists() && isNoticeFile(it) }
     } else {
         val projectDir = File("tests/fixtures")
         projectDir.listFiles { f -> isNoticeFile(f) }?.sortedBy { it.name } ?: emptyList()
     }
 
-    if (pdfFiles.isEmpty()) {
-        println("⚠️ 提示 (Notice)：未找到任何 PDF 檔案 (No PDF files found)。請將拍賣公告 PDF 檔放入 tests/fixtures 目錄中。")
+    if (noticeFiles.isEmpty()) {
+        println("⚠️ 提示 (Notice)：未找到任何公告檔案 (No notice files found)。請將拍賣公告 PDF 或 txt 檔放入 tests/fixtures 目錄中。")
         return
     }
 
-    println("共找到 ${pdfFiles.size} 個 PDF 檔案 (Found ${pdfFiles.size} PDF files)，開始進行批次解析...\n")
+    // 例：「40 PDF、3 txt」
+    val fileCounts = noticeFiles.groupingBy { it.extension.lowercase() }.eachCount()
+        .entries.sortedBy { it.key }.joinToString("、") { (ext, n) -> "$n ${if (ext == "pdf") "PDF" else ext}" }
 
-    for ((fileIndex, pdfFile) in pdfFiles.withIndex()) {
+    println("共找到 ${noticeFiles.size} 個公告檔案 ($fileCounts) (Found ${noticeFiles.size} notice files)，開始進行批次解析...\n")
+
+    for ((fileIndex, noticeFile) in noticeFiles.withIndex()) {
         println("==================================================")
-        println("📄 檔案 File [${fileIndex + 1}/${pdfFiles.size}]：${pdfFile.name}")
+        println("📄 檔案 File [${fileIndex + 1}/${noticeFiles.size}]：${noticeFile.name}")
 
         try {
-            print(renderReport(parseNoticeFile(pdfFile)))
+            print(renderReport(parseNoticeFile(noticeFile)))
         } catch (e: Exception) {
             println("==================================================")
-            println("解析檔案 File ${pdfFile.name} 時發生錯誤 (Error parsing file)：" + e.message)
+            println("解析檔案 File ${noticeFile.name} 時發生錯誤 (Error parsing file)：" + e.message)
             e.printStackTrace()
         }
         println("\n")
     }
 
     println("==================================================")
-    println("✅ 所有 ${pdfFiles.size} 個 PDF 檔案批次解析完畢 (Batch Parsing Completed)！")
+    println("✅ 所有 ${noticeFiles.size} 個公告檔案 ($fileCounts) 批次解析完畢 (Batch Parsing Completed)！")
     println("==================================================")
 }
 
