@@ -36,6 +36,8 @@ class RulesTest {
         assertEquals("臺灣臺中地方法院", extractCourt("臺 灣 臺 中 地 方 法 院 不動產拍賣公告", tfasc = false))
         assertEquals("臺灣新北地方法院", extractCourt("本公司115板金職二字第151號（新北地方法院案號：114年度司執凌字第176422號）", tfasc = true))
         assertEquals("臺灣臺北地方法院", extractCourt("（台北地方法院案號：114年度", tfasc = true))
+        // 133 號主旨：法院名稱在「臺灣臺」和「北地方法院」之間換行
+        assertEquals("臺灣臺北地方法院", extractCourt("號（臺灣臺\n北地方法院案號：114 年度司執助申字第 19489 號）", tfasc = true))
         assertEquals("福建金門地方法院", extractCourt("福建金門地方法院公告", tfasc = false))
         assertEquals("", extractCourt("台灣金融資產服務股份有限公司公告", tfasc = true))
     }
