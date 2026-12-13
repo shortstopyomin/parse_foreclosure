@@ -105,7 +105,7 @@ class RegressionTest {
 
     companion object {
         /** The fields a drafted expected file keeps: the core of what the parser is for. */
-        val NOTICE_FIELDS = listOf("caseNumber", "court", "tfascCaseNumber", "source", "biddingDateTime", "section")
+        val NOTICE_FIELDS = listOf("caseSource", "caseNumber", "court", "tfascCaseNumber", "source", "biddingDateTime", "section")
         val BATCH_FIELDS = listOf(
             "batchNumber", "deposit", "minimalPriceTotal", "buildingAreaSqm",
             "handover", "parkingHandover", "commonAreaHandover",
@@ -119,7 +119,7 @@ class RegressionTest {
 
         // ---- JSON contract (api-core) ----
         val NOTICE_KEYS = setOf(
-            "caseNumber", "court", "tfascCaseNumber", "source", "owner", "biddingDateTime", "openingPlace",
+            "caseSource", "caseNumber", "court", "tfascCaseNumber", "source", "owner", "biddingDateTime", "openingPlace",
             "section", "warnings", "batches",
         )
         val BATCH_KEYS = setOf(
@@ -136,6 +136,8 @@ class RegressionTest {
             "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregistered",
         )
         val SOURCES = setOf("court-pdf", "tfasc-pdf", "tfasc-txt")
+        /** 案件來源：網頁前端把金拍屋 (tfasc) 和地方法院 (court) 的案件分開顯示。 */
+        val CASE_SOURCES = setOf("court", "tfasc")
 
         /** 法院案號的唯一寫法：「114年司執字184796號」「113年司執助字002577號」(不含股別；股別在 section)。 */
         val CASE_NUMBER = Regex("""^\d{2,3}年司執助?字\d{6}號$""")
@@ -155,14 +157,17 @@ class RegressionTest {
             keys("notice", json, NOTICE_KEYS)
             val source = str(json, "source")
             if (source !in SOURCES) out += "source: $source"
+            val caseSource = str(json, "caseSource")
+            if (caseSource !in CASE_SOURCES) out += "caseSource: $caseSource (want court or tfasc)"
+            if (caseSource != null && source?.startsWith("$caseSource-") != true) out += "caseSource $caseSource does not match source $source"
             val caseNumber = str(json, "caseNumber")
             if (caseNumber == null || !CASE_NUMBER.matches(caseNumber)) out += "caseNumber: $caseNumber (want e.g. 114年司執字184796號)"
             val court = str(json, "court")
             if (court == null || !COURT.matches(court)) out += "court: $court (want e.g. 臺灣臺北地方法院)"
             if (str(json, "section").isNullOrBlank()) out += "section (股別) is missing"
             val tfascCase = str(json, "tfascCaseNumber")
-            if (source?.startsWith("tfasc") == true && tfascCase == null) out += "tfascCaseNumber is missing for $source"
-            if (source == "court-pdf" && tfascCase != null) out += "tfascCaseNumber should be null for court-pdf, was $tfascCase"
+            if (caseSource == "tfasc" && tfascCase == null) out += "tfascCaseNumber is missing for a tfasc case"
+            if (caseSource == "court" && tfascCase != null) out += "tfascCaseNumber should be null for a court case, was $tfascCase"
             val batches = json["batches"] as? JsonArray
             if (batches.isNullOrEmpty()) out += "no batches"
             batches?.forEachIndexed { i, b ->

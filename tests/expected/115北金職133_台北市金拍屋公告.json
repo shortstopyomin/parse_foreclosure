@@ -1,4 +1,5 @@
 {
+  "caseSource": "tfasc",
   "caseNumber": "114年司執助字019489號",
   "court": "臺灣臺北地方法院",
   "tfascCaseNumber": "115北金職九字第133號",
@@ -17,7 +18,7 @@
       "unnaturalDeath": false,
       "partitionSale": false,
       "partitionSaleType": null,
-      "shareSale": true,
+      "shareSale": false,
       "landParcels": [
         {
           "diNumber": "0062-0002",

@@ -151,6 +151,7 @@ data class Notice(
     val warnings: List<String>,    // 整份公告層級的警示 (各標別的警示在 Batch.warnings)
     val tfascCaseNumber: String = "", // 金拍屋公告的發文字號 (例如 "115板金職二字第151號")；法院公告為 ""
     val source: String = "",       // 來源："court-pdf" / "tfasc-pdf" / "tfasc-txt" (tfasc = 台灣金融資產服務公司，金拍屋)
+    val caseSource: CaseSource = CaseSource.COURT, // 案件來源：金拍屋或地方法院 (網頁前端分開顯示)
     val court: String = ""         // 執行法院 (例如 "臺灣臺北地方法院")；案號只在同一法院內唯一，court + caseNumber 才是唯一鍵
 )
 
@@ -208,6 +209,7 @@ fun printJson(notice: Notice, report: String) = println(noticeJson(notice, repor
 fun noticeJson(notice: Notice, report: String): String {
     val sb = StringBuilder()
     sb.append("{")
+    sb.append("\"caseSource\":${jsonString(notice.caseSource.json)},")
     sb.append("\"caseNumber\":${jsonString(notice.caseNumber.ifBlank { null })},")
     sb.append("\"tfascCaseNumber\":${jsonString(notice.tfascCaseNumber.ifBlank { null })},")
     sb.append("\"source\":${jsonString(notice.source.ifBlank { null })},")
@@ -597,7 +599,8 @@ fun parseNotice(input: NoticeText): Notice {
     val biddingDateTime = extractBiddingDateTime(fullText)
     val openingPlace = extractOpeningPlace(sortedText)
 
-    val tfasc = isTfascNotice(fullText)
+    val caseSource = caseSourceOf(fullText)
+    val tfasc = caseSource == CaseSource.TFASC
     val landCells = CellPool(if (tfasc) input.landCells.map { it.copy(price = withYuan(it.price)) } else input.landCells)
     val buildingCells = CellPool(
         if (tfasc) input.buildingCells.map { it.copy(buildingNumber = normalizeTfascNumber(it.buildingNumber), price = withYuan(it.price)) }
@@ -628,7 +631,8 @@ fun parseNotice(input: NoticeText): Notice {
         batches = batches,
         warnings = computeNoticeWarnings(sortedText, biddingDateTime, openingPlace, batches, caseNumber),
         tfascCaseNumber = if (tfasc) extractTfascCaseNumber(fullText) else "",
-        source = (if (tfasc) "tfasc-" else "court-") + input.format,
+        source = caseSource.json + "-" + input.format,
+        caseSource = caseSource,
         court = extractCourt(fullText, tfasc)
     )
 }
@@ -773,8 +777,27 @@ fun normalizeTfascNumber(number: String): String {
 }
 
 /** 台灣金融資產服務公司 (金拍屋) 的公告：發文單位不是法院，主旨同時有該公司的案號與法院案號。 */
-fun isTfascNotice(fullText: String): Boolean =
-    Regex("""[台臺]灣金融資產服務股份有限公司""").containsMatchIn(fullText.replace(Regex("""\s+"""), ""))
+fun isTfascNotice(fullText: String): Boolean = caseSourceOf(fullText) == CaseSource.TFASC
+
+/**
+ * 案件來源：網頁前端把金拍屋和地方法院的法拍屋分開顯示，所以 JSON 一定要明確標出 (`caseSource`)。
+ * 兩者都是地方法院的強制執行案，差在由誰拍賣 (公告的發文機關)。
+ */
+enum class CaseSource(val json: String, val label: String) {
+    COURT("court", "地方法院拍賣 Court Auction"),
+    TFASC("tfasc", "金拍屋 TFASC Auction (台灣金融資產服務股份有限公司)")
+}
+
+/**
+ * 依公告標頭 (「主旨」之前) 的發文機關判斷來源：「台灣金融資產服務股份有限公司 (南部分公司) (拍賣不動產) 公告」是金拍屋，
+ * 「臺灣臺北地方法院公告」是法院。只看標頭，法院公告內文提到這家公司 (例如曾囑託它拍賣) 不會被當成金拍屋。
+ */
+fun caseSourceOf(fullText: String): CaseSource {
+    val compact = fullText.replace(Regex("""\s+"""), "")
+    val subject = compact.indexOf("主旨")
+    val heading = if (subject >= 0) compact.substring(0, subject) else compact.take(300)
+    return if (Regex("""[台臺]灣金融資產服務股份有限公司""").containsMatchIn(heading)) CaseSource.TFASC else CaseSource.COURT
+}
 
 /**
  * 案號統一成法院附表的寫法：(「114」,「司執」,「176422」)、(「115」,「司執助」,「19489」)
@@ -996,6 +1019,7 @@ fun renderReport(notice: Notice): String {
     val separator = "=================================================="
 
     // PDF 層 (一位債務人的一個拍賣案)
+    line("   🏷️ 案件來源 Case Source: " + notice.caseSource.label)
     if (notice.court.isNotBlank()) line("   🏛️ 法院 Court: " + notice.court)
     if (notice.caseNumber.isNotBlank()) line("   📁 案號 Case Number: " + notice.caseNumber)
     if (notice.tfascCaseNumber.isNotBlank()) line("   🏦 金拍屋案號 TFASC Case Number: " + notice.tfascCaseNumber)
@@ -1807,9 +1831,13 @@ fun findShareSaleStatements(text: String): List<ShareSaleStatement> {
  * 子句描述了應有部分 (不是全部應有部分，也不是假設)，且所在的句子不是法條宣告
  * (「如有多數共有人行使優先承買權，則依共有人之應有部分比例共同承買之」的優先承買在前一個子句)。
  */
+val BUILDING_BASE_SHARE = Regex("""\d+建號(?:之)?基地(?:之)?應有部分""")
+
 fun isShareDescription(clause: String, sentence: String): Boolean {
     val at = clause.indexOf("應有部分")
     if (at < 0) return false
+    // 備考「16174建號基地之應有部分」說明這筆土地是該建號的基地持分，和「3929建號基地之持分」一樣，不是持分拍賣 (金拍屋 133)
+    if (BUILDING_BASE_SHARE.containsMatchIn(clause)) return false
     if (Regex("""如|若|是否""").containsMatchIn(clause.substring(0, at))) return false
     return !clause.contains("全部應有部分") && !SHARE_LEGAL_DECLARATION.containsMatchIn(sentence)
 }
