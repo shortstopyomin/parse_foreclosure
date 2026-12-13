@@ -1,0 +1,58 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "115年司執字036383號",
+  "court": "臺灣橋頭地方法院",
+  "tfascCaseNumber": "115橋金職申字第344號",
+  "source": "tfasc-pdf",
+  "biddingDateTime": null,
+  "section": "蘭",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 5869000,
+      "minimalPriceTotal": 29344000,
+      "buildingAreaSqm": 185.54,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "1032-0002",
+          "scope": "10000分之312",
+          "minimalPrice": 8320000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00748-000",
+          "scope": "全部",
+          "minimalPrice": 13184000,
+          "shareSale": false,
+          "totalFloors": 15,
+          "locatedFloor": "1",
+          "buildingType": "elevator",
+          "commonArea": false,
+          "areaSqm": 185.54,
+          "unregistered": false
+        },
+        {
+          "buNumber": "00847-000",
+          "scope": "10000分之176",
+          "minimalPrice": 7840000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "buildingType": "elevator",
+          "commonArea": true,
+          "areaSqm": null,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

@@ -189,6 +189,45 @@ class RulesTest {
         assertEquals("elevator" to "keyword:華廈", determineBuildingTypeWithRule(4, "2", "住家用 華廈 二層: 70.00"))
     }
 
+    @Test
+    fun `建物型態 - 電梯樓梯間 in the annex column is not an elevator building`() {
+        // 金拍屋 542 甲標 174 建號：4 層樓，附屬建物「電梯樓梯間（15.10平方公尺）」名稱與面積折成兩行 → 透天
+        val block = """
+            1 00174- 臺南市佳里區佛天 4層樓 一層：46.30 陽台（8.79 全部 13,900,000
+            000 ---------------- 房、鋼 二層：47.02 平方公尺）
+            臺南市佳里區文化 筋混凝 三層：47.75 電梯樓梯間
+            路 607巷 3號 土造、 四層：47.75 （15.10平
+        """.trimIndent()
+        assertEquals("house" to "floors<=5:multi-floor", determineBuildingTypeWithRule(4, "1~4", block))
+    }
+
+    // ---- 樓層、公設列、未登記、車位點交 (金拍屋 344、542，2026-12-13) ----
+
+    @Test
+    fun `樓層 - 夾層一層 is the same floor as 一層`() {
+        assertEquals(Pair(15, "1"), extractFloorInfo("15層鋼筋混凝土造\n一層：147.67\n夾層一層：37.87\n合計：185.54"))
+    }
+
+    @Test
+    fun `公設列 - 共有部分 followed by an area is a common-area row, followed by a 建號 it is not`() {
+        assertTrue(COMMON_AREA_ROW.containsMatchIn("2 00847- 高雄市仁武區慈惠 共有部分：6593.44 10000分 7,840,000"))
+        assertTrue(!COMMON_AREA_ROW.containsMatchIn("(一)共有部分：新泰段 322建號含停車編號 333。"))
+        assertTrue(!COMMON_AREA_ROW.containsMatchIn("共有部分：路東段 765建號 1528.32平方公尺"))
+    }
+
+    @Test
+    fun `未登記 - 編號 N建物 in the text is the Nth building row`() {
+        // 金拍屋 542 甲標：編號 1 是被增建的主建物，不算
+        assertEquals(setOf("2"), unregisteredItemNumbers("七、編號 2建物為編號 1主建物之增建部分，係未辦保存登記之建物，拍定後就該增建部份…"))
+        assertEquals(emptySet<String>(), unregisteredItemNumbers("六、編號 2建物為編號 1主建物之增建部分，為抵押權效力所及。"))
+    }
+
+    @Test
+    fun `點交 - 不在…點交範圍 means not handed over`() {
+        val r = determineHandover("點交", "七、若有車位，亦不在本公司及臺灣臺南地方法院點交範圍，請應買人注意。")
+        assertEquals("不點交", r.parking)
+    }
+
     // ---- regression-test matcher itself ----
 
     @Test

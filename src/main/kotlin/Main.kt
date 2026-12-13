@@ -582,7 +582,12 @@ fun extractTfascCells(lines: List<List<Glyph>>): Pair<List<LandCells>, List<Buil
         if (startsRow) { finishRow(); row = mutableMapOf(); inRemark = false }
         val current = row ?: continue
         if (inRemark) continue
-        for ((tok, col) in cells) current.getOrPut(col) { mutableListOf() }.add(tok.text)
+        for ((tok, col) in cells) {
+            // 建號已完整 (「00692-000」) 後同欄位置的字是門牌折行 (「14樓之」接「4」)，不是建號 (金拍屋 542 丙標)
+            val complete = current["bldgNo"]?.joinToString("")?.let { Regex("""\d+-\d{3}""").matches(it) } == true
+            val column = if (col == "bldgNo" && complete) "base" else col
+            current.getOrPut(column) { mutableListOf() }.add(tok.text)
+        }
     }
     finishRow()
     return Pair(landCells, buildingCells)
@@ -866,6 +871,19 @@ fun unregisteredBuildingNumbers(text: String): Set<String> {
     }.toSet()
 }
 
+/**
+ * 使用情形、備註用表格「編號」指稱的未登記建物：句子的主詞「編號 2建物」(「編號 2建物為編號 1主建物之增建部分，
+ * 係未辦保存登記之建物」→ {"2"}，編號 1 是被增建的主建物，不算)。編號是標別內建物表的列序，對應 [BuildingInfo.id]。
+ */
+fun unregisteredItemNumbers(text: String): Set<String> {
+    val items = Regex("""編號(\d+(?:[、及和與]\d+)*)建物""")
+    return text.replace(Regex("""\s"""), "").split(Regex("""[。；]""")).flatMap { sentence ->
+        val at = UNREGISTERED_STATEMENT.find(sentence)?.range?.first ?: return@flatMap emptyList()
+        val subject = items.find(sentence.substring(0, at)) ?: return@flatMap emptyList()
+        Regex("""\d+""").findAll(subject.groupValues[1]).map { it.value }.toList()
+    }.toSet()
+}
+
 /** 解析一個標別段落；土地與建物只在同一標別內對應。 */
 fun parseBatch(
     section: BatchSection,
@@ -874,10 +892,14 @@ fun parseBatch(
     anyBatch: Boolean = true
 ): Batch {
     val landResults = parseLandLocations(section.text, landCells, section.batchNumber, anyBatch)
-    val unregisteredInText = unregisteredBuildingNumbers(extractUsage(section.text) + "\n" + extractRemarks(section.text))
+    val usageAndRemarks = extractUsage(section.text) + "\n" + extractRemarks(section.text)
+    val unregisteredInText = unregisteredBuildingNumbers(usageAndRemarks)
+    val unregisteredItems = unregisteredItemNumbers(usageAndRemarks)
     // 表格的建號可能帶「暫編」(「暫編449」)，內文寫「暫編449建號建物，係未辦理…」只取得到 449，比對時去掉前綴
     val buildingResults = parseBuildings(section.text, buildingCells)
-        .map { if (it.buildingNumber.removePrefix("暫編") in unregisteredInText) it.copy(unregistered = true) else it }
+        .map {
+            if (it.buildingNumber.removePrefix("暫編") in unregisteredInText || it.id in unregisteredItems) it.copy(unregistered = true) else it
+        }
     linkBuildingsToLand(landResults, buildingResults)
     val (caseNumber, owner) = extractCaseNumberAndOwner(section.text)
     // 備註是內文，換行可能斷在數字中間 (「新台幣：38,59」接「0,000元」)，接起各行再找
@@ -1515,8 +1537,11 @@ val HANDOVER_DEFINITE = Regex("""^(?:不點交|點交|部分點交(?:、?部分�
 /** 欄位的答案統一成 "點交" / "不點交" / "部分點交"。 */
 fun normalizeHandover(field: String): String = if (field.startsWith("部分")) "部分點交" else field
 
-/** 內文中的點交說法 (「拍定後點交」「依現況點交」「均不點交」「無法點交」)；`neg` 有值即為不點交。 */
-val HANDOVER_STATEMENT = Regex("""(?<neg>不予?|無法|不能|未能)?點交""")
+/**
+ * 內文中的點交說法 (「拍定後點交」「依現況點交」「均不點交」「無法點交」「亦不在本公司及臺灣臺南地方法院點交範圍」)；
+ * `neg` 有值即為不點交。
+ */
+val HANDOVER_STATEMENT = Regex("""(?<neg>不予?|無法|不能|未能|不在[^，,。；;]{0,20}?)?點交""")
 
 /** 點交說法之前若有這些字，是詢問或條件而非判定 (「是否點交」「有無點交」)。 */
 val HANDOVER_QUESTION = Regex("""是否|有無|如有|若有""")
@@ -2069,18 +2094,20 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
 
         if (locatedFloor.isBlank()) {
             val floorAreaMatches = Regex("""(?<fNum>(?:\d+|[一二三四五六七八九十]+))\s*(?:樓\s*層|層)\s*:""").findAll(blockText).toList()
-            if (floorAreaMatches.size > 1) {
-                val nums = floorAreaMatches.mapNotNull { chineseNumberToInt(it.groups["fNum"]?.value ?: "") }.sorted()
+            // 「一層：147.67」「夾層一層：37.87」是同一層：去掉重複的樓層號碼 (金拍屋 344，748 建號是 1 樓不是 1~1)
+            val distinctFloors = floorAreaMatches.mapNotNull { chineseNumberToInt(it.groups["fNum"]?.value ?: "") }.distinct()
+            if (distinctFloors.size > 1) {
+                val nums = distinctFloors.sorted()
                 if (nums.isNotEmpty()) {
                     locatedFloor = "${nums.first()}~${nums.last()}"
                     if (totalFloors == null) {
                         totalFloors = nums.maxOrNull()
                     }
                 }
+            } else if (distinctFloors.size == 1) {
+                locatedFloor = distinctFloors.first().toString()
             } else if (floorAreaMatches.size == 1) {
-                val raw = floorAreaMatches[0].groups["fNum"]?.value ?: ""
-                val num = chineseNumberToInt(raw)
-                locatedFloor = num?.toString() ?: raw
+                locatedFloor = floorAreaMatches[0].groups["fNum"]?.value ?: ""
             }
         }
     }
@@ -2136,12 +2163,23 @@ fun determineBuildingType(totalFloors: Int?, locatedFloor: String, blockText: St
 /** 建物面積欄的一個項目：「一層: 48.90」「電梯樓梯間: 6.14」「合計: 136.82」(名稱、冒號、面積)。 */
 val AREA_ITEM = Regex("""[^\s:：]+\s*[:：]\s*\d+(?:\.\d+)?""")
 
+/**
+ * 附屬建物欄的空間名稱 (「電梯樓梯間（15.10平方公尺）」)：和 [AREA_ITEM] 一樣是空間用途，不是建物型態。
+ * 附屬建物欄常把名稱和面積折成不同行，所以直接比對名稱 (金拍屋 542 甲標 174 建號：4 層樓透天，附屬建物有電梯樓梯間)。
+ */
+val SPACE_USE_NAME = Regex("""電梯樓梯間|電梯間|電梯機房|電梯廳""")
+
+/**
+ * 建物列本身是公設 (共同使用部分) 的寫法：「共同使用部分」「公設」，或金拍屋樓層面積欄的「共有部分：6593.44」
+ * (金拍屋 344，847 建號「同上建物共有部分」)。備考的「共有部分：新泰段 322建號」是本建物附帶的公設，冒號後不是面積，不算。
+ */
+val COMMON_AREA_ROW = Regex("""共同使用部分|公設|共有部分\s*[:：]\s*\d""")
+
 /** Same decision as [determineBuildingType], plus the name of the rule that made it. */
 fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): Pair<String, String> {
     // 備考常寫「含共同使用部分1772建號」，那是本建物附帶的公設，只有備考之前的建物列本身寫共同使用部分才是公設建號
     val rowText = blockText.lines().takeWhile { !it.trim().startsWith("備考") }.joinToString("\n")
-    val isCommonArea = rowText.contains("共同使用部分") || rowText.contains("公設")
-    if (isCommonArea) {
+    if (COMMON_AREA_ROW.containsMatchIn(rowText)) {
         return Pair(primaryType ?: "elevator", if (primaryType != null) "common-area:inherited" else "common-area:default")
     }
 
@@ -2151,7 +2189,7 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
 
     // 規則 1: 關鍵字明確標註。面積欄的項目 (「電梯樓梯間: 6.14」「騎樓: 15.12」) 是空間的用途，不是建物型態，
     // 不看它：兩層樓透天的「電梯樓梯間」不代表是電梯大樓 (115-38240 清水區 556 建號)
-    val typeText = blockText.replace(AREA_ITEM, "")
+    val typeText = blockText.replace(AREA_ITEM, "").replace(SPACE_USE_NAME, "")
     listOf("透天", "別墅").firstOrNull { typeText.contains(it) }?.let { return Pair("house", "keyword:$it") }
     listOf("電梯", "華廈", "大廈").firstOrNull { typeText.contains(it) }?.let { return Pair("elevator", "keyword:$it") }
     if (typeText.contains("公寓")) {
@@ -2708,7 +2746,7 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
         val (floors, located) = extractFloorInfo(cells?.let { listOf(it.structure, it.floorArea, it.location).joinToString("\n") } ?: rowText)
         val (bType, bTypeRule) = determineBuildingTypeWithRule(floors, located, blockText, firstMainType)
         // 共同使用部分的合計是整棟公設面積，不算建物面積
-        val isCommonAreaRow = rowText.contains("共同使用部分") || rowText.contains("公設")
+        val isCommonAreaRow = COMMON_AREA_ROW.containsMatchIn(rowText)
         // 未登記建物：建物列寫「第一層未登記部分」「…號未登記」，或備考寫「未登記建物查封」「未辦保存登記建物」
         // (「…之未登」接「記部分」會斷行，比對前先去掉空白)
         val isUnregistered = rowText.replace(Regex("""\s"""), "").contains("未登記") ||

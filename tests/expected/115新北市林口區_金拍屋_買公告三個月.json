@@ -1,0 +1,58 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "115年司執字080548號",
+  "court": "臺灣新北地方法院",
+  "tfascCaseNumber": "115板金職二字第274號",
+  "source": "tfasc-txt",
+  "biddingDateTime": null,
+  "section": "松",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 10368000,
+      "minimalPriceTotal": 51840000,
+      "buildingAreaSqm": 252.06,
+      "handover": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "648",
+          "scope": "10000分之5007",
+          "minimalPrice": 36480000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "3074",
+          "scope": "全部",
+          "minimalPrice": 8320000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "1",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 105.11,
+          "unregistered": false
+        },
+        {
+          "buNumber": "3075",
+          "scope": "全部",
+          "minimalPrice": 7040000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "2",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 146.95,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

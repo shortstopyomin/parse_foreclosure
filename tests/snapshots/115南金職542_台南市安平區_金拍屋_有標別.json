@@ -1,0 +1,279 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "115年司執字078276號",
+  "tfascCaseNumber": "115南金職巳字第542號",
+  "source": "tfasc-pdf",
+  "court": "臺灣臺南地方法院",
+  "owner": "郭力億",
+  "biddingDateTime": "115/12/16 10:30",
+  "openingPlace": "台灣金融資產服務股份有限公司南部分公司投開標室(高雄市前鎮區中山二路91號18樓之八)",
+  "section": "賢",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "owner": "郭力億",
+      "deposit": 7860000,
+      "minimalPriceTotal": 39300000,
+      "landBuildingPriceSum": 39300000,
+      "buildingAreaSqm": 197.61,
+      "buildingAreaPing": 59.78,
+      "floorAreaSqm": 188.82,
+      "floorAreaPing": 57.12,
+      "balconySqm": 8.79,
+      "balconyPing": 2.66,
+      "pricePerPing": 657410.5,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "另鑑價報告稱：編號 1建物現出租他人使用，建物前、後、上方有增建(即編號 2建物)，依臺南市政府警察局佳里分局 115年10月 18日函後附房屋現況調查表所載，房屋出租予他人，租期 115年 6月 15日至 116年 6月 14日，租金每月 2萬元，應買人請自行查證，拍定後不點交。"
+      ],
+      "usage": "查封時，地政指界稱：編號 1土地為編號 1建物基地座落地，據債務人在場稱建物目前出租予\n第 四 頁 巳 組\n第三人，每月租金二萬元，租約可能還有將近三年才到期。另鑑價報告稱：編號 1建物現出租\n他人使用，建物前、後、上方有增建(即編號 2建物)，依臺南市政府警察局佳里分局 115年\n10月 18日函後附房屋現況調查表所載，房屋出租予他人，租期 115年 6月 15日至 116年 6\n月 14日，租金每月 2萬元，應買人請自行查證，拍定後不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 3宗拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：39,300,000元，以總價最高者得標。\n三、保證金新台幣：7,860,000元。\n四、本件不動產共分甲、乙、丙標拍賣，債務人得於拍賣期日到場指定開標順序，如未到場，\n則由本公司指定，拍賣所得價金於足以清償債權總額及債務人應負擔之費用時，其餘各標\n即不予拍定，縱經拍定，亦得撤銷。\n五、有抵押權設定，拍定後全部塗銷抵押權登記。\n六、編號 2建物為編號 1主建物之增建部分，為抵押權效力所及。\n七、編號 2建物為編號 1主建物之增建部分，係未辦保存登記之建物，拍定後就該增建部份，\n可否辦理第一次建物登記，由拍定人自行向地政機關洽辦，又該增建部份若遭臺南市政府\n認定係違章建築物而遭拆除，拍定人應自行負責，與本公司及臺灣臺南地方法院權責無\n關。\n八、依鑑價報告所載，本件建物現雖尚無顯著資訊顯示其為海砂屋、輻射屋、地震受創或火災\n受損致不堪使用或內有非自然死亡事故等，惟實際情形請再行查證。另依強制執行法第\n113條準用同法第 69條之規定，本公司及法院拍賣，不負物之瑕疵擔保責任，拍定人不得\n以物之瑕疵請求撤銷拍定（如：凶宅、海砂屋等），請應買人於應買前自行查明注意並謹\n慎評估。\n九、拍賣之土地如於查封後經地政機關實施重測或土地複丈，其面積應以重測或土地複丈結果\n為準。拍定後，債權人、債務人、拍定人或其他關係人均不得以面積之增減請求增減價金\n或撤銷拍賣。\n十、拍賣之土地，如拍定之價格低於所核定之土地增值稅者，依土地稅法第 51條第 2項規\n定，拍定人應代為繳足其差額，臺灣臺南地方法院始能發給權利移轉證明書，應買人應自\n行注意。\n十一、拍定(或承受或特拍應買)人應承擔拍定(或承受或准予應買)日至權利移轉證書取得前之\n地價稅、房屋稅。但如有因拍定(或承受或應買)成立與否而爭執者，致未能核發權利移轉\n證書時，則以訴訟確定日為止。\n十二、投標日期：中華民國 115年 12月 16日上午 10點 30分到 11點(第一次拍賣)。\n十三、投標地址：高雄市前鎮區中山二路 91號 18樓之八；網址：http://www.tfasc.com.tw",
+      "landParcels": [
+        {
+          "diNumber": "0560-0000",
+          "scope": "全部",
+          "minimalPrice": 7000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00174-000",
+          "scope": "全部",
+          "minimalPrice": 13900000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "1~4",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 188.82,
+          "floorAreaPing": 57.12,
+          "balconySqm": 8.79,
+          "balconyPing": 2.66,
+          "wholeAreaSqm": 197.61,
+          "wholeAreaPing": 59.78,
+          "areaSqm": 197.61,
+          "areaPing": 59.78,
+          "unregistered": false
+        },
+        {
+          "buNumber": "00174-001",
+          "scope": "全部",
+          "minimalPrice": 18400000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 6,
+          "locatedFloor": "1~6",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 331.54,
+          "floorAreaPing": 100.29,
+          "balconySqm": 18.39,
+          "balconyPing": 5.56,
+          "wholeAreaSqm": 349.93,
+          "wholeAreaPing": 105.85,
+          "areaSqm": 349.93,
+          "areaPing": 105.85,
+          "unregistered": true
+        }
+      ],
+      "property": {
+        "totalFloors": 4,
+        "locatedFloor": "1~4",
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "乙",
+      "owner": "郭力億",
+      "deposit": 3100000,
+      "minimalPriceTotal": 15500000,
+      "landBuildingPriceSum": 15500000,
+      "buildingAreaSqm": 59.34,
+      "buildingAreaPing": 17.95,
+      "floorAreaSqm": 51.11,
+      "floorAreaPing": 15.46,
+      "balconySqm": 8.23,
+      "balconyPing": 2.49,
+      "pricePerPing": 863509.7,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "依臺南市政府警察局第四分局 115年 10月 21日函所載，編號 1建物目前為空屋無人居住，請應買人自行查證注意，如編號 1建物確無其他人占有使用，拍定後建物按債務人占有現況點交。",
+        "七、是否有停車位及停車位使用權利內容不明(停車位編號或實際使用位置仍應依分管契約或公寓大廈住戶約定定之)，應買人應自行查明，拍定後應買人能否繼受債務人之使用權利，本公司及臺灣臺南地方法院不負擔保之責，若有車位，亦不在本公司及臺灣臺南地方法院點交範圍，請應買人注意。"
+      ],
+      "usage": "查封時，地政指界稱：編號 1土地為建物基地座落地。另鑑價報告稱：編號 1建物現出租予他\n人使用，有一編號 64號平面車位。依臺南市政府警察局第四分局 115年 10月 21日函所載，\n編號 1建物目前為空屋無人居住，請應買人自行查證注意，如編號 1建物確無其他人占有使\n用，拍定後建物按債務人占有現況點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 2宗拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：15,500,000元，以總價最高者得標。\n三、保證金新台幣：3,100,000元。\n四、本件不動產共分甲、乙、丙標拍賣，債務人得於拍賣期日到場指定開標順序，如未到場，\n則由本公司指定，拍賣所得價金於足以清償債權總額及債務人應負擔之費用時，其餘各標\n即不予拍定，縱經拍定，亦得撤銷。\n五、有抵押權設定，拍定後全部塗銷抵押權登記。\n六、本件符合公寓大廈管理條例，其基地之共有人就土地無優先承買權。\n七、是否有停車位及停車位使用權利內容不明(停車位編號或實際使用位置仍應依分管契約或\n公寓大廈住戶約定定之)，應買人應自行查明，拍定後應買人能否繼受債務人之使用權\n利，本公司及臺灣臺南地方法院不負擔保之責，若有車位，亦不在本公司及臺灣臺南地方\n法院點交範圍，請應買人注意。\n八、本件執行之標的是否欠繳管理費、拍定人是否需承擔前手欠繳之管理費，或債務人就系爭\n不動產是否因使用、管理或其他情形生有負擔，均與本公司及臺灣臺南地方法院權責無\n涉，請應買人自行查證注意。\n九、據臺南市政府地政局函稱：拍賣之土地係屬改制前臺南市公辦 5期重劃區內，無積欠土地\n重劃工程費及差額地價。\n十、依鑑價報告所載，本件建物現雖尚無顯著資訊顯示其為海砂屋、輻射屋、地震受創或火災\n受損致不堪使用或內有非自然死亡事故等，惟實際情形請再行查證。另依強制執行法第\n113條準用同法第 69條之規定，本公司及法院拍賣，不負物之瑕疵擔保責任，拍定人不得\n以物之瑕疵請求撤銷拍定（如：凶宅、海砂屋等），請應買人於應買前自行查明注意並謹\n慎評估。\n十一、拍賣之土地如於查封後經地政機關實施重測或土地複丈，其面積應以重測或土地複丈結\n果為準。拍定後，債權人、債務人、拍定人或其他關係人均不得以面積之增減請求增減價\n金或撤銷拍賣。\n十二、拍賣之土地，如拍定之價格低於所核定之土地增值稅者，依土地稅法第 51條第 2項規\n定，拍定人應代為繳足其差額，臺灣臺南地方法院始能發給權利移轉證明書，應買人應自\n行注意。\n十三、拍定(或承受或特拍應買)人應承擔拍定(或承受或准予應買)日至權利移轉證書取得前之\n第 六 頁 巳 組\n地價稅、房屋稅。但如有因拍定(或承受或應買)成立與否而爭執者，致未能核發權利移轉\n證書時，則以訴訟確定日為止。\n十四、投標日期：中華民國 115年 12月 16日上午 10點 30分到 11點(第一次拍賣)。\n十五、投標地址：高雄市前鎮區中山二路 91號 18樓之八；網址：http://www.tfasc.com.tw",
+      "landParcels": [
+        {
+          "diNumber": "0111-0000",
+          "scope": "10000分之22",
+          "minimalPrice": 4000000,
+          "sortOrder": 0,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "11324-000",
+          "scope": "全部",
+          "minimalPrice": 11500000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 14,
+          "locatedFloor": "11",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 51.11,
+          "floorAreaPing": 15.46,
+          "balconySqm": 8.23,
+          "balconyPing": 2.49,
+          "wholeAreaSqm": 59.34,
+          "wholeAreaPing": 17.95,
+          "areaSqm": 59.34,
+          "areaPing": 17.95,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 14,
+        "locatedFloor": "11",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    },
+    {
+      "batchNumber": "丙",
+      "owner": "郭力億",
+      "deposit": 2662000,
+      "minimalPriceTotal": 13310000,
+      "landBuildingPriceSum": 13310000,
+      "buildingAreaSqm": 60.45,
+      "buildingAreaPing": 18.29,
+      "floorAreaSqm": 53.45,
+      "floorAreaPing": 16.17,
+      "balconySqm": 7.0,
+      "balconyPing": 2.12,
+      "pricePerPing": 727720.1,
+      "handover": "點交",
+      "handoverField": "點交",
+      "parkingHandover": "不點交",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "惟實際使用情形，應買人請自行查證，拍定後按現況點交。",
+        "七、是否有停車位及停車位使用權利內容不明(停車位編號或實際使用位置仍應依分管契約或公寓大廈住戶約定定之)，應買人應自行查明，拍定後應買人能否繼受債務人之使用權利，本公司及臺灣臺南地方法院不負擔保之責，若有車位，亦不在本公司及臺灣臺南地方法院點交範圍，請應買人注意。"
+      ],
+      "usage": "查封時，地政指界稱：編號 1、2土地為建物基地座落地，編號 3土地為道路用地，編號 1建\n第 七 頁 巳 組\n物為空屋，據管理員稱於 B4有一停車位，編號 111，編號 2建物為管理委員會儲藏室。另鑑\n價報告稱：編號 1建物現為閒置空屋，有一位於地下四層編號 111平面車位。惟實際使用情\n形，應買人請自行查證，拍定後按現況點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": false,
+      "shareSaleEvidence": "",
+      "remarks": "一、上開不動產 5宗拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：13,310,000元，以總價最高者得標。\n三、保證金新台幣：2,662,000元。\n四、本件不動產共分甲、乙、丙標拍賣，債務人得於拍賣期日到場指定開標順序，如未到場，\n則由本公司指定，拍賣所得價金於足以清償債權總額及債務人應負擔之費用時，其餘各標\n即不予拍定，縱經拍定，亦得撤銷。\n五、有抵押權設定，拍定後全部塗銷抵押權登記。\n六、本件符合公寓大廈管理條例，其基地、公共設施及道路用地之共有人無優先承買權。\n七、是否有停車位及停車位使用權利內容不明(停車位編號或實際使用位置仍應依分管契約或\n公寓大廈住戶約定定之)，應買人應自行查明，拍定後應買人能否繼受債務人之使用權\n利，本公司及臺灣臺南地方法院不負擔保之責，若有車位，亦不在本公司及臺灣臺南地方\n法院點交範圍，請應買人注意。\n八、本件執行之標的是否欠繳管理費、拍定人是否需承擔前手欠繳之管理費，或債務人就系爭\n不動產是否因使用、管理或其他情形生有負擔，均與本公司及臺灣臺南地方法院權責無\n涉，請應買人自行查證注意。\n九、依鑑價報告所載，本件建物現雖尚無顯著資訊顯示其為海砂屋、輻射屋、地震受創或火災\n受損致不堪使用或內有非自然死亡事故等，惟實際情形請再行查證。另依強制執行法第\n113條準用同法第 69條之規定，本公司及法院拍賣，不負物之瑕疵擔保責任，拍定人不得\n以物之瑕疵請求撤銷拍定（如：凶宅、海砂屋等），請應買人於應買前自行查明注意並謹\n慎評估。\n十、拍賣之土地如於查封後經地政機關實施重測或土地複丈，其面積應以重測或土地複丈結果\n為準。拍定後，債權人、債務人、拍定人或其他關係人均不得以面積之增減請求增減價金\n或撤銷拍賣。\n十一、拍賣之土地，如拍定之價格低於所核定之土地增值稅者，依土地稅法第 51條第 2項規\n定，拍定人應代為繳足其差額，臺灣臺南地方法院始能發給權利移轉證明書，應買人應自\n行注意。\n十二、拍定(或承受或特拍應買)人應承擔拍定(或承受或准予應買)日至權利移轉證書取得前之\n地價稅、房屋稅。但如有因拍定(或承受或應買)成立與否而爭執者，致未能核發權利移轉\n證書時，則以訴訟確定日為止。\n十三、投標日期：中華民國 115年 12月 16日上午 10點 30分到 11點(第一次拍賣)。\n十四、投標地址：高雄市前鎮區中山二路 91號 18樓之八；網址：http://www.tfasc.com.tw\n第 八 頁 巳 組",
+      "landParcels": [
+        {
+          "diNumber": "0559-0000",
+          "scope": "1000000分之1940",
+          "minimalPrice": 2100000,
+          "sortOrder": 0,
+          "shareSale": false
+        },
+        {
+          "diNumber": "0559-0001",
+          "scope": "1000000分之1940",
+          "minimalPrice": 2900000,
+          "sortOrder": 1,
+          "shareSale": false
+        },
+        {
+          "diNumber": "0559-0002",
+          "scope": "1000000分之1940",
+          "minimalPrice": 10000,
+          "sortOrder": 2,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "00692-000",
+          "scope": "全部",
+          "minimalPrice": 5800000,
+          "sortOrder": 0,
+          "shareSale": false,
+          "totalFloors": 16,
+          "locatedFloor": "14",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 53.33,
+          "floorAreaPing": 16.13,
+          "balconySqm": 7.0,
+          "balconyPing": 2.12,
+          "wholeAreaSqm": 60.33,
+          "wholeAreaPing": 18.25,
+          "areaSqm": 60.33,
+          "areaPing": 18.25,
+          "unregistered": false
+        },
+        {
+          "buNumber": "00761-000",
+          "scope": "12650分之100",
+          "minimalPrice": 2500000,
+          "sortOrder": 1,
+          "shareSale": false,
+          "totalFloors": 16,
+          "locatedFloor": "B4",
+          "buildingType": "elevator",
+          "buildingTypeRule": "floors>=6",
+          "commonArea": false,
+          "floorAreaSqm": 15.16,
+          "floorAreaPing": 4.59,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 15.16,
+          "wholeAreaPing": 4.59,
+          "areaSqm": 0.12,
+          "areaPing": 0.04,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "totalFloors": 16,
+        "locatedFloor": "14",
+        "buildingType": "elevator",
+        "buildingTypeRule": "floors>=6"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}
