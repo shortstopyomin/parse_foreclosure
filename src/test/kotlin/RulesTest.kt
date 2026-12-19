@@ -228,6 +228,52 @@ class RulesTest {
         assertEquals("不點交", r.parking)
     }
 
+    // ---- 建物面積：透天取一層、未登記另記、主要建物 (2026-12-19) ----
+
+    @Test
+    fun `面積 - 透天只取標示一層的那一行，不含騎樓、陽台、第一層未登記部分`() {
+        // 115-38240 清水區 556 建號
+        assertEquals(BigDecimal("48.90"), extractFirstFloorArea("一層: 48.90\n二層: 66.66\n騎樓: 15.12\n電梯樓梯間: 6.14\n合計: 136.82"))
+        // 114-90563 桃園 515 建號、115 大肚 25 建號
+        assertEquals(BigDecimal("8.15"), extractFirstFloorArea("第一層: 8.15 雨遮25.43\n合計: 8.15"))
+        assertEquals(BigDecimal("59.79"), extractFirstFloorArea("1層: 59.79\n2層: 60.58\n合計: 126.77"))
+        // 114 新莊 1049 建號：只有第一層未登記部分
+        assertEquals(null, extractFirstFloorArea("第一層未登記部分: 28.40\n第二層頂一層未登記部分: 123.33\n合計: 215.48"))
+        assertEquals(BigDecimal("28.40"), extractFirstFloorArea("第一層未登記部分: 28.40\n合計: 215.48", FIRST_FLOOR_UNREGISTERED_LABEL))
+    }
+
+    @Test
+    fun `面積 - 第二層頂一層 is not the house's floor count`() {
+        assertEquals(null, extractFloorInfo("第一層未登記部分: 28.40\n第二層頂一層未登記部分: 123.33\n合計: 215.48").first)
+    }
+
+    @Test
+    fun `面積 - 透天 areaSqm is the first floor, unregistered rows are recorded apart, main is the first registered building`() {
+        val main = BuildingInfo("1", "507", "", rightScope = "3分之1", buildingType = "house", floorAreaSqm = BigDecimal("217.20"),
+            scopeRatio = BigDecimal("0.3333333333"), ownedAreaSqm = BigDecimal("72.40"), firstFloorSqm = BigDecimal("102.99"))
+        val extension = BuildingInfo("2", "1049", "", rightScope = "全部", buildingType = "house", floorAreaSqm = BigDecimal("215.48"),
+            scopeRatio = BigDecimal.ONE, ownedAreaSqm = BigDecimal("215.48"), unregisteredFirstFloorSqm = BigDecimal("28.40"), unregistered = true)
+        val roofTop = BuildingInfo("3", "4126", "", buildingType = "walk-up", floorAreaSqm = BigDecimal("92.82"),
+            ownedAreaSqm = BigDecimal("92.82"), unregistered = true)
+        val apartment = BuildingInfo("4", "844", "", buildingType = "walk-up", floorAreaSqm = BigDecimal("105.78"), ownedAreaSqm = BigDecimal("105.78"))
+        // 透天：一層面積，不乘權利範圍
+        assertEquals(BigDecimal("102.99"), main.areaSqm)
+        assertEquals(null, main.unregisteredAreaSqm)
+        // 未登記：areaSqm 為 null，另記一層面積；沒有一層 (頂樓加蓋) 時記樓層面積合計
+        assertEquals(null, extension.areaSqm)
+        assertEquals(BigDecimal("28.40"), extension.unregisteredAreaSqm)
+        assertEquals(BigDecimal("92.82"), roofTop.unregisteredAreaSqm)
+        // 其他型態照舊是持有面積
+        assertEquals(BigDecimal("105.78"), apartment.areaSqm)
+        // 主要建物：第一筆有登記的建物，即使未登記建物排在前面
+        assertEquals(main, mainBuilding(listOf(extension, main, apartment)))
+        assertEquals("main", buildingRole(main, main))
+        assertEquals("registered", buildingRole(apartment, main))
+        assertEquals("unregistered", buildingRole(extension, main))
+        // 全是未登記時用第一筆未登記建物
+        assertEquals(extension, mainBuilding(listOf(extension, roofTop)))
+    }
+
     // ---- regression-test matcher itself ----
 
     @Test

@@ -17,6 +17,8 @@
       "landBuildingPriceSum": 13952000,
       "buildingAreaSqm": 88.01,
       "buildingAreaPing": 26.62,
+      "unregisteredAreaSqm": null,
+      "unregisteredAreaPing": null,
       "floorAreaSqm": 88.01,
       "floorAreaPing": 26.62,
       "balconySqm": 0.0,
@@ -54,6 +56,7 @@
           "minimalPrice": 512000,
           "sortOrder": 0,
           "shareSale": false,
+          "role": "main",
           "totalFloors": 4,
           "locatedFloor": "4",
           "buildingType": "walk-up",
@@ -67,10 +70,16 @@
           "wholeAreaPing": 26.62,
           "areaSqm": 88.01,
           "areaPing": 26.62,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         }
       ],
       "property": {
+        "buNumber": "659",
+        "scope": "公同共有1分之1",
+        "areaSqm": 88.01,
+        "areaPing": 26.62,
         "totalFloors": 4,
         "locatedFloor": "4",
         "buildingType": "walk-up",

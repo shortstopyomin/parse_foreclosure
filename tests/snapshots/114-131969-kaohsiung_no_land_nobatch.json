@@ -17,6 +17,8 @@
       "landBuildingPriceSum": 3674000,
       "buildingAreaSqm": 130.76,
       "buildingAreaPing": 39.55,
+      "unregisteredAreaSqm": null,
+      "unregisteredAreaPing": null,
       "floorAreaSqm": 108.32,
       "floorAreaPing": 32.77,
       "balconySqm": 22.44,
@@ -44,6 +46,7 @@
           "minimalPrice": 2880000,
           "sortOrder": 0,
           "shareSale": false,
+          "role": "main",
           "totalFloors": 15,
           "locatedFloor": "10",
           "buildingType": "elevator",
@@ -57,6 +60,8 @@
           "wholeAreaPing": 39.55,
           "areaSqm": 130.76,
           "areaPing": 39.55,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         },
         {
@@ -65,6 +70,7 @@
           "minimalPrice": 794000,
           "sortOrder": 1,
           "shareSale": false,
+          "role": "common-area",
           "totalFloors": null,
           "locatedFloor": null,
           "buildingType": "elevator",
@@ -78,10 +84,16 @@
           "wholeAreaPing": null,
           "areaSqm": null,
           "areaPing": null,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         }
       ],
       "property": {
+        "buNumber": "5283",
+        "scope": "全部",
+        "areaSqm": 130.76,
+        "areaPing": 39.55,
         "totalFloors": 15,
         "locatedFloor": "10",
         "buildingType": "elevator",

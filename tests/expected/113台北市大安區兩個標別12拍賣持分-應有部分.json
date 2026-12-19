@@ -10,6 +10,7 @@
       "deposit": 9870000,
       "minimalPriceTotal": 49360000,
       "buildingAreaSqm": 101.69,
+      "unregisteredAreaSqm": 14.93,
       "handover": "不點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -28,6 +29,7 @@
       "buildingUnits": [
         {
           "buNumber": "3203",
+          "role": "main",
           "scope": "40分之33",
           "minimalPrice": 3660000,
           "shareSale": true,
@@ -40,6 +42,7 @@
         },
         {
           "buNumber": "4876",
+          "role": "unregistered",
           "scope": "40分之33",
           "minimalPrice": 180000,
           "shareSale": true,
@@ -47,7 +50,8 @@
           "locatedFloor": "1",
           "buildingType": "elevator",
           "commonArea": false,
-          "areaSqm": 12.32,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 14.93,
           "unregistered": true
         }
       ]
@@ -57,6 +61,7 @@
       "deposit": 10930000,
       "minimalPriceTotal": 54660000,
       "buildingAreaSqm": 98.61,
+      "unregisteredAreaSqm": 14.93,
       "handover": "不點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -75,6 +80,7 @@
       "buildingUnits": [
         {
           "buNumber": "3204",
+          "role": "main",
           "scope": "20分之16",
           "minimalPrice": 3550000,
           "shareSale": true,
@@ -87,6 +93,7 @@
         },
         {
           "buNumber": "4875",
+          "role": "unregistered",
           "scope": "20分之16",
           "minimalPrice": 170000,
           "shareSale": true,
@@ -94,7 +101,8 @@
           "locatedFloor": "1",
           "buildingType": "elevator",
           "commonArea": false,
-          "areaSqm": 11.94,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 14.93,
           "unregistered": true
         }
       ]

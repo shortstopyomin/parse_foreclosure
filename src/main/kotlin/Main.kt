@@ -36,13 +36,33 @@ data class BuildingInfo(
     val floorAreaSqm: BigDecimal? = null, // 樓層面積合計 (平方公尺，整筆建物)
     val balconySqm: BigDecimal = BigDecimal.ZERO, // 附屬建物的陽台與平台 (平方公尺，整筆建物)，未含在樓層面積合計時才另加
     val scopeRatio: BigDecimal? = null, // 權利範圍換算的比例 (全部 = 1，10000分之467 = 0.0467)；無法換算時為 null
-    val areaSqm: BigDecimal? = null, // 建物面積 = (樓層面積合計 + 陽台/平台) × 權利範圍 (平方公尺，實際持有)；共同使用部分的列為 null
+    val ownedAreaSqm: BigDecimal? = null, // 持有面積 = (樓層面積合計 + 陽台/平台) × 權利範圍 (平方公尺)；共同使用部分的列為 null。標別面積用它加總
+    val firstFloorSqm: BigDecimal? = null, // 面積欄標示「一層」「第一層」那一行的面積 (平方公尺，整筆，不乘權利範圍)；沒有那一行時為 null
+    val unregisteredFirstFloorSqm: BigDecimal? = null, // 同上，但也認「第一層未登記部分」；只用在未登記建物
     val unregistered: Boolean = false, // 未登記建物 (「第一層未登記部分」「未登記建物查封」)：不算進標別的建物面積
     val shareSale: Boolean = false // 本筆是否只拍賣應有部分 (持分)，見 [shareSaleTargets]
 ) {
     /** 整筆建物的面積 (樓層面積合計 + 陽台/平台)；共同使用部分或沒有樓層面積時為 null。 */
     val wholeAreaSqm: BigDecimal?
-        get() = if (areaSqm == null) null else floorAreaSqm?.add(balconySqm)
+        get() = if (ownedAreaSqm == null) null else floorAreaSqm?.add(balconySqm)
+
+    /**
+     * 輸出的建物面積 (JSON `areaSqm`)：透天是「一層」那一行的面積 (不乘權利範圍、不含第一層未登記部分、騎樓、陽台)，
+     * 沒有那一行時為 null；其他型態是持有面積 [ownedAreaSqm]；共同使用部分為 null (2026-12-18)。
+     */
+    val areaSqm: BigDecimal?
+        get() = when {
+            commonArea || unregistered -> null
+            buildingType == "house" -> firstFloorSqm
+            else -> ownedAreaSqm
+        }
+
+    /**
+     * 未登記建物 (增建、頂樓加蓋) 另外記的面積 (JSON `unregisteredAreaSqm`)：這一列的一層面積 (含「第一層未登記部分」)，
+     * 沒有一層 (頂樓加蓋「5層頂: 92.82」) 時用樓層面積合計；不乘權利範圍。有登記的建物與公設為 null (2026-12-19)。
+     */
+    val unregisteredAreaSqm: BigDecimal?
+        get() = if (!unregistered || commonArea) null else unregisteredFirstFloorSqm ?: floorAreaSqm
 
     /** 依權利範圍換算成實際持有的面積；權利範圍無法換算時以整筆計。 */
     fun owned(sqm: BigDecimal): BigDecimal = sqm.multiply(scopeRatio ?: BigDecimal.ONE)
@@ -101,7 +121,7 @@ data class Batch(
      * 但標別內的建物全是未登記時 (只拍賣未登記建物)，就以未登記建物的面積計。
      */
     private val areaBuildings: List<BuildingInfo>
-        get() = buildingResults.filter { it.areaSqm != null }.let { rows ->
+        get() = buildingResults.filter { it.ownedAreaSqm != null }.let { rows ->
             rows.filter { !it.unregistered }.ifEmpty { rows }
         }
 
@@ -118,7 +138,11 @@ data class Batch(
 
     /** 本標別建物面積 (平方公尺)：各建物依權利範圍換算後的建物面積加總；沒有任何建物面積時為 null。 */
     val buildingAreaSqm: BigDecimal?
-        get() = areaBuildings.takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO) { acc, b -> acc.add(b.areaSqm) }
+        get() = areaBuildings.takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO) { acc, b -> acc.add(b.ownedAreaSqm) }
+
+    /** 本標別未登記建物另外記的面積加總 (平方公尺，見 [BuildingInfo.unregisteredAreaSqm])；沒有未登記建物面積時為 null。 */
+    val unregisteredAreaSqm: BigDecimal?
+        get() = buildingResults.mapNotNull { it.unregisteredAreaSqm }.takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO, BigDecimal::add)
 
     /** 本標別樓層面積合計 (平方公尺)：建物面積中樓層面積的部分 (依權利範圍換算)；沒有任何建物面積時為 null。 */
     val floorAreaSqm: BigDecimal?
@@ -238,6 +262,8 @@ fun batchJson(batch: Batch): String {
     sb.append("\"landBuildingPriceSum\":${batch.landBuildingPriceSum},")
     sb.append("\"buildingAreaSqm\":${areaJson(batch.buildingAreaSqm)},")
     sb.append("\"buildingAreaPing\":${areaJson(batch.buildingAreaSqm?.let { sqmToPing(it) })},")
+    sb.append("\"unregisteredAreaSqm\":${areaJson(batch.unregisteredAreaSqm)},")
+    sb.append("\"unregisteredAreaPing\":${areaJson(batch.unregisteredAreaSqm?.let { sqmToPing(it) })},")
     sb.append("\"floorAreaSqm\":${areaJson(batch.floorAreaSqm)},")
     sb.append("\"floorAreaPing\":${areaJson(batch.floorAreaSqm?.let { sqmToPing(it) })},")
     sb.append("\"balconySqm\":${areaJson(batch.balconySqm)},")
@@ -263,19 +289,22 @@ fun batchJson(batch: Batch): String {
             "\"minimalPrice\":${priceToYuan(item.landMinimalPrice) ?: "null"},\"sortOrder\":$index,\"shareSale\":${item.shareSale}}"
     }.joinToString(","))
     sb.append("],")
+    val main = mainBuilding(batch.buildingResults)
     sb.append("\"buildingUnits\":[")
     sb.append(batch.buildingResults.mapIndexed { index, item ->
         "{\"buNumber\":${jsonString(item.buildingNumber)},\"scope\":${jsonString(item.rightScope.ifBlank { null })}," +
             "\"minimalPrice\":${priceToYuan(item.buildingMinimalPrice) ?: "null"},\"sortOrder\":$index,\"shareSale\":${item.shareSale}," +
+            "\"role\":${jsonString(buildingRole(item, main))},"  +
             "${floorAndTypeJson(item)},\"commonArea\":${item.commonArea}," +
             "\"floorAreaSqm\":${areaJson(item.floorAreaSqm)},\"floorAreaPing\":${areaJson(item.floorAreaSqm?.let { sqmToPing(it) })}," +
             "\"balconySqm\":${areaJson(item.balconySqm)},\"balconyPing\":${areaJson(sqmToPing(item.balconySqm))}," +
             "\"wholeAreaSqm\":${areaJson(item.wholeAreaSqm)},\"wholeAreaPing\":${areaJson(item.wholeAreaSqm?.let { sqmToPing(it) })}," +
-            "\"areaSqm\":${areaJson(item.areaSqm)},\"areaPing\":${areaJson(item.areaSqm?.let { sqmToPing(it) })},\"unregistered\":${item.unregistered}}"
+            "\"areaSqm\":${areaJson(item.areaSqm)},\"areaPing\":${areaJson(item.areaSqm?.let { sqmToPing(it) })}," +
+            "\"unregisteredAreaSqm\":${areaJson(item.unregisteredAreaSqm)},\"unregisteredAreaPing\":${areaJson(item.unregisteredAreaSqm?.let { sqmToPing(it) })}," +
+            "\"unregistered\":${item.unregistered}}"
     }.joinToString(","))
     sb.append("],")
-    val main = mainBuilding(batch.buildingResults)
-    sb.append("\"property\":${if (main == null) "null" else "{${floorAndTypeJson(main)}}"},")
+    sb.append("\"property\":${if (main == null) "null" else "{${propertyJson(main)}}"},")
     sb.append("\"warnings\":[${batch.warnings.joinToString(",") { jsonString(it) }}]")
     sb.append("}")
     return sb.toString()
@@ -307,9 +336,29 @@ fun floorAndTypeJson(item: BuildingInfo): String =
         "\"buildingType\":${jsonString(item.buildingType.ifBlank { null })}," +
         "\"buildingTypeRule\":${jsonString(item.buildingTypeRule.ifBlank { null })}"
 
-/** The property's main building: the first one that isn't a common area (共同使用部分/公設). */
+/**
+ * 標別的主要建物：第一筆有登記、不是公設 (共同使用部分) 的建物，它的面積和權利範圍就是標別的主要面積與權利範圍；
+ * 標別內全是未登記建物時用第一筆未登記建物 (2026-12-19)。
+ */
 fun mainBuilding(buildingResults: List<BuildingInfo>): BuildingInfo? =
-    buildingResults.firstOrNull { !it.commonArea }
+    buildingResults.firstOrNull { !it.commonArea && !it.unregistered } ?: buildingResults.firstOrNull { !it.commonArea }
+
+/**
+ * 建物在標別裡的角色 (JSON `role`)：`main` 主要建物 (第一筆有登記的建物)、`registered` 其他有登記的建物、
+ * `unregistered` 未登記建物 (增建、頂樓加蓋)、`common-area` 公設。
+ */
+fun buildingRole(item: BuildingInfo, main: BuildingInfo?): String = when {
+    item.commonArea -> "common-area"
+    item.unregistered -> "unregistered"
+    item === main -> "main"
+    else -> "registered"
+}
+
+/** 標別的 `property`：主要建物的建號、權利範圍、面積 (同 `areaSqm`)、樓層與型態。 */
+fun propertyJson(main: BuildingInfo): String =
+    "\"buNumber\":${jsonString(main.buildingNumber)},\"scope\":${jsonString(main.rightScope.ifBlank { null })}," +
+        "\"areaSqm\":${areaJson(main.areaSqm)},\"areaPing\":${areaJson(main.areaSqm?.let { sqmToPing(it) })}," +
+        floorAndTypeJson(main)
 
 /**
  * Things a reviewer should check for one 標別: missing values, a 拍賣最低價額合計 that doesn't
@@ -349,11 +398,11 @@ fun computeBatchWarnings(
     for (l in landResults.filter { it.section.isBlank() }) {
         warnings.add("${l.landNumber}地號未解析到段別等坐落欄位 (No section/location found for land ${l.landNumber})")
     }
-    val areaRows = buildingResults.filter { it.areaSqm != null }
+    val areaRows = buildingResults.filter { it.ownedAreaSqm != null }
     if (areaRows.isNotEmpty() && areaRows.all { it.unregistered }) {
         warnings.add("本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)")
     }
-    for (b in buildingResults.filter { it.areaSqm != null && it.scopeRatio == null }) {
+    for (b in buildingResults.filter { it.ownedAreaSqm != null && it.scopeRatio == null }) {
         warnings.add("${b.buildingNumber}建號權利範圍無法換算，建物面積以整筆計 (Could not convert the ownership scope of building ${b.buildingNumber}; used the whole area)")
     }
     for (b in buildingResults.filter { it.floorAreaSqm == null }) {
@@ -1144,8 +1193,11 @@ fun renderReport(notice: Notice): String {
                 if (item.baseLocation.isNotBlank()) row("  📍 基地坐落 Base Location:     " + item.baseLocation)
                 if (item.totalFloors != null) row("  🏢 房屋層數 Total Floors:      " + item.totalFloors + " 層 (" + item.totalFloors + " Stories)")
                 if (item.locatedFloor.isNotBlank()) row("  🚪 所在樓層 Located Floor:     " + formatLocatedFloor(item.locatedFloor))
-                if (item.areaSqm != null) {
-                    row("  📐 建物面積 Building Area:     " + formatArea(item.areaSqm))
+                if (item.buildingType == "house") {
+                    row("  📐 一層面積 First Floor Area:  " + (item.firstFloorSqm?.let { formatArea(it) } ?: "無 None"))
+                }
+                if (item.ownedAreaSqm != null) {
+                    row("  📐 建物面積 Building Area:     " + formatArea(item.ownedAreaSqm))
                     if (item.scopeRatio != null && item.scopeRatio.compareTo(BigDecimal.ONE) != 0) {
                         row("     = 整筆 Whole " + formatArea(item.wholeAreaSqm!!) + " × 權利範圍 " + item.rightScope)
                     }
@@ -2056,10 +2108,10 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
     val compact = blockText.replace(Regex("""\s+"""), "")
 
     // 1. 總樓層 (Total Floors): 例如 "14層樓", "15層樓", "4層樓", "5層樓", "22層"
-    //    「樓」為可選；排除「第X層」「地下X層」「之X層」、樓層面積表「X層:」及「X層頂」
+    //    「樓」為可選；排除「第X層」「地下X層」「之X層」「頂X層」(「第二層頂一層未登記部分」，114 新莊 1049)、樓層面積表「X層:」及「X層頂」
     var totalFloors: Int? = null
     val totalFloorMatch = Regex(
-        """(?<![第下之\d一二三四五六七八九十])(?<total>\d+|[一二三四五六七八九十]+)\s*層(?:\s*樓)?(?!\s*[:：頂])"""
+        """(?<![第下之頂\d一二三四五六七八九十])(?<total>\d+|[一二三四五六七八九十]+)\s*層(?:\s*樓)?(?!\s*[:：頂])"""
     ).find(blockText)
     if (totalFloorMatch != null) {
         val rawTotal = totalFloorMatch.groups["total"]?.value ?: ""
@@ -2408,6 +2460,23 @@ fun extractBuildingArea(rowText: String): Pair<BigDecimal?, BigDecimal> {
     val included = balconyListed && entrySum.compareTo(total) == 0
     return Pair(total, if (included) BigDecimal.ZERO else balcony)
 }
+
+/**
+ * 樓層面積欄「一層」或「第一層」那一行的面積 (平方公尺)：「一層: 102.99」→ 102.99。
+ * 只認名稱剛好是一層/第一層/1層/第1層的項目：「第一層未登記部分」「夾層一層」「騎樓」「陽台」都不算 (2026-12-18)。
+ * 有好幾行時加總；沒有時為 null。
+ */
+fun extractFirstFloorArea(text: String, label: Regex = FIRST_FLOOR_LABEL): BigDecimal? =
+    Regex("""(?<label>[^\s:：]+)\s*[:：]\s*(?<v>\d+(?:\.\d+)?)""").findAll(text)
+        .filter { label.matches(it.groups["label"]!!.value) }
+        .map { it.groups["v"]!!.value.toBigDecimal() }
+        .toList().takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO, BigDecimal::add)
+
+/** 「一層」「第一層」「1層」「第1層」(樓層面積欄的第一層)。 */
+val FIRST_FLOOR_LABEL = Regex("""第?[一1]\s*[層樓]""")
+
+/** 未登記建物的一層：[FIRST_FLOOR_LABEL] 加上「第一層未登記部分」(114 新莊 1049)。 */
+val FIRST_FLOOR_UNREGISTERED_LABEL = Regex("""第?[一1]\s*[層樓](?:未登記部分?)?""")
 
 /**
  * 依欄位位置取出的一列建物：建號、基地坐落/建物門牌、建築式樣 (主要建築材料及房屋層數)、樓層面積與附屬建物欄的文字，欄內拆行已接回。
@@ -2774,7 +2843,9 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
             floorAreaSqm = floorArea,
             balconySqm = balcony,
             scopeRatio = scopeRatio(scope),
-            areaSqm = if (isCommonAreaRow) null else floorArea?.add(balcony)?.multiply(scopeRatio(scope) ?: BigDecimal.ONE),
+            ownedAreaSqm = if (isCommonAreaRow) null else floorArea?.add(balcony)?.multiply(scopeRatio(scope) ?: BigDecimal.ONE),
+            firstFloorSqm = extractFirstFloorArea(cells?.floorArea ?: rowText),
+            unregisteredFirstFloorSqm = extractFirstFloorArea(cells?.floorArea ?: rowText, FIRST_FLOOR_UNREGISTERED_LABEL),
             unregistered = isUnregistered
         )
         if (results.none { it.buildingNumber == item.buildingNumber }) {

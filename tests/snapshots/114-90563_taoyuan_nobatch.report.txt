@@ -51,6 +51,7 @@
   │   📍 基地坐落 Base Location:     桃園市中壢區三民段609-8地號
   │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
   │   🚪 所在樓層 Located Floor:     1~4 樓 (Floors 1~4)
+  │   📐 一層面積 First Floor Area:  15.69 坪 (51.88 平方公尺)
   │   📐 建物面積 Building Area:     64.54 坪 (213.34 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    60.95 坪 (201.48 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 3.59 坪 (11.86 平方公尺)
@@ -61,6 +62,7 @@
   │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     桃園市中壢區三民段609-8、609-12地號
   │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 一層面積 First Floor Area:  2.47 坪 (8.15 平方公尺)
   │   📐 建物面積 Building Area:     2.47 坪 (8.15 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    2.47 坪 (8.15 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)

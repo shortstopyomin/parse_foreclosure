@@ -58,6 +58,7 @@
   │   📍 基地坐落 Base Location:     臺中市清水區武秀段1107-26、1108-20地號
   │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
   │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 一層面積 First Floor Area:  14.79 坪 (48.90 平方公尺)
   │   📐 建物面積 Building Area:     41.39 坪 (136.82 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    41.39 坪 (136.82 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
@@ -69,6 +70,7 @@
   │   📍 基地坐落 Base Location:     臺中市清水區武秀段1107-3、1107-5、1107-26、1108-20地號
   │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
   │   🚪 所在樓層 Located Floor:     1~3 樓 (Floors 1~3)
+  │   📐 一層面積 First Floor Area:  7.67 坪 (25.36 平方公尺)
   │   📐 建物面積 Building Area:     31.53 坪 (104.24 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    31.53 坪 (104.24 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)

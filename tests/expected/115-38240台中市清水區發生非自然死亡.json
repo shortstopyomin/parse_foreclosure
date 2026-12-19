@@ -10,6 +10,7 @@
       "deposit": 1535000,
       "minimalPriceTotal": 5114000,
       "buildingAreaSqm": 136.82,
+      "unregisteredAreaSqm": 25.36,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -40,6 +41,7 @@
       "buildingUnits": [
         {
           "buNumber": "556",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 1588000,
           "shareSale": false,
@@ -47,11 +49,12 @@
           "locatedFloor": "1~2",
           "buildingType": "house",
           "commonArea": false,
-          "areaSqm": 136.82,
+          "areaSqm": 48.9,
           "unregistered": false
         },
         {
           "buNumber": "2500",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 1210000,
           "shareSale": false,
@@ -59,7 +62,8 @@
           "locatedFloor": "1~3",
           "buildingType": "house",
           "commonArea": false,
-          "areaSqm": 104.24,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 25.36,
           "unregistered": true
         }
       ]

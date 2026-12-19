@@ -17,6 +17,8 @@
       "landBuildingPriceSum": 4288000,
       "buildingAreaSqm": 101.73,
       "buildingAreaPing": 30.77,
+      "unregisteredAreaSqm": null,
+      "unregisteredAreaPing": null,
       "floorAreaSqm": 94.22,
       "floorAreaPing": 28.5,
       "balconySqm": 7.51,
@@ -59,6 +61,7 @@
           "minimalPrice": 1472000,
           "sortOrder": 0,
           "shareSale": false,
+          "role": "main",
           "totalFloors": 5,
           "locatedFloor": "4",
           "buildingType": "walk-up",
@@ -72,6 +75,8 @@
           "wholeAreaPing": 30.77,
           "areaSqm": 101.73,
           "areaPing": 30.77,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         },
         {
@@ -80,6 +85,7 @@
           "minimalPrice": 128000,
           "sortOrder": 1,
           "shareSale": false,
+          "role": "common-area",
           "totalFloors": null,
           "locatedFloor": null,
           "buildingType": "walk-up",
@@ -93,10 +99,16 @@
           "wholeAreaPing": null,
           "areaSqm": null,
           "areaPing": null,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         }
       ],
       "property": {
+        "buNumber": "15272",
+        "scope": "全部",
+        "areaSqm": 101.73,
+        "areaPing": 30.77,
         "totalFloors": 5,
         "locatedFloor": "4",
         "buildingType": "walk-up",

@@ -1,0 +1,100 @@
+{
+  "caseSource": "court",
+  "caseNumber": "115年司執字025380號",
+  "tfascCaseNumber": null,
+  "source": "court-pdf",
+  "court": "臺灣臺南地方法院",
+  "owner": "黃金海",
+  "biddingDateTime": "115/12/16 14:00",
+  "openingPlace": "臺灣臺南地方法院民事執行處投標室",
+  "section": "公",
+  "batches": [
+    {
+      "batchNumber": null,
+      "owner": "黃金海",
+      "deposit": 390000,
+      "minimalPriceTotal": 1947000,
+      "landBuildingPriceSum": 1947000,
+      "buildingAreaSqm": 87.04,
+      "buildingAreaPing": 26.33,
+      "unregisteredAreaSqm": null,
+      "unregisteredAreaPing": null,
+      "floorAreaSqm": 87.04,
+      "floorAreaPing": 26.33,
+      "balconySqm": 0.0,
+      "balconyPing": 0.0,
+      "pricePerPing": 73946.1,
+      "handover": "不點交",
+      "handoverField": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "handoverEvidence": [
+        "投標人及應買人請自行查證，本件僅拍賣不動產應有部分，拍定後不點交。",
+        "五、本件係拍賣應有部份，共有人有優先承買權，拍定後不點交；"
+      ],
+      "usage": "本件於現場履勘時，建物現無人居住，牆壁有磁磚剝落、壁癌，內有傢俱。另據前案鑑價報告\n所載，查封之編號1土地現為道路，編號2土地上246建號(本件拍賣建物)之建物坐落，一樓騎樓\n有攤販，建物內部使用情況為閒置，部分有壁癌及鋼筋外露之情形，地下室已填平。據臺南市\n政府警察局第五分局查訪函覆，查封之建物大門深鎖無人回應。投標人及應買人請自行查證，\n本件僅拍賣不動產應有部分，拍定後不點交。",
+      "unnaturalDeath": false,
+      "unnaturalDeathEvidence": null,
+      "partitionSale": false,
+      "partitionSaleEvidence": "",
+      "partitionSaleType": null,
+      "shareSale": true,
+      "shareSaleEvidence": "投標人及應買人請自行查證，本件僅拍賣不動產應有部分，拍定後不點交。",
+      "remarks": "一、上開不動產3宗合併拍賣，請投標人分別出價。\n二、拍賣最低價額合計新台幣：1,947,000元，以總價最高者得標。\n三、保證金新台幣：390,000元。\n四、有抵押權設定，拍定後塗銷抵押權登記。\n五、本件係拍賣應有部份，共有人有優先承買權，拍定後不點交；惟共有人聲明優先承購時，\n須就全部標的一併行使，且應連同全部土地及建物一併承買，不得僅就其中一筆或數筆為之，\n得標人或承受人不得拒絕。\n六、拍賣之建物，其中有增建部份，係未辦保存登記之建物，其面積以實際為準，拍定後，就\n該增建部分，是否得辦理第一次建物登記、是否為違章建築及是否會因違建而遭行政機關依法\n拆除，由拍定人自行向該管地政主管機關洽辦，本院不負擔保之責。如因違反建築法規遭主管\n機關認定為違章建築或因此依法拆除，均與本院權責無關；本件係以建物現況拍賣，拍定後不\n得以面積不符而請求增減價金或撤銷拍定，應買人應自行查證。增建部份是否佔用鄰地，應買\n人應自行查證，如因佔用鄰地遭土地所有權人請求拆屋還地或請求不當得利，亦與本院權責無\n涉。\n七、依強制執行法第113條準用同法第69條之規定，法院拍賣不負物之瑕疵擔保責任，拍定人不\n得以物之瑕疵（如：凶宅、海砂屋、輻射屋、地震受損、火災受損、嚴重漏水、土地掩埋廢棄\n物、受污染等）請求撤銷拍定。\n八、拍賣之土地，如拍定之價格低於所核定之土地增值稅者，依土地稅法第51條第2項規定，拍\n定人應代為繳足其差額，本院始能發給權利移轉證明書，應買人應自行注意。\n九、拍定 (或承受或特拍應買)人應承擔拍定 (或承受或准予應買)日至權利移轉證書取得前之\n地價稅、房屋稅。但如有因拍定 (或承受或應買)成立與否而爭執者，致未能核發權利移轉證書\n時，則以訴訟確定日為止。\n十、本件訂於民國115年12月16日下午3時30分特別拍賣。\n十一、投標單請投入第一至第四號標匭內。公股",
+      "landParcels": [
+        {
+          "diNumber": "726",
+          "scope": "3分之1",
+          "minimalPrice": 103000,
+          "sortOrder": 0,
+          "shareSale": true
+        },
+        {
+          "diNumber": "727",
+          "scope": "3分之1",
+          "minimalPrice": 1639000,
+          "sortOrder": 1,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "246",
+          "scope": "3分之1",
+          "minimalPrice": 205000,
+          "sortOrder": 0,
+          "shareSale": true,
+          "role": "main",
+          "totalFloors": 3,
+          "locatedFloor": "1~3",
+          "buildingType": "house",
+          "buildingTypeRule": "floors<=5:multi-floor",
+          "commonArea": false,
+          "floorAreaSqm": 261.11,
+          "floorAreaPing": 78.99,
+          "balconySqm": 0.0,
+          "balconyPing": 0.0,
+          "wholeAreaSqm": 261.11,
+          "wholeAreaPing": 78.99,
+          "areaSqm": 63.7,
+          "areaPing": 19.27,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
+          "unregistered": false
+        }
+      ],
+      "property": {
+        "buNumber": "246",
+        "scope": "3分之1",
+        "areaSqm": 63.7,
+        "areaPing": 19.27,
+        "totalFloors": 3,
+        "locatedFloor": "1~3",
+        "buildingType": "house",
+        "buildingTypeRule": "floors<=5:multi-floor"
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

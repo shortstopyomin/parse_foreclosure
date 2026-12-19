@@ -107,14 +107,14 @@ class RegressionTest {
         /** The fields a drafted expected file keeps: the core of what the parser is for. */
         val NOTICE_FIELDS = listOf("caseSource", "caseNumber", "court", "tfascCaseNumber", "source", "biddingDateTime", "section")
         val BATCH_FIELDS = listOf(
-            "batchNumber", "deposit", "minimalPriceTotal", "buildingAreaSqm",
+            "batchNumber", "deposit", "minimalPriceTotal", "buildingAreaSqm", "unregisteredAreaSqm",
             "handover", "parkingHandover", "commonAreaHandover",
             "unnaturalDeath", "partitionSale", "partitionSaleType", "shareSale",
         )
         val LAND_FIELDS = listOf("diNumber", "scope", "minimalPrice", "shareSale")
         val BUILDING_FIELDS = listOf(
             "buNumber", "scope", "minimalPrice", "shareSale", "totalFloors", "locatedFloor",
-            "buildingType", "commonArea", "areaSqm", "unregistered",
+            "role", "buildingType", "commonArea", "areaSqm", "unregisteredAreaSqm", "unregistered",
         )
 
         // ---- JSON contract (api-core) ----
@@ -124,16 +124,19 @@ class RegressionTest {
         )
         val BATCH_KEYS = setOf(
             "batchNumber", "owner", "deposit", "minimalPriceTotal", "landBuildingPriceSum",
-            "buildingAreaSqm", "buildingAreaPing", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing", "pricePerPing",
+            "buildingAreaSqm", "buildingAreaPing", "unregisteredAreaSqm", "unregisteredAreaPing", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing", "pricePerPing",
             "handover", "handoverField", "parkingHandover", "commonAreaHandover", "handoverEvidence",
             "usage", "unnaturalDeath", "unnaturalDeathEvidence", "partitionSale", "partitionSaleEvidence", "partitionSaleType",
             "shareSale", "shareSaleEvidence", "remarks", "landParcels", "buildingUnits", "property", "warnings",
         )
+        /** 標別的主要建物 (第一筆有登記的建物)。 */
+        val PROPERTY_KEYS = setOf("buNumber", "scope", "areaSqm", "areaPing", "totalFloors", "locatedFloor", "buildingType", "buildingTypeRule")
+        val ROLES = setOf("main", "registered", "unregistered", "common-area")
         val LAND_KEYS = setOf("diNumber", "scope", "minimalPrice", "sortOrder", "shareSale")
         val BUILDING_KEYS = setOf(
-            "buNumber", "scope", "minimalPrice", "sortOrder", "shareSale", "totalFloors", "locatedFloor",
+            "buNumber", "scope", "minimalPrice", "sortOrder", "shareSale", "role", "totalFloors", "locatedFloor",
             "buildingType", "buildingTypeRule", "commonArea", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing",
-            "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregistered",
+            "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregisteredAreaSqm", "unregisteredAreaPing", "unregistered",
         )
         val SOURCES = setOf("court-pdf", "tfasc-pdf", "tfasc-txt")
         /** 案件來源：網頁前端把金拍屋 (tfasc) 和地方法院 (court) 的案件分開顯示。 */
@@ -175,7 +178,15 @@ class RegressionTest {
                 val p = "batches[$i]"
                 keys(p, batch, BATCH_KEYS)
                 (batch["landParcels"] as? JsonArray)?.forEachIndexed { j, x -> keys("$p.landParcels[$j]", x.jsonObject, LAND_KEYS) }
-                (batch["buildingUnits"] as? JsonArray)?.forEachIndexed { j, x -> keys("$p.buildingUnits[$j]", x.jsonObject, BUILDING_KEYS) }
+                (batch["buildingUnits"] as? JsonArray)?.forEachIndexed { j, x ->
+                    keys("$p.buildingUnits[$j]", x.jsonObject, BUILDING_KEYS)
+                    val role = str(x.jsonObject, "role")
+                    if (role !in ROLES) out += "$p.buildingUnits[$j].role: $role"
+                }
+                (batch["property"] as? JsonObject)?.let { keys("$p.property", it, PROPERTY_KEYS) }
+                val roles = (batch["buildingUnits"] as? JsonArray)?.map { str(it.jsonObject, "role") }.orEmpty()
+                if (roles.count { it == "main" } > 1) out += "$p: more than one main building"
+                if ("registered" in roles && "main" !in roles) out += "$p: registered buildings but no main building"
                 val total = (batch["minimalPriceTotal"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
                 val sum = (batch["landBuildingPriceSum"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
                 if (total != null && (sum == null || total.compareTo(sum) != 0)) out += "$p: land + building prices $sum != minimalPriceTotal $total"
