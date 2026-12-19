@@ -75,6 +75,7 @@
       "deposit": 2790000,
       "minimalPriceTotal": 13927600,
       "buildingAreaSqm": 85.32,
+      "unregisteredAreaSqm": 12.85,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -93,6 +94,7 @@
       "buildingUnits": [
         {
           "buNumber": "1570",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 620000,
           "shareSale": false,
@@ -105,6 +107,7 @@
         },
         {
           "buNumber": "10149",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 37600,
           "shareSale": false,
@@ -112,7 +115,8 @@
           "locatedFloor": "2",
           "buildingType": "walk-up",
           "commonArea": false,
-          "areaSqm": 12.85,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 12.85,
           "unregistered": true
         }
       ]
@@ -122,6 +126,7 @@
       "deposit": 1700000,
       "minimalPriceTotal": 8470400,
       "buildingAreaSqm": 48.94,
+      "unregisteredAreaSqm": 20.73,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -140,6 +145,7 @@
       "buildingUnits": [
         {
           "buNumber": "1780",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 610000,
           "shareSale": false,
@@ -152,6 +158,7 @@
         },
         {
           "buNumber": "3205",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 90400,
           "shareSale": false,
@@ -159,7 +166,8 @@
           "locatedFloor": "3",
           "buildingType": "walk-up",
           "commonArea": false,
-          "areaSqm": 20.73,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 20.73,
           "unregistered": true
         }
       ]
@@ -169,6 +177,7 @@
       "deposit": 1090000,
       "minimalPriceTotal": 5450000,
       "buildingAreaSqm": 26.81,
+      "unregisteredAreaSqm": 13.77,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -187,6 +196,7 @@
       "buildingUnits": [
         {
           "buNumber": "1945",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 390000,
           "shareSale": false,
@@ -199,6 +209,7 @@
         },
         {
           "buNumber": "3200",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 70000,
           "shareSale": false,
@@ -206,7 +217,8 @@
           "locatedFloor": "5",
           "buildingType": "walk-up",
           "commonArea": false,
-          "areaSqm": 13.77,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 13.77,
           "unregistered": true
         }
       ]

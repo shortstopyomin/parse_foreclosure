@@ -10,6 +10,7 @@
       "deposit": 4990000,
       "minimalPriceTotal": 24920000,
       "buildingAreaSqm": 125.0,
+      "unregisteredAreaSqm": 2.66,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -28,6 +29,7 @@
       "buildingUnits": [
         {
           "buNumber": "741",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 1620000,
           "shareSale": false,
@@ -40,6 +42,7 @@
         },
         {
           "buNumber": "2618",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 20000,
           "shareSale": false,
@@ -47,7 +50,8 @@
           "locatedFloor": null,
           "buildingType": "elevator",
           "commonArea": false,
-          "areaSqm": 2.66,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 2.66,
           "unregistered": true
         }
       ]

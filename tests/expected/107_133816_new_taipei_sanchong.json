@@ -10,6 +10,7 @@
       "deposit": 3650000,
       "minimalPriceTotal": 18220000,
       "buildingAreaSqm": 97.88,
+      "unregisteredAreaSqm": 46.16,
       "handover": "點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -28,6 +29,7 @@
       "buildingUnits": [
         {
           "buNumber": "1787",
+          "role": "main",
           "scope": "全部",
           "minimalPrice": 860000,
           "shareSale": false,
@@ -40,6 +42,7 @@
         },
         {
           "buNumber": "1795",
+          "role": "registered",
           "scope": "全部",
           "minimalPrice": 860000,
           "shareSale": false,
@@ -52,6 +55,7 @@
         },
         {
           "buNumber": "2596",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 380000,
           "shareSale": false,
@@ -59,11 +63,13 @@
           "locatedFloor": "2",
           "buildingType": "walk-up",
           "commonArea": false,
-          "areaSqm": 23.08,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 23.08,
           "unregistered": true
         },
         {
           "buNumber": "2597",
+          "role": "unregistered",
           "scope": "全部",
           "minimalPrice": 380000,
           "shareSale": false,
@@ -71,7 +77,8 @@
           "locatedFloor": "3",
           "buildingType": "walk-up",
           "commonArea": false,
-          "areaSqm": 23.08,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 23.08,
           "unregistered": true
         }
       ]

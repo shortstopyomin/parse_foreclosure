@@ -42,6 +42,7 @@
   │   📍 基地坐落 Base Location:     臺中市大肚區追分段1208-14地號
   │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
   │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 一層面積 First Floor Area:  18.09 坪 (59.79 平方公尺)
   │   📐 建物面積 Building Area:     12.78 坪 (42.26 平方公尺)
   │      = 整筆 Whole 38.35 坪 (126.77 平方公尺) × 權利範圍 3分之1
   │      樓層面積合計 (整筆) Floor Area:    38.35 坪 (126.77 平方公尺)
@@ -55,6 +56,7 @@
   │   📍 基地坐落 Base Location:     臺中市大肚區追分段1208-14地號
   │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
   │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 一層面積 First Floor Area:  6.48 坪 (21.43 平方公尺)
   │   📐 建物面積 Building Area:     4.50 坪 (14.89 平方公尺)
   │      = 整筆 Whole 13.51 坪 (44.66 平方公尺) × 權利範圍 3分之1
   │      樓層面積合計 (整筆) Floor Area:    12.99 坪 (42.93 平方公尺)

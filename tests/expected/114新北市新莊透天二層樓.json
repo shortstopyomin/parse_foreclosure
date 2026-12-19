@@ -1,0 +1,63 @@
+{
+  "caseSource": "court",
+  "caseNumber": "114年司執字199090號",
+  "court": "臺灣新北地方法院",
+  "tfascCaseNumber": null,
+  "source": "court-pdf",
+  "biddingDateTime": "115/12/16 14:30",
+  "section": "木",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 10910000,
+      "minimalPriceTotal": 54530000,
+      "buildingAreaSqm": 243.75,
+      "unregisteredAreaSqm": 28.4,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "629",
+          "scope": "全部",
+          "minimalPrice": 33890000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "507",
+          "scope": "全部",
+          "minimalPrice": 12360000,
+          "shareSale": false,
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "role": "main",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 102.99,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        },
+        {
+          "buNumber": "1049",
+          "scope": "全部",
+          "minimalPrice": 8280000,
+          "shareSale": false,
+          "totalFloors": null,
+          "locatedFloor": null,
+          "role": "unregistered",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 28.4,
+          "unregistered": true
+        }
+      ]
+    }
+  ]
+}

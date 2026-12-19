@@ -1,0 +1,55 @@
+{
+  "caseSource": "court",
+  "caseNumber": "115年司執字025380號",
+  "court": "臺灣臺南地方法院",
+  "tfascCaseNumber": null,
+  "source": "court-pdf",
+  "biddingDateTime": "115/12/16 14:00",
+  "section": "公",
+  "batches": [
+    {
+      "batchNumber": null,
+      "deposit": 390000,
+      "minimalPriceTotal": 1947000,
+      "buildingAreaSqm": 87.04,
+      "unregisteredAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "726",
+          "scope": "3分之1",
+          "minimalPrice": 103000,
+          "shareSale": true
+        },
+        {
+          "diNumber": "727",
+          "scope": "3分之1",
+          "minimalPrice": 1639000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "246",
+          "scope": "3分之1",
+          "minimalPrice": 205000,
+          "shareSale": true,
+          "totalFloors": 3,
+          "locatedFloor": "1~3",
+          "role": "main",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 63.7,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        }
+      ]
+    }
+  ]
+}

@@ -40,6 +40,7 @@
   │   📍 基地坐落 Base Location:     臺南市佳里區佛天
   │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
   │   🚪 所在樓層 Located Floor:     1~4 樓 (Floors 1~4)
+  │   📐 一層面積 First Floor Area:  14.01 坪 (46.30 平方公尺)
   │   📐 建物面積 Building Area:     59.78 坪 (197.61 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    57.12 坪 (188.82 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 2.66 坪 (8.79 平方公尺)

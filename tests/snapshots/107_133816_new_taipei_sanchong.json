@@ -17,6 +17,8 @@
       "landBuildingPriceSum": 18220000,
       "buildingAreaSqm": 97.88,
       "buildingAreaPing": 29.61,
+      "unregisteredAreaSqm": 46.16,
+      "unregisteredAreaPing": 13.96,
       "floorAreaSqm": 89.02,
       "floorAreaPing": 26.93,
       "balconySqm": 8.86,
@@ -52,6 +54,7 @@
           "minimalPrice": 860000,
           "sortOrder": 0,
           "shareSale": false,
+          "role": "main",
           "totalFloors": 5,
           "locatedFloor": "2",
           "buildingType": "walk-up",
@@ -65,6 +68,8 @@
           "wholeAreaPing": 14.8,
           "areaSqm": 48.94,
           "areaPing": 14.8,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         },
         {
@@ -73,6 +78,7 @@
           "minimalPrice": 860000,
           "sortOrder": 1,
           "shareSale": false,
+          "role": "registered",
           "totalFloors": 5,
           "locatedFloor": "3",
           "buildingType": "walk-up",
@@ -86,6 +92,8 @@
           "wholeAreaPing": 14.8,
           "areaSqm": 48.94,
           "areaPing": 14.8,
+          "unregisteredAreaSqm": null,
+          "unregisteredAreaPing": null,
           "unregistered": false
         },
         {
@@ -94,6 +102,7 @@
           "minimalPrice": 380000,
           "sortOrder": 2,
           "shareSale": false,
+          "role": "unregistered",
           "totalFloors": 5,
           "locatedFloor": "2",
           "buildingType": "walk-up",
@@ -105,8 +114,10 @@
           "balconyPing": 0.0,
           "wholeAreaSqm": 23.08,
           "wholeAreaPing": 6.98,
-          "areaSqm": 23.08,
-          "areaPing": 6.98,
+          "areaSqm": null,
+          "areaPing": null,
+          "unregisteredAreaSqm": 23.08,
+          "unregisteredAreaPing": 6.98,
           "unregistered": true
         },
         {
@@ -115,6 +126,7 @@
           "minimalPrice": 380000,
           "sortOrder": 3,
           "shareSale": false,
+          "role": "unregistered",
           "totalFloors": 5,
           "locatedFloor": "3",
           "buildingType": "walk-up",
@@ -126,12 +138,18 @@
           "balconyPing": 0.0,
           "wholeAreaSqm": 23.08,
           "wholeAreaPing": 6.98,
-          "areaSqm": 23.08,
-          "areaPing": 6.98,
+          "areaSqm": null,
+          "areaPing": null,
+          "unregisteredAreaSqm": 23.08,
+          "unregisteredAreaPing": 6.98,
           "unregistered": true
         }
       ],
       "property": {
+        "buNumber": "1787",
+        "scope": "全部",
+        "areaSqm": 48.94,
+        "areaPing": 14.8,
         "totalFloors": 5,
         "locatedFloor": "2",
         "buildingType": "walk-up",

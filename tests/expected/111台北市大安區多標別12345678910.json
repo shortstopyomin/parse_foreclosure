@@ -226,6 +226,7 @@
       "deposit": 290000,
       "minimalPriceTotal": 1406000,
       "buildingAreaSqm": 7.7,
+      "unregisteredAreaSqm": 8.26,
       "handover": "不點交",
       "parkingHandover": "",
       "commonAreaHandover": "",
@@ -237,6 +238,7 @@
       "buildingUnits": [
         {
           "buNumber": "911",
+          "role": "main",
           "scope": "6分之1",
           "minimalPrice": 1380000,
           "shareSale": true,
@@ -249,6 +251,7 @@
         },
         {
           "buNumber": "2230",
+          "role": "unregistered",
           "scope": "6分之1",
           "minimalPrice": 26000,
           "shareSale": true,
@@ -256,7 +259,8 @@
           "locatedFloor": null,
           "buildingType": "elevator",
           "commonArea": false,
-          "areaSqm": 1.38,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 8.26,
           "unregistered": true
         }
       ]
