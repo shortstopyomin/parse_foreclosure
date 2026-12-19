@@ -81,7 +81,7 @@
           "sortOrder": 1,
           "shareSale": false,
           "role": "unregistered",
-          "totalFloors": null,
+          "totalFloors": 5,
           "locatedFloor": "3",
           "buildingType": "walk-up",
           "buildingTypeRule": "inherited",

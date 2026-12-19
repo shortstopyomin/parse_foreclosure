@@ -274,6 +274,45 @@ class RulesTest {
         assertEquals(extension, mainBuilding(listOf(extension, roofTop)))
     }
 
+    // ---- 樓層與型態：第N層未登記部分、整幢/整棟 (2026-12-19，113 中正區 1491、1492) ----
+
+    @Test
+    fun `樓層 - 第N層未登記部分 counts as floor N`() {
+        assertEquals(Pair(2, "1~2"), extractFloorInfo("第一層未登記部分: 75.06\n第二層未登記部分: 75.06\n合計: 150.12"))
+        assertEquals("1", extractFloorInfo("第一層未登記部分: 103.05\n合計: 103.05").second)
+        assertEquals("1", extractFloorInfo("7 層 樓 第1樓層未登記部分: 15.90\n合計: 15.90").second)
+    }
+
+    @Test
+    fun `型態 - 整幢 or 整棟 named for a building makes it a house`() {
+        val usage = "三、1491建號建物因未辦理建築物所有權第一次登記，於拍定後無法逕持不動產權利移轉證書\n辦理所有權移轉登記，且經臺北市建築管理工程處列為整幢違建，為既存違章建築。"
+        assertEquals(setOf("1491"), wholeBuildingNumbers(usage))
+        assertEquals(setOf("*"), wholeBuildingNumbers("在場人稱整棟房屋為木造，2樓已無法使用。"))
+        assertEquals(emptySet<String>(), wholeBuildingNumbers("本件非整棟拍賣。"))
+        assertEquals("house" to "whole-building:整幢", wholeBuildingType(2, "整幢違建"))
+    }
+
+    @Test
+    fun `型態 - 整幢 over 5 floors with an elevator is still an elevator building`() {
+        assertEquals("elevator", wholeBuildingType(7, "整棟大樓，設有電梯").first)
+        assertEquals("house", wholeBuildingType(7, "整棟").first)
+        assertEquals("house", wholeBuildingType(5, "整棟，設有電梯").first)
+    }
+
+    @Test
+    fun `樓層 - an unregistered extension without its own floor count takes the main building's`() {
+        // 114 新莊：507 建號 2 層樓透天；1049 建號是它的增建，建築式樣空白
+        val main = BuildingInfo("1", "507", "", totalFloors = 2, locatedFloor = "1~2", buildingType = "house")
+        val extension = BuildingInfo("2", "1049", "", locatedFloor = "1", buildingType = "house", unregistered = true)
+        val result = inheritMainTotalFloors(listOf(main, extension))
+        assertEquals(2, result[1].totalFloors)
+        assertEquals("1", result[1].locatedFloor)
+        assertEquals("unregistered", buildingRole(result[1], mainBuilding(result)))
+        // 有登記的建物不沿用
+        val other = BuildingInfo("3", "600", "", buildingType = "walk-up")
+        assertEquals(null, inheritMainTotalFloors(listOf(main, other))[1].totalFloors)
+    }
+
     // ---- regression-test matcher itself ----
 
     @Test

@@ -46,7 +46,7 @@
           "scope": "1分之1",
           "minimalPrice": 128000,
           "shareSale": false,
-          "totalFloors": null,
+          "totalFloors": 5,
           "locatedFloor": "3",
           "buildingType": "walk-up",
           "commonArea": false,

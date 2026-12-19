@@ -402,6 +402,8 @@
   │   🏢 建號 Building Number:       2230 建號 (Building No. 2230)
   │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
   │   📍 基地坐落 Base Location:     臺北市中正區成功段一小段265地號
+  │   🏢 房屋層數 Total Floors:      6 層 (6 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
   │   📐 建物面積 Building Area:     0.42 坪 (1.38 平方公尺)
   │      = 整筆 Whole 2.50 坪 (8.26 平方公尺) × 權利範圍 6分之1
   │      樓層面積合計 (整筆) Floor Area:    2.50 坪 (8.26 平方公尺)

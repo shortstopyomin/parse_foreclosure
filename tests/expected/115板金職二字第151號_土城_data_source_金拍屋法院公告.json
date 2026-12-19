@@ -48,7 +48,7 @@
           "scope": "全部",
           "minimalPrice": 359000,
           "shareSale": false,
-          "totalFloors": null,
+          "totalFloors": 5,
           "locatedFloor": "1",
           "buildingType": "walk-up",
           "commonArea": false,

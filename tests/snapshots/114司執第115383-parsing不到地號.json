@@ -82,7 +82,7 @@
           "shareSale": false,
           "role": "unregistered",
           "totalFloors": 7,
-          "locatedFloor": null,
+          "locatedFloor": "1",
           "buildingType": "elevator",
           "buildingTypeRule": "floors>=6",
           "commonArea": false,

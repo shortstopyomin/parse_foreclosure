@@ -151,6 +151,7 @@
   │   🏢 建號 Building Number:       10149 建號 (Building No. 10149)
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市板橋區江子翠段第三崁小段141-28地號
+  │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
   │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
   │   📐 建物面積 Building Area:     3.89 坪 (12.85 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    3.89 坪 (12.85 平方公尺)
@@ -231,6 +232,7 @@
   │   🏢 建號 Building Number:       3205 建號 (Building No. 3205)
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市三重區福德北段1118、1120地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
   │   🚪 所在樓層 Located Floor:     3 樓 (3rd Floor)
   │   📐 建物面積 Building Area:     6.27 坪 (20.73 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    6.27 坪 (20.73 平方公尺)
@@ -310,6 +312,7 @@
   │   🏢 建號 Building Number:       3200 建號 (Building No. 3200)
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市三重區福德北段1228地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
   │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
   │   📐 建物面積 Building Area:     4.17 坪 (13.77 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    4.17 坪 (13.77 平方公尺)

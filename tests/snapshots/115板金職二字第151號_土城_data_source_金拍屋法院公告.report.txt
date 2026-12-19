@@ -49,6 +49,7 @@
   │   🏢 建號 Building Number:       1598 建號 (Building No. 1598)
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市土城區石門段196地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
   │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
   │   📐 建物面積 Building Area:     4.46 坪 (14.76 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    4.46 坪 (14.76 平方公尺)

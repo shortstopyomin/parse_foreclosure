@@ -50,9 +50,9 @@
           "shareSale": false,
           "role": "unregistered",
           "totalFloors": null,
-          "locatedFloor": null,
-          "buildingType": "elevator",
-          "buildingTypeRule": "default",
+          "locatedFloor": "1",
+          "buildingType": "house",
+          "buildingTypeRule": "whole-building:整幢",
           "commonArea": false,
           "floorAreaSqm": 103.05,
           "floorAreaPing": 31.17,
@@ -73,14 +73,13 @@
         "areaSqm": null,
         "areaPing": null,
         "totalFloors": null,
-        "locatedFloor": null,
-        "buildingType": "elevator",
-        "buildingTypeRule": "default"
+        "locatedFloor": "1",
+        "buildingType": "house",
+        "buildingTypeRule": "whole-building:整幢"
       },
       "warnings": [
         "本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)",
-        "主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)",
-        "主建物未解析到樓層資訊 (No floor information found for the main building)"
+        "主建物未解析到總樓層 (No total floor count found for the main building)"
       ]
     },
     {
@@ -123,10 +122,10 @@
           "sortOrder": 0,
           "shareSale": false,
           "role": "unregistered",
-          "totalFloors": null,
-          "locatedFloor": null,
-          "buildingType": "elevator",
-          "buildingTypeRule": "default",
+          "totalFloors": 2,
+          "locatedFloor": "1~2",
+          "buildingType": "house",
+          "buildingTypeRule": "whole-building:整幢",
           "commonArea": false,
           "floorAreaSqm": 150.12,
           "floorAreaPing": 45.41,
@@ -146,15 +145,13 @@
         "scope": "全部",
         "areaSqm": null,
         "areaPing": null,
-        "totalFloors": null,
-        "locatedFloor": null,
-        "buildingType": "elevator",
-        "buildingTypeRule": "default"
+        "totalFloors": 2,
+        "locatedFloor": "1~2",
+        "buildingType": "house",
+        "buildingTypeRule": "whole-building:整幢"
       },
       "warnings": [
-        "本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)",
-        "主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)",
-        "主建物未解析到樓層資訊 (No floor information found for the main building)"
+        "本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)"
       ]
     }
   ],

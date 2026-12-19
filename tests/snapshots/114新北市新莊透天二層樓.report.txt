@@ -49,6 +49,8 @@
   │   🏢 建號 Building Number:       1049 建號 (Building No. 1049)
   │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     新北市新莊區興化段629地號
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
   │   📐 一層面積 First Floor Area:  無 None
   │   📐 建物面積 Building Area:     67.32 坪 (222.53 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    65.18 坪 (215.48 平方公尺)

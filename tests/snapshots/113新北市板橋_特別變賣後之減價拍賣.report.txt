@@ -48,6 +48,7 @@
   │   🏢 建號 Building Number:       2596 建號 (Building No. 2596)
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市板橋區中正段501地號
+  │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
   │   🚪 所在樓層 Located Floor:     3 樓 (3rd Floor)
   │   📐 建物面積 Building Area:     9.66 坪 (31.93 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    9.66 坪 (31.93 平方公尺)

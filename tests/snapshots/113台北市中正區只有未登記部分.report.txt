@@ -26,8 +26,10 @@
   │ 🏢 建物 Building (共 1 筆建物標的)：
   │ 【建物標的 Building Target 1】
   │   🏢 建號 Building Number:       1491 建號 (Building No. 1491)
-  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     臺北市中正區永昌段二小段0506-、3、0506-0036、0564-0000地號
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 一層面積 First Floor Area:  無 None
   │   📐 建物面積 Building Area:     31.17 坪 (103.05 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    31.17 坪 (103.05 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
@@ -56,8 +58,7 @@
   │
   │ ⚠️ 警示 Warnings:
   │   - 本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)
-  │   - 主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)
-  │   - 主建物未解析到樓層資訊 (No floor information found for the main building)
+  │   - 主建物未解析到總樓層 (No total floor count found for the main building)
   └────────────────────────────────────────────────
   ┌─ 標別 Batch Number: 2 ──────────────────────────
   │ 💵 保證金 Deposit: 92,000元
@@ -78,8 +79,11 @@
   │ 🏢 建物 Building (共 1 筆建物標的)：
   │ 【建物標的 Building Target 1】
   │   🏢 建號 Building Number:       1492 建號 (Building No. 1492)
-  │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     臺北市中正區永
+  │   🏢 房屋層數 Total Floors:      2 層 (2 Stories)
+  │   🚪 所在樓層 Located Floor:     1~2 樓 (Floors 1~2)
+  │   📐 一層面積 First Floor Area:  無 None
   │   📐 建物面積 Building Area:     45.41 坪 (150.12 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    45.41 坪 (150.12 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
@@ -110,6 +114,4 @@
   │
   │ ⚠️ 警示 Warnings:
   │   - 本標別建物全是未登記建物，建物面積以未登記建物計 (Every building is unregistered; the batch area uses them)
-  │   - 主建物型態無任何依據，預設為大樓 (Main building type had no evidence; defaulted to elevator)
-  │   - 主建物未解析到樓層資訊 (No floor information found for the main building)
   └────────────────────────────────────────────────
