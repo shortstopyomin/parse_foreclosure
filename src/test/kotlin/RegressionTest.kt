@@ -105,7 +105,7 @@ class RegressionTest {
 
     companion object {
         /** The fields a drafted expected file keeps: the core of what the parser is for. */
-        val NOTICE_FIELDS = listOf("caseSource", "caseNumber", "court", "tfascCaseNumber", "source", "biddingDateTime", "section")
+        val NOTICE_FIELDS = listOf("caseSource", "caseNumber", "court", "tfascCaseNumber", "tfascGroup", "source", "biddingDateTime", "section")
         val BATCH_FIELDS = listOf(
             "batchNumber", "deposit", "minimalPriceTotal", "buildingAreaSqm", "unregisteredAreaSqm",
             "handover", "parkingHandover", "commonAreaHandover",
@@ -119,7 +119,7 @@ class RegressionTest {
 
         // ---- JSON contract (api-core) ----
         val NOTICE_KEYS = setOf(
-            "caseSource", "caseNumber", "court", "tfascCaseNumber", "source", "owner", "biddingDateTime", "openingPlace",
+            "caseSource", "caseNumber", "court", "tfascCaseNumber", "tfascGroup", "source", "owner", "biddingDateTime", "openingPlace",
             "section", "warnings", "batches",
         )
         val BATCH_KEYS = setOf(
@@ -171,6 +171,10 @@ class RegressionTest {
             val tfascCase = str(json, "tfascCaseNumber")
             if (caseSource == "tfasc" && tfascCase == null) out += "tfascCaseNumber is missing for a tfasc case"
             if (caseSource == "court" && tfascCase != null) out += "tfascCaseNumber should be null for a court case, was $tfascCase"
+            val group = str(json, "tfascGroup")
+            if (caseSource == "tfasc" && group == null) out += "tfascGroup (組別) is missing for a tfasc case"
+            if (caseSource == "court" && group != null) out += "tfascGroup should be null for a court case, was $group"
+            if (group != null && tfascCase != null && !Regex("(?:金職|清算)${Regex.escape(group)}字").containsMatchIn(tfascCase)) out += "tfascGroup $group is not the 組別 in $tfascCase"
             val batches = json["batches"] as? JsonArray
             if (batches.isNullOrEmpty()) out += "no batches"
             batches?.forEachIndexed { i, b ->

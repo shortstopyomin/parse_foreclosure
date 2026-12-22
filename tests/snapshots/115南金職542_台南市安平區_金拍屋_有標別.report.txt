@@ -2,6 +2,7 @@
    🏛️ 法院 Court: 臺灣臺南地方法院
    📁 案號 Case Number: 115年司執字078276號
    🏦 金拍屋案號 TFASC Case Number: 115南金職巳字第542號
+   👥 組別 TFASC Group: 巳 組
    👤 財產所有人 Owner: 郭力億
    ⏰ 投標日時間 Bidding Date & Time: 115/12/16 10:30
    📍 開標地點 Opening Place: 台灣金融資產服務股份有限公司南部分公司投開標室(高雄市前鎮區中山二路91號18樓之八)

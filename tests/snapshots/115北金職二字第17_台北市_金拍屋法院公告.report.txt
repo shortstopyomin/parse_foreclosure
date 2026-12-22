@@ -2,6 +2,7 @@
    🏛️ 法院 Court: 臺灣臺北地方法院
    📁 案號 Case Number: 114年司執字212117號
    🏦 金拍屋案號 TFASC Case Number: 115北金職二字第71號
+   👥 組別 TFASC Group: 二 組
    👤 財產所有人 Owner: 陳薪羽
    ⏰ 投標日時間 Bidding Date & Time: 115/12/23 10:30
    📍 開標地點 Opening Place: 台灣金融資產服務股份有限公司投開標室台北市忠孝東路四段300號10樓
