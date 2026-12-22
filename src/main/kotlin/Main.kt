@@ -174,6 +174,7 @@ data class Notice(
     val batches: List<Batch>,
     val warnings: List<String>,    // 整份公告層級的警示 (各標別的警示在 Batch.warnings)
     val tfascCaseNumber: String = "", // 金拍屋公告的發文字號 (例如 "115板金職二字第151號")；法院公告為 ""
+    val tfascGroup: String = "",   // 金拍屋的組別 (例如 "二"、"申")，投標書要填；法院公告為 ""
     val source: String = "",       // 來源："court-pdf" / "tfasc-pdf" / "tfasc-txt" (tfasc = 台灣金融資產服務公司，金拍屋)
     val caseSource: CaseSource = CaseSource.COURT, // 案件來源：金拍屋或地方法院 (網頁前端分開顯示)
     val court: String = ""         // 執行法院 (例如 "臺灣臺北地方法院")；案號只在同一法院內唯一，court + caseNumber 才是唯一鍵
@@ -236,6 +237,7 @@ fun noticeJson(notice: Notice, report: String): String {
     sb.append("\"caseSource\":${jsonString(notice.caseSource.json)},")
     sb.append("\"caseNumber\":${jsonString(notice.caseNumber.ifBlank { null })},")
     sb.append("\"tfascCaseNumber\":${jsonString(notice.tfascCaseNumber.ifBlank { null })},")
+    sb.append("\"tfascGroup\":${jsonString(notice.tfascGroup.ifBlank { null })},")
     sb.append("\"source\":${jsonString(notice.source.ifBlank { null })},")
     sb.append("\"court\":${jsonString(notice.court.ifBlank { null })},")
     sb.append("\"owner\":${jsonString(notice.owner.ifBlank { null })},")
@@ -684,6 +686,9 @@ fun parseNotice(input: NoticeText): Notice {
         batches.map { it.caseNumber }.firstOrNull { it.isNotBlank() } ?: ""
     }
     val owners = batches.map { it.owner }.filter { it.isNotBlank() }.distinct()
+    val tfascCaseNumber = if (tfasc) extractTfascCaseNumber(fullText) else ""
+    val tfascGroup = if (tfasc) extractTfascGroup(tfascCaseNumber, fullText) else ""
+    val groupWarnings = if (tfasc) tfascGroupWarnings(tfascGroup, fullText) else emptyList()
     return Notice(
         caseNumber = caseNumber,
         owner = owners.singleOrNull() ?: "",
@@ -692,8 +697,9 @@ fun parseNotice(input: NoticeText): Notice {
         // 金拍屋公告沒有「股別：」那一行，股別在法院案號的字別裡 (「司執凌字」→ 凌)
         section = extractSection(sortedText).ifBlank { subjectSection },
         batches = batches,
-        warnings = computeNoticeWarnings(sortedText, biddingDateTime, openingPlace, batches, caseNumber),
-        tfascCaseNumber = if (tfasc) extractTfascCaseNumber(fullText) else "",
+        warnings = computeNoticeWarnings(sortedText, biddingDateTime, openingPlace, batches, caseNumber) + groupWarnings,
+        tfascCaseNumber = tfascCaseNumber,
+        tfascGroup = tfascGroup,
         source = caseSource.json + "-" + input.format,
         caseSource = caseSource,
         court = extractCourt(fullText, tfasc)
@@ -911,6 +917,33 @@ fun extractTfascCaseNumber(fullText: String): String {
     return Regex("""發文字號[:：](?<no>\d{2,3}\S{1,10}?字第?\d+號)""").find(compact)?.groups?.get("no")?.value ?: ""
 }
 
+/**
+ * 金拍屋的組別 (投標書的「組別」欄)。同一份公告寫三次，而且一致：
+ * 發文字號「115北金職**二**字第71號」(「金職」和「字」中間)、PDF 每頁頁尾「第 一 頁　二 組」、txt 結尾「組別：二」。
+ * 組別不一定是數字 (一、二、九，也有申、巳)，存原字。以發文字號為準，取不到才用頁尾或「組別：」。
+ * 組別不是股別：股別 (`section`) 是法院案號裡的承辦股 (「司執勇字」→ 勇)，組別是金拍屋自己的承辦組。
+ */
+fun extractTfascGroup(tfascCaseNumber: String, fullText: String): String =
+    TFASC_GROUP_IN_CASE.find(tfascCaseNumber)?.groups?.get("g")?.value ?: tfascGroupMarks(fullText).firstOrNull() ?: ""
+
+/** 發文字號裡的組別：「115北金職九字第133號」→ 九；清算案「115基清算仁字第1號」→ 仁。 */
+val TFASC_GROUP_IN_CASE = Regex("""(?:金職|清算)(?<g>[^\s\d字第]{1,2})字第""")
+
+/** 頁尾「第 一 頁 九 組」、txt 結尾「組別：二」(字之間的空格只是排版)。 */
+val TFASC_GROUP_MARK = Regex("""第[ \t　]*[一二三四五六七八九十\d]{1,4}[ \t　]*頁[ \t　]*(?<g>[^\s\d頁組])[ \t　]*組|組別[ \t　]*[:：][ \t　]*(?<h>[^\s:：])""")
+
+/** 公告內頁尾與「組別：」寫到的組別 (依出現順序，去重)。 */
+fun tfascGroupMarks(fullText: String): List<String> =
+    TFASC_GROUP_MARK.findAll(fullText).mapNotNull { it.groups["g"]?.value ?: it.groups["h"]?.value }.distinct().toList()
+
+/** 組別取不到，或頁尾／「組別：」和發文字號不一致時的警示。 */
+fun tfascGroupWarnings(group: String, fullText: String): List<String> {
+    if (group.isBlank()) return listOf("未解析到金拍屋組別 (No TFASC group found)")
+    val others = tfascGroupMarks(fullText).filter { it != group }
+    return if (others.isEmpty()) emptyList()
+    else listOf("金拍屋組別不一致：發文字號為「$group」，頁尾或組別欄寫「${others.joinToString("、")}」 (TFASC group mismatch)")
+}
+
 /** 使用情形、備註說是未登記建物的句子。 */
 val UNREGISTERED_STATEMENT = Regex("""未登記建物|未辦(?:理)?(?:建築物|建物)所有權第一次登記|未辦(?:理)?保存登記""")
 
@@ -1108,6 +1141,7 @@ fun renderReport(notice: Notice): String {
     if (notice.court.isNotBlank()) line("   🏛️ 法院 Court: " + notice.court)
     if (notice.caseNumber.isNotBlank()) line("   📁 案號 Case Number: " + notice.caseNumber)
     if (notice.tfascCaseNumber.isNotBlank()) line("   🏦 金拍屋案號 TFASC Case Number: " + notice.tfascCaseNumber)
+    if (notice.tfascGroup.isNotBlank()) line("   👥 組別 TFASC Group: " + notice.tfascGroup + " 組")
     if (notice.owner.isNotBlank()) line("   👤 財產所有人 Owner: " + notice.owner)
     if (notice.biddingDateTime.isNotBlank()) line("   ⏰ 投標日時間 Bidding Date & Time: " + notice.biddingDateTime)
     if (notice.openingPlace.isNotBlank()) line("   📍 開標地點 Opening Place: " + notice.openingPlace)

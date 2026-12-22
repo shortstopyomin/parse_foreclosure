@@ -54,6 +54,40 @@ class RulesTest {
         assertEquals(CaseSource.COURT, caseSourceOf("臺灣臺北地方法院公告（稿）\n主旨：公告拍賣本院案件。\n說明：本件前經本院囑託台灣金融資產服務股份有限公司拍賣未拍定。"))
     }
 
+    // ---- 金拍屋組別：發文字號、頁尾、txt「組別：」三處一致 (2026-12-22) ----
+
+    @Test
+    fun `組別 - taken from the 發文字號, kept as the character`() {
+        assertEquals("二", extractTfascGroup("115北金職二字第71號", ""))
+        assertEquals("九", extractTfascGroup("115北金職九字第133號", ""))
+        assertEquals("申", extractTfascGroup("115橋金職申字第344號", ""))
+        assertEquals("巳", extractTfascGroup("115南金職巳字第542號", ""))
+        // 金拍屋網站 2026-12-22 抽查的案件：組別也有日、雨、方、平
+        assertEquals("日", extractTfascGroup("115中金職日字第171號", ""))
+        assertEquals("雨", extractTfascGroup("115中金職雨字第000176號", ""))
+        assertEquals("九", extractTfascGroup("115士金職九字第5號", ""))
+        // 2026-12-22 抽查新北、桃園、台中 30 份公告：還有四、七、同、土、正；清算案「115基清算仁字第1號」頁尾「仁 組」
+        assertEquals("七", extractTfascGroup("115桃金職七字第55號", ""))
+        assertEquals("同", extractTfascGroup("114中金職同字第122號", ""))
+        assertEquals("仁", extractTfascGroup("115基清算仁字第1號", ""))
+        assertEquals("酉", extractTfascGroup("115雄金職酉字第359號", ""))
+        assertEquals("戌", extractTfascGroup("115南金職戌字第451號", ""))
+        assertEquals("亥", extractTfascGroup("115南金職亥字第459號", "第 一 頁 亥 組"))
+        assertEquals("未", extractTfascGroup("", "第 一 頁                未 組"))
+        // 發文字號取不到時，用頁尾 (字之間的空格只是排版) 或 txt 結尾的「組別：」
+        assertEquals("九", extractTfascGroup("", "第 一 頁 九 組"))
+        assertEquals("二", extractTfascGroup("", "組別：二"))
+    }
+
+    @Test
+    fun `組別 - footer and 組別 line must agree with the 發文字號`() {
+        assertEquals(emptyList<String>(), tfascGroupWarnings("二", "發文字號：115士金職二字第7號\n第 一 頁　　二 組\n組別：二"))
+        assertTrue(tfascGroupWarnings("二", "第 一 頁 九 組").single().contains("不一致"))
+        assertTrue(tfascGroupWarnings("", "").single().contains("組別"))
+        // 「第 一 頁」本身不是組別
+        assertEquals(listOf("申"), tfascGroupMarks("第 一 頁 申 組\n第 二 頁 申 組"))
+    }
+
     @Test
     fun `全部(1分之1) is a complete whole scope`() {
         assertTrue(isCompleteRightScope("全部(1分之1)"))
