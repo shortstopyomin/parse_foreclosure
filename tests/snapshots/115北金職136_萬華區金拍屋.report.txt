@@ -50,6 +50,7 @@
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     臺北市萬華區青年
   │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
+  │   🚪 所在樓層 Located Floor:     2 樓 (2nd Floor)
   │   📐 建物面積 Building Area:     2.24 坪 (7.42 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    2.24 坪 (7.42 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)

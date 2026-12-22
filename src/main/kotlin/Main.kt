@@ -344,6 +344,15 @@ fun mainBuilding(buildingResults: List<BuildingInfo>): BuildingInfo? =
     buildingResults.firstOrNull { !it.commonArea && !it.unregistered } ?: buildingResults.firstOrNull { !it.commonArea }
 
 /**
+ * 未登記建物 (增建、頂樓加蓋) 自己沒有建築式樣 (總樓層) 時，沿用主要建物的總樓層：增建屬於同一棟
+ * (2026-12-19，114 新莊 1049 建號：建築式樣空白，是 507 建號 2 層樓透天的增建 → 總樓層 2、所在樓層 1)。
+ */
+fun inheritMainTotalFloors(buildings: List<BuildingInfo>): List<BuildingInfo> {
+    val main = mainBuilding(buildings)?.takeIf { !it.unregistered && it.totalFloors != null } ?: return buildings
+    return buildings.map { if (it.unregistered && !it.commonArea && it.totalFloors == null) it.copy(totalFloors = main.totalFloors) else it }
+}
+
+/**
  * 建物在標別裡的角色 (JSON `role`)：`main` 主要建物 (第一筆有登記的建物)、`registered` 其他有登記的建物、
  * `unregistered` 未登記建物 (增建、頂樓加蓋)、`common-area` 公設。
  */
@@ -945,10 +954,11 @@ fun parseBatch(
     val unregisteredInText = unregisteredBuildingNumbers(usageAndRemarks)
     val unregisteredItems = unregisteredItemNumbers(usageAndRemarks)
     // 表格的建號可能帶「暫編」(「暫編449」)，內文寫「暫編449建號建物，係未辦理…」只取得到 449，比對時去掉前綴
-    val buildingResults = parseBuildings(section.text, buildingCells)
+    val buildingResults = parseBuildings(section.text, buildingCells, wholeBuildingNumbers(usageAndRemarks))
         .map {
             if (it.buildingNumber.removePrefix("暫編") in unregisteredInText || it.id in unregisteredItems) it.copy(unregistered = true) else it
         }
+        .let(::inheritMainTotalFloors)
     linkBuildingsToLand(landResults, buildingResults)
     val (caseNumber, owner) = extractCaseNumberAndOwner(section.text)
     // 備註是內文，換行可能斷在數字中間 (「新台幣：38,59」接「0,000元」)，接起各行再找
@@ -2149,7 +2159,8 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
         }
 
         if (locatedFloor.isBlank()) {
-            val floorAreaMatches = Regex("""(?<fNum>(?:\d+|[一二三四五六七八九十]+))\s*(?:樓\s*層|層)\s*:""").findAll(blockText).toList()
+            // 「第一層未登記部分: 75.06」「第二層未登記部分: 75.06」也算樓層 (113 中正區 1492 建號：1~2)
+            val floorAreaMatches = Regex("""(?<fNum>(?:\d+|[一二三四五六七八九十]+))\s*(?:樓\s*層|層)\s*$UNREGISTERED_FLOOR_SUFFIX\s*:""").findAll(blockText).toList()
             // 「一層：147.67」「夾層一層：37.87」是同一層：去掉重複的樓層號碼 (金拍屋 344，748 建號是 1 樓不是 1~1)
             val distinctFloors = floorAreaMatches.mapNotNull { chineseNumberToInt(it.groups["fNum"]?.value ?: "") }.distinct()
             if (distinctFloors.size > 1) {
@@ -2216,6 +2227,26 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
 fun determineBuildingType(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): String =
     determineBuildingTypeWithRule(totalFloors, locatedFloor, blockText, primaryType).first
 
+/** 樓層面積欄「第一層未登記部分:」的「未登記部分」：有它也算那一層 (2026-12-19)。 */
+const val UNREGISTERED_FLOOR_SUFFIX = """(?:未登記部分?)?"""
+
+/**
+ * 使用情形或備註說是「整幢」「整棟」的建號 (「1491建號建物…列為整幢違建」「1492建號建物…在場人稱整棟房屋為木造」)：
+ * 以句 (。) 為單位，句中指名的建號都算；句中沒有建號時回傳 "*" (標別內只有一筆建物時就是它)。「非整棟」不算。
+ */
+fun wholeBuildingNumbers(text: String): Set<String> =
+    text.replace(Regex("""\s"""), "").split("。")
+        .filter { Regex("""(?<![非未])整[幢棟]""").containsMatchIn(it) }
+        .flatMap { sentence -> Regex("""(\d+)建號""").findAll(sentence).map { it.groupValues[1] }.toList().ifEmpty { listOf("*") } }
+        .toSet()
+
+/**
+ * 「整幢」「整棟」的建物：透天；但總樓層超過 5 層且有電梯時是大樓 (2026-12-19，113 中正區 1491、1492 建號)。
+ */
+fun wholeBuildingType(totalFloors: Int?, text: String): Pair<String, String> =
+    if (totalFloors != null && totalFloors > 5 && text.contains("電梯")) Pair("elevator", "whole-building:floors>5+電梯")
+    else Pair("house", "whole-building:整幢")
+
 /** 建物面積欄的一個項目：「一層: 48.90」「電梯樓梯間: 6.14」「合計: 136.82」(名稱、冒號、面積)。 */
 val AREA_ITEM = Regex("""[^\s:：]+\s*[:：]\s*\d+(?:\.\d+)?""")
 
@@ -2240,7 +2271,7 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
     }
 
     // 計算面積欄位中出現的樓層數 (例如 一層: ..., 二層: ..., 三層: ...)
-    val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*[:：]""").findAll(blockText).toList()
+    val areaFloorMatches = Regex("""(?:\d+|[一二三四五六七八九十]+)\s*(?:樓\s*層|層)\s*$UNREGISTERED_FLOOR_SUFFIX\s*[:：]""").findAll(blockText).toList()
     val distinctAreaFloors = areaFloorMatches.size
 
     // 規則 1: 關鍵字明確標註。面積欄的項目 (「電梯樓梯間: 6.14」「騎樓: 15.12」) 是空間的用途，不是建物型態，
@@ -2738,7 +2769,11 @@ fun extractBaseLocation(rowRest: String, followingLines: List<String>): String {
  */
 val TEMP_BUILDING_ROW = Regex("""^(?:(?<itemNo>\d+)\s+)?暫\s*編\s*(?:(?<num>\d{1,5})(?:\s|$))?\s*(?<rest>.*)$""")
 
-fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells> = CellPool(emptyList())): List<BuildingInfo> {
+fun parseBuildings(
+    attachmentText: String,
+    buildingCells: CellPool<BuildingCells> = CellPool(emptyList()),
+    wholeBuildings: Set<String> = emptySet() // 使用情形/備註說「整幢」「整棟」的建號，見 [wholeBuildingNumbers]
+): List<BuildingInfo> {
     val results = mutableListOf<BuildingInfo>()
     val lines = attachmentText.lines()
 
@@ -2793,6 +2828,8 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
     }
 
     var firstMainType: String? = null
+    // 「整幢」建物超過 5 層時，看建物列與使用情形、備註有沒有電梯
+    val wholeBuildingText = if (wholeBuildings.isEmpty()) "" else extractUsage(attachmentText) + "\n" + extractRemarks(attachmentText)
     for (k in bldgIndices.indices) {
         val start = bldgIndices[k].first
         val nextStart = if (k + 1 < bldgIndices.size) bldgIndices[k + 1].first else endIdx
@@ -2817,7 +2854,10 @@ fun parseBuildings(attachmentText: String, buildingCells: CellPool<BuildingCells
         val price = cells?.price?.takeIf { isCompletePrice(it) } ?: extractMinimalPrice(blockText)
         // 房屋層數在建築式樣欄 (「住家用，鋼筋混凝土造三層」)，所在樓層在樓層面積欄 (「7層:」) 或門牌 (「43號7樓」)
         val (floors, located) = extractFloorInfo(cells?.let { listOf(it.structure, it.floorArea, it.location).joinToString("\n") } ?: rowText)
-        val (bType, bTypeRule) = determineBuildingTypeWithRule(floors, located, blockText, firstMainType)
+        val isWhole = bldgNo.removePrefix("暫編") in wholeBuildings || ("*" in wholeBuildings && bldgIndices.size == 1)
+        val (bType, bTypeRule) = if (isWhole && !COMMON_AREA_ROW.containsMatchIn(blockText.lines().takeWhile { !it.trim().startsWith("備考") }.joinToString("\n"))) {
+            wholeBuildingType(floors, blockText + "\n" + wholeBuildingText)
+        } else determineBuildingTypeWithRule(floors, located, blockText, firstMainType)
         // 共同使用部分的合計是整棟公設面積，不算建物面積
         val isCommonAreaRow = COMMON_AREA_ROW.containsMatchIn(rowText)
         // 未登記建物：建物列寫「第一層未登記部分」「…號未登記」，或備考寫「未登記建物查封」「未辦保存登記建物」

@@ -89,7 +89,7 @@
           "sortOrder": 1,
           "shareSale": false,
           "role": "unregistered",
-          "totalFloors": null,
+          "totalFloors": 4,
           "locatedFloor": "1",
           "buildingType": "house",
           "buildingTypeRule": "inherited",

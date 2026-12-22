@@ -49,7 +49,7 @@
           "minimalPrice": 70000,
           "shareSale": false,
           "totalFloors": 5,
-          "locatedFloor": null,
+          "locatedFloor": "2",
           "buildingType": "walk-up",
           "commonArea": false,
           "areaSqm": null,

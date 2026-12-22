@@ -82,7 +82,7 @@
           "shareSale": false,
           "role": "unregistered",
           "totalFloors": 5,
-          "locatedFloor": null,
+          "locatedFloor": "2",
           "buildingType": "walk-up",
           "buildingTypeRule": "floors<=5:single-floor",
           "commonArea": false,

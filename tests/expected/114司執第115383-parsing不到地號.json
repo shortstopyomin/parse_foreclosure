@@ -47,7 +47,7 @@
           "minimalPrice": 20000,
           "shareSale": false,
           "totalFloors": 7,
-          "locatedFloor": null,
+          "locatedFloor": "1",
           "buildingType": "elevator",
           "commonArea": false,
           "areaSqm": null,

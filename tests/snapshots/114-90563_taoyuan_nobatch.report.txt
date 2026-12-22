@@ -61,6 +61,7 @@
   │   🏢 建號 Building Number:       515 建號 (Building No. 515)
   │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     桃園市中壢區三民段609-8、609-12地號
+  │   🏢 房屋層數 Total Floors:      4 層 (4 Stories)
   │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
   │   📐 一層面積 First Floor Area:  2.47 坪 (8.15 平方公尺)
   │   📐 建物面積 Building Area:     2.47 坪 (8.15 平方公尺)

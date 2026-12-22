@@ -52,7 +52,7 @@
           "scope": "全部",
           "minimalPrice": 520000,
           "shareSale": false,
-          "totalFloors": null,
+          "totalFloors": 4,
           "locatedFloor": "1",
           "buildingType": "house",
           "commonArea": false,

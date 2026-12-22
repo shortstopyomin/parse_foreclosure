@@ -67,6 +67,7 @@
   │   🏢 建號 Building Number:       暫編449 建號 (Building No. 暫編449)
   │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     宜蘭縣冬山鄉八仙段876、885、886地號
+  │   🏢 房屋層數 Total Floors:      3 層 (3 Stories)
   │   📐 一層面積 First Floor Area:  無 None
   │   📐 建物面積 Building Area:     0.99 坪 (3.26 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    0.00 坪 (0.00 平方公尺)

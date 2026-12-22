@@ -49,6 +49,7 @@
   │   🏠 建物型態 Building Type:     大樓 (Elevator Building / elevator)
   │   📍 基地坐落 Base Location:     臺北市信義區吳興段6地號
   │   🏢 房屋層數 Total Floors:      7 層 (7 Stories)
+  │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
   │   📐 建物面積 Building Area:     0.80 坪 (2.66 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    0.80 坪 (2.66 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)

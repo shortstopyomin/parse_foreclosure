@@ -58,7 +58,7 @@
           "scope": "全部",
           "minimalPrice": 426000,
           "shareSale": false,
-          "totalFloors": null,
+          "totalFloors": 3,
           "locatedFloor": null,
           "buildingType": "house",
           "commonArea": false,
