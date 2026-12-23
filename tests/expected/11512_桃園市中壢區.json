@@ -1,0 +1,128 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "113年司執字123017號",
+  "court": "臺灣桃園地方法院",
+  "tfascCaseNumber": "114桃金職四字第146號",
+  "tfascGroup": "四",
+  "source": "tfasc-txt",
+  "biddingDateTime": "115/12/23 10:30",
+  "section": "五",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "deposit": 3187000,
+      "minimalPriceTotal": 15932000,
+      "buildingAreaSqm": 25.08,
+      "unregisteredAreaSqm": 190.48,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "86",
+          "scope": "300000分之25321",
+          "minimalPrice": 6516000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "87",
+          "scope": "全部",
+          "minimalPrice": 1280000,
+          "shareSale": false
+        },
+        {
+          "diNumber": "87-10",
+          "scope": "10分之1",
+          "minimalPrice": 564000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "1682",
+          "scope": "全部",
+          "minimalPrice": 416000,
+          "shareSale": false,
+          "totalFloors": 1,
+          "locatedFloor": "1",
+          "role": "main",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 25.08,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        },
+        {
+          "buNumber": "1763",
+          "scope": "全部",
+          "minimalPrice": 7156000,
+          "shareSale": false,
+          "totalFloors": 4,
+          "locatedFloor": "1~4",
+          "role": "unregistered",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 190.48,
+          "unregistered": true
+        }
+      ]
+    },
+    {
+      "batchNumber": "乙",
+      "deposit": 75000,
+      "minimalPriceTotal": 372000,
+      "buildingAreaSqm": null,
+      "unregisteredAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "978",
+          "scope": "54分之33",
+          "minimalPrice": 372000,
+          "shareSale": true
+        }
+      ],
+      "buildingUnits": []
+    },
+    {
+      "batchNumber": "丙",
+      "deposit": 2326000,
+      "minimalPriceTotal": 11630000,
+      "buildingAreaSqm": null,
+      "unregisteredAreaSqm": null,
+      "handover": "不點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": true,
+      "landParcels": [
+        {
+          "diNumber": "48-5",
+          "scope": "1206分之177",
+          "minimalPrice": 1754000,
+          "shareSale": true
+        },
+        {
+          "diNumber": "48-9",
+          "scope": "全部",
+          "minimalPrice": 9876000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": []
+    }
+  ]
+}

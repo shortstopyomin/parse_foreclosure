@@ -68,7 +68,7 @@
           "shareSale": false,
           "totalFloors": 1,
           "locatedFloor": "1",
-          "buildingType": "walk-up",
+          "buildingType": "house",
           "commonArea": false,
           "areaSqm": null,
           "unregisteredAreaSqm": 26.16,

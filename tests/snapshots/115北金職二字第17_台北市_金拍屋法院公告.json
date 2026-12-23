@@ -73,7 +73,8 @@
           "areaPing": 32.07,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "7368",
@@ -97,7 +98,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 28.1,
           "unregisteredAreaPing": 8.5,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {

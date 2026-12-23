@@ -1,0 +1,93 @@
+{
+  "caseSource": "tfasc",
+  "caseNumber": "112年司執字177608號",
+  "court": "臺灣臺北地方法院",
+  "tfascCaseNumber": "115北金職七字第87號",
+  "tfascGroup": "七",
+  "source": "tfasc-pdf",
+  "biddingDateTime": "115/12/30 10:30",
+  "section": "丁",
+  "batches": [
+    {
+      "batchNumber": "甲",
+      "deposit": 33711000,
+      "minimalPriceTotal": 168543000,
+      "buildingAreaSqm": 1069.63,
+      "unregisteredAreaSqm": 275.1,
+      "handover": "點交",
+      "parkingHandover": "",
+      "commonAreaHandover": "",
+      "unnaturalDeath": false,
+      "partitionSale": false,
+      "partitionSaleType": null,
+      "shareSale": false,
+      "landParcels": [
+        {
+          "diNumber": "0109-0000",
+          "scope": "全部",
+          "minimalPrice": 116706000,
+          "shareSale": false
+        }
+      ],
+      "buildingUnits": [
+        {
+          "buNumber": "02015-000",
+          "scope": "全部",
+          "minimalPrice": 7901000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "1",
+          "role": "main",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 50.43,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        },
+        {
+          "buNumber": "02016-000",
+          "scope": "全部",
+          "minimalPrice": 36224000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "1~5",
+          "role": "registered",
+          "buildingType": "house",
+          "commonArea": false,
+          "areaSqm": 8.57,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        },
+        {
+          "buNumber": "02017-000",
+          "scope": "全部",
+          "minimalPrice": 5412000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "1",
+          "role": "registered",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": 39.79,
+          "unregisteredAreaSqm": null,
+          "unregistered": false
+        },
+        {
+          "buNumber": "02431-000",
+          "scope": "全部",
+          "minimalPrice": 2300000,
+          "shareSale": false,
+          "totalFloors": 5,
+          "locatedFloor": "5",
+          "role": "unregistered",
+          "buildingType": "walk-up",
+          "commonArea": false,
+          "areaSqm": null,
+          "unregisteredAreaSqm": 275.1,
+          "unregistered": true,
+          "rooftopAddition": true
+        }
+      ]
+    }
+  ]
+}

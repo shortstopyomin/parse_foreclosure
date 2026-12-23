@@ -73,7 +73,8 @@
           "areaPing": 14.01,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "00174-001",
@@ -97,7 +98,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 44.49,
           "unregisteredAreaPing": 13.46,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {
@@ -176,7 +178,8 @@
           "areaPing": 17.95,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         }
       ],
       "property": {
@@ -269,7 +272,8 @@
           "areaPing": 18.25,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "00761-000",
@@ -293,7 +297,8 @@
           "areaPing": 0.04,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         }
       ],
       "property": {

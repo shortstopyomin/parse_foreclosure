@@ -80,7 +80,8 @@
           "areaPing": 50.84,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "264",
@@ -104,7 +105,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 327.2,
           "unregisteredAreaPing": 98.98,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         },
         {
           "buNumber": "265",
@@ -115,8 +117,8 @@
           "role": "unregistered",
           "totalFloors": 1,
           "locatedFloor": "1",
-          "buildingType": "walk-up",
-          "buildingTypeRule": "floors<=5:single-floor",
+          "buildingType": "house",
+          "buildingTypeRule": "floors=1",
           "commonArea": false,
           "floorAreaSqm": 26.16,
           "floorAreaPing": 7.91,
@@ -128,7 +130,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 26.16,
           "unregisteredAreaPing": 7.91,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {

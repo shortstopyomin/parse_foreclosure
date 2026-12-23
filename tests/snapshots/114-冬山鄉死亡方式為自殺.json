@@ -85,7 +85,8 @@
           "areaPing": 18.66,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "暫編449",
@@ -109,7 +110,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 0.0,
           "unregisteredAreaPing": 0.0,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {

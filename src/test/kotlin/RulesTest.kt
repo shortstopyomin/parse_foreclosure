@@ -1,5 +1,6 @@
 import java.math.BigDecimal
 import org.junit.jupiter.api.Assertions.assertTrue
+import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNotEquals
 import org.junit.jupiter.api.Test
@@ -315,6 +316,54 @@ class RulesTest {
         assertEquals(Pair(2, "1~2"), extractFloorInfo("第一層未登記部分: 75.06\n第二層未登記部分: 75.06\n合計: 150.12"))
         assertEquals("1", extractFloorInfo("第一層未登記部分: 103.05\n合計: 103.05").second)
         assertEquals("1", extractFloorInfo("7 層 樓 第1樓層未登記部分: 15.90\n合計: 15.90").second)
+    }
+
+    // ---- 2026-12-23：11512_桃園市中壢區.txt、115北金職87_(甲4).pdf ----
+
+    @Test
+    fun `型態 - a one-storey building is a house`() {
+        // 中壢 1682 建號「住家用、1層樓房鋼筋混凝土造」「一層：25.08」；淡水 265 建號 1 層鐵皮增建
+        assertEquals("house" to "floors=1", determineBuildingTypeWithRule(1, "1", "住家用、1層樓房鋼筋混凝土造 一層：25.08 合計：25.08"))
+        assertEquals("walk-up", determineBuildingTypeWithRule(5, "3", "5層樓鋼筋混凝土造 三層：80.00").first)
+    }
+
+    @Test
+    fun `樓層 - a blank 建築式樣 takes its floor count from the area column`() {
+        // 中壢 1763 建號：建築式樣「空白、1層」，面積欄卻有一到四層 → 總樓層 4
+        val text = "空白、1層\n第一層使用鄰地86地號土 地部分 　　　171.33 二層： 38.27 四層： 38.27 一層： 13.42 三層： 38.27 合計：537.9"
+        assertEquals(Pair(4, "1~4"), extractFloorInfo(text))
+        // 建築式樣有寫結構時照建築式樣：清水 2500「2 層 加強磚造」，面積欄有三層，仍是 2 層
+        assertEquals(2, extractFloorInfo("2 層 加強磚造、鐵架造、烤漆板頂\n一層: 25.36 二層: 25.36 三層: 53.52 合計: 104.24").first)
+    }
+
+    @Test
+    fun `面積 - 第N層使用鄰地 counts as floor N`() {
+        // 中壢 1763 建號：一層 13.42 + 第一層使用鄰地86地號 171.33 + 第一層使用鄰地31-6地號 5.73 = 190.48
+        val cell = "第一層使用鄰地86地號土 地部分 　　　171.33 二層： 38.27 四層： 38.27 第二層使用鄰地86地號土 地部分 　　　 83.04 " +
+            "一層： 13.42 三層： 38.27 第一層使用鄰地31-6地號 土地部分 　　　  5.73 第四層使用鄰地86地號土 地部分 　　　 66.53 合計：537.9"
+        assertEquals(0, BigDecimal("190.48").compareTo(extractFirstFloorArea(cell, FIRST_FLOOR_UNREGISTERED_LABEL)))
+        assertEquals("1~4", extractFloorInfo("第一層使用鄰地86地號土地部分 171.33 第四層使用鄰地86地號土地部分 66.53").second)
+    }
+
+    @Test
+    fun `頂樓增建 - floor is the number below, rooftopAddition marks it`() {
+        // special_case 4598「第五層頂未登記: 81.55」→ 5 (舊版「5樓頂未登記」)；新店 4126「頂層: 74.77」、門牌「5樓暨頂層增建部分」
+        assertEquals("5", extractFloorInfo("第五層頂未登記: 81.55\n合計: 81.55\n新北市永和區雙和街10弄2號五樓頂未登記").second)
+        assertTrue(isRooftopAddition("第五層頂未登記: 81.55 合計: 81.55"))
+        assertTrue(isRooftopAddition("頂層: 74.77\n新北市新店區○○路18號5樓暨頂層增建部分"))
+        assertTrue(isRooftopAddition("第五層頂樓未登記部分：275.10\n政大三街117號五樓頂樓未登記部分"))
+        assertTrue(isRooftopAddition("5層頂: 92.82"))
+        // 114 新莊 1049：一樓增建加上二樓頂上加蓋兩層 (「第二層頂一層未登記部分: 123.33」)，也算頂樓增建
+        assertTrue(isRooftopAddition("第一層未登記部分: 28.4 第二層頂一層未登記部 分: 123.33 第二層頂二層未登記部 分: 63.75"))
+        // 不是頂樓增建：屋頂突出物、一般樓層
+        assertFalse(isRooftopAddition("一層: 50.00 屋頂突出物: 5.61"))
+        assertFalse(isRooftopAddition("五層: 80.00 合計: 80.00\n○○路3號5樓"))
+    }
+
+    @Test
+    fun `樓層 - a rooftop door number in Chinese numerals is the floor below`() {
+        // 87 號 2431 建號：「第五層頂樓未登記部分：275.10」，門牌「117號五樓頂樓未登記部分」→ 5
+        assertEquals("5", extractFloorInfo("第五層頂樓未登記部分：275.10 合計：275.10\n臺北市文山區政大三街117號五樓頂樓未登記部分").second)
     }
 
     @Test

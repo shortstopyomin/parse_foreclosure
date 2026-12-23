@@ -114,7 +114,7 @@ class RegressionTest {
         val LAND_FIELDS = listOf("diNumber", "scope", "minimalPrice", "shareSale")
         val BUILDING_FIELDS = listOf(
             "buNumber", "scope", "minimalPrice", "shareSale", "totalFloors", "locatedFloor",
-            "role", "buildingType", "commonArea", "areaSqm", "unregisteredAreaSqm", "unregistered",
+            "role", "buildingType", "commonArea", "areaSqm", "unregisteredAreaSqm", "unregistered", "rooftopAddition",
         )
 
         // ---- JSON contract (api-core) ----
@@ -136,7 +136,7 @@ class RegressionTest {
         val BUILDING_KEYS = setOf(
             "buNumber", "scope", "minimalPrice", "sortOrder", "shareSale", "role", "totalFloors", "locatedFloor",
             "buildingType", "buildingTypeRule", "commonArea", "floorAreaSqm", "floorAreaPing", "balconySqm", "balconyPing",
-            "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregisteredAreaSqm", "unregisteredAreaPing", "unregistered",
+            "wholeAreaSqm", "wholeAreaPing", "areaSqm", "areaPing", "unregisteredAreaSqm", "unregisteredAreaPing", "unregistered", "rooftopAddition",
         )
         val SOURCES = setOf("court-pdf", "tfasc-pdf", "tfasc-txt")
         /** 案件來源：網頁前端把金拍屋 (tfasc) 和地方法院 (court) 的案件分開顯示。 */
