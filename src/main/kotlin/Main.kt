@@ -2196,7 +2196,14 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
             // 「第一層未登記部分: 75.06」「第二層未登記部分: 75.06」也算樓層 (113 中正區 1492 建號：1~2)
             val floorAreaMatches = Regex("""(?<fNum>(?:\d+|[一二三四五六七八九十]+))\s*(?:樓\s*層|層)\s*$UNREGISTERED_FLOOR_SUFFIX\s*:""").findAll(blockText).toList()
             // 「一層：147.67」「夾層一層：37.87」是同一層：去掉重複的樓層號碼 (金拍屋 344，748 建號是 1 樓不是 1~1)
-            val distinctFloors = floorAreaMatches.mapNotNull { chineseNumberToInt(it.groups["fNum"]?.value ?: "") }.distinct()
+            // 「第一層使用鄰地86地號土地部分 171.33」也算第 1 層 (中壢 1763 建號)
+            val neighborFloors = NEIGHBOR_LAND_FLOOR.findAll(blockText.replace(Regex("""[\s　]+"""), "")).mapNotNull { chineseNumberToInt(it.groups["n"]!!.value) }.toList()
+            val distinctFloors = (floorAreaMatches.mapNotNull { chineseNumberToInt(it.groups["fNum"]?.value ?: "") } + neighborFloors).distinct()
+            // 建築式樣寫「空白、1層」(沒填) 而面積欄列出更多樓層時，以面積欄為準 (中壢 1763：一到四層 → 4)。
+            // 建築式樣有寫結構時照建築式樣 (清水 2500「2 層 加強磚造」，面積欄有三層，仍是 2；2026-12-23 使用者確認)
+            if (BLANK_STRUCTURE_FLOORS.containsMatchIn(blockText)) {
+                distinctFloors.maxOrNull()?.let { top -> if (totalFloors != null && top > totalFloors!!) totalFloors = top }
+            }
             if (distinctFloors.size > 1) {
                 val nums = distinctFloors.sorted()
                 if (nums.isNotEmpty()) {
@@ -2223,11 +2230,11 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
             locatedFloor = basementFloor(num, digitPart)
         }
         if (locatedFloor.isBlank()) {
-            val doorTopMatch = Regex("""號\s*(?<top>(?:\d+|[一二三四五六七八九十]+)\s*[層樓]\s*頂(?:\s*未登記)?)""").find(blockText)
+            // 門牌「117號五樓頂樓未登記部分」→ 5 (頂樓增建記成它所在的那一層，2026-12-23 使用者確認，87 號 2431 建號)
+            val doorTopMatch = Regex("""號\s*(?<top>\d+|[一二三四五六七八九十]+)\s*[層樓]\s*頂""").find(blockText)
             if (doorTopMatch != null) {
-                val raw = doorTopMatch.groups["top"]?.value?.replace(Regex("""\s+"""), "") ?: ""
-                val num = chineseNumberToInt(raw)
-                locatedFloor = (num ?: raw).toString() + "樓頂未登記"
+                val raw = doorTopMatch.groups["top"]!!.value
+                locatedFloor = chineseNumberToInt(raw)?.toString() ?: raw
             }
         }
         if (locatedFloor.isBlank()) {
@@ -2324,6 +2331,8 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
 
     // 規則 3: 總樓層 <= 5
     if (totalFloors != null && totalFloors <= 5) {
+        // 只有 1 層的建物 (平房、1 層鐵皮屋) 是透天，不是公寓 (2026-12-23 使用者確認：中壢 1682、淡水 265)
+        if (totalFloors == 1) return Pair("house", "floors=1")
         // 若樓層面積列出多個樓層 (例如 1~4層)，或所在樓層為範圍 (1~4 樓) -> 透天 (house)
         if (distinctAreaFloors > 1 || locatedFloor.contains("~")) {
             return Pair("house", "floors<=5:multi-floor")
@@ -2531,11 +2540,22 @@ fun extractBuildingArea(rowText: String): Pair<BigDecimal?, BigDecimal> {
  * 只認名稱剛好是一層/第一層/1層/第1層的項目：「第一層未登記部分」「夾層一層」「騎樓」「陽台」都不算 (2026-12-18)。
  * 有好幾行時加總；沒有時為 null。
  */
-fun extractFirstFloorArea(text: String, label: Regex = FIRST_FLOOR_LABEL): BigDecimal? =
-    Regex("""(?<label>[^\s:：]+)\s*[:：]\s*(?<v>\d+(?:\.\d+)?)""").findAll(text)
+fun extractFirstFloorArea(text: String, label: Regex = FIRST_FLOOR_LABEL): BigDecimal? {
+    val labelled = Regex("""(?<label>[^\s:：]+)\s*[:：]\s*(?<v>\d+(?:\.\d+)?)""").findAll(text)
         .filter { label.matches(it.groups["label"]!!.value) }
         .map { it.groups["v"]!!.value.toBigDecimal() }
-        .toList().takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO, BigDecimal::add)
+    // 「第一層使用鄰地86地號土地部分 171.33」也是第一層 (名稱和面積常折行、沒有冒號；中壢 1763 建號，2026-12-23)
+    val neighbor = NEIGHBOR_LAND_FLOOR.findAll(text.replace(Regex("""[\s　]+"""), ""))  // 全形空白「　」不在 \s 裡
+        .filter { chineseNumberToInt(it.groups["n"]!!.value) == 1 }
+        .map { it.groups["v"]!!.value.toBigDecimal() }
+    return (labelled + neighbor).toList().takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO, BigDecimal::add)
+}
+
+/** 建築式樣沒填：「空白、1層」。 */
+val BLANK_STRUCTURE_FLOORS = Regex("""空白[\s　]*[、，,]?[\s　]*(?:\d+|[一二三四五六七八九十]+)[\s　]*層""")
+
+/** 面積欄「第一層使用鄰地86地號土地部分 171.33」(比對前先去掉空白)：第 n 層、面積 v。 */
+val NEIGHBOR_LAND_FLOOR = Regex("""第(?<n>\d+|[一二三四五六七八九十]+)層使用鄰地[\d\-、]+地號土地部分[:：]?(?<v>\d+(?:\.\d+)?)""")
 
 /** 「一層」「第一層」「1層」「第1層」(樓層面積欄的第一層)。 */
 val FIRST_FLOOR_LABEL = Regex("""第?[一1]\s*[層樓]""")

@@ -69,10 +69,11 @@
   │   💰 最低拍賣價格 Building Minimal Price: 2,090,000元
   │ 【建物標的 Building Target 3】
   │   🏢 建號 Building Number:       265 建號 (Building No. 265)
-  │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
+  │   🏠 建物型態 Building Type:     透天 (House / house)
   │   📍 基地坐落 Base Location:     新北市淡水區賢孝段1291地號
   │   🏢 房屋層數 Total Floors:      1 層 (1 Stories)
   │   🚪 所在樓層 Located Floor:     1 樓 (1st Floor)
+  │   📐 一層面積 First Floor Area:  無 None
   │   📐 建物面積 Building Area:     7.91 坪 (26.16 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    7.91 坪 (26.16 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
