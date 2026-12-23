@@ -65,7 +65,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 103.05,
           "unregisteredAreaPing": 31.17,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {
@@ -138,7 +139,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 75.06,
           "unregisteredAreaPing": 22.71,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": false
         }
       ],
       "property": {

@@ -47,12 +47,13 @@
           "minimalPrice": 2467000,
           "shareSale": false,
           "totalFloors": 5,
-          "locatedFloor": "5樓頂未登記",
+          "locatedFloor": "5",
           "buildingType": "walk-up",
           "commonArea": false,
           "areaSqm": null,
           "unregisteredAreaSqm": 81.55,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": true
         }
       ]
     }

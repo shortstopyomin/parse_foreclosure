@@ -56,6 +56,7 @@
   │      樓層面積合計 (整筆) Floor Area:    65.18 坪 (215.48 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 2.13 坪 (7.05 平方公尺)
   │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │      🏗️ 頂樓增建 Rooftop addition
   │   ⚖️ 權利範圍 Ownership Scope:    全部
   │   💰 最低拍賣價格 Building Minimal Price: 8,280,000元
   │

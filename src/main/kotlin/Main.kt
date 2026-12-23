@@ -40,6 +40,7 @@ data class BuildingInfo(
     val firstFloorSqm: BigDecimal? = null, // 面積欄標示「一層」「第一層」那一行的面積 (平方公尺，整筆，不乘權利範圍)；沒有那一行時為 null
     val unregisteredFirstFloorSqm: BigDecimal? = null, // 同上，但也認「第一層未登記部分」；只用在未登記建物
     val unregistered: Boolean = false, // 未登記建物 (「第一層未登記部分」「未登記建物查封」)：不算進標別的建物面積
+    val rooftopAddition: Boolean = false, // 頂樓增建 (「第五層頂未登記」「頂層:」「五樓頂樓」)；所在樓層記它下面那一層的數字，見 [isRooftopAddition]
     val shareSale: Boolean = false // 本筆是否只拍賣應有部分 (持分)，見 [shareSaleTargets]
 ) {
     /** 整筆建物的面積 (樓層面積合計 + 陽台/平台)；共同使用部分或沒有樓層面積時為 null。 */
@@ -303,7 +304,7 @@ fun batchJson(batch: Batch): String {
             "\"wholeAreaSqm\":${areaJson(item.wholeAreaSqm)},\"wholeAreaPing\":${areaJson(item.wholeAreaSqm?.let { sqmToPing(it) })}," +
             "\"areaSqm\":${areaJson(item.areaSqm)},\"areaPing\":${areaJson(item.areaSqm?.let { sqmToPing(it) })}," +
             "\"unregisteredAreaSqm\":${areaJson(item.unregisteredAreaSqm)},\"unregisteredAreaPing\":${areaJson(item.unregisteredAreaSqm?.let { sqmToPing(it) })}," +
-            "\"unregistered\":${item.unregistered}}"
+            "\"unregistered\":${item.unregistered},\"rooftopAddition\":${item.rooftopAddition}}"
     }.joinToString(","))
     sb.append("],")
     sb.append("\"property\":${if (main == null) "null" else "{${propertyJson(main)}}"},")
@@ -1248,6 +1249,7 @@ fun renderReport(notice: Notice): String {
                     row("     樓層面積合計 (整筆) Floor Area:    " + formatArea(item.floorAreaSqm!!))
                     row("     陽台/平台 (整筆) Balcony/Platform: " + formatArea(item.balconySqm))
                     if (item.unregistered) row("     ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area")
+                    if (item.rooftopAddition) row("     🏗️ 頂樓增建 Rooftop addition")
                 }
                 if (item.rightScope.isNotBlank()) row("  ⚖️ 權利範圍 Ownership Scope:    " + item.rightScope)
                 if (item.shareSale) row("  🧩 拍賣持分 Share:              " + (batch.shareScope ?: item.rightScope))
@@ -2188,7 +2190,8 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
             if (topMatch != null) {
                 val raw = topMatch.groups["top"]?.value ?: ""
                 val num = chineseNumberToInt(raw)
-                locatedFloor = (num ?: raw).toString() + "樓頂未登記"
+                // 頂樓增建記成它下面那一層的數字；是否頂樓增建另由 rooftopAddition 表示 (2026-12-23 使用者確認)
+                locatedFloor = (num ?: raw).toString()
             }
         }
 
@@ -2263,7 +2266,7 @@ fun extractFloorInfo(text: String): Pair<Int?, String> {
  * 判斷建物型態:
  * 1. house (透天): 總樓層 <= 5 且 樓層面積包含全棟/多樓層 (例如 1~4 樓)，或標示透天/別墅/整棟，或為透天厝之增建
  * 2. elevator (大樓 / 電梯大樓): 總樓層 >= 6 (依法規設有電梯)，或明確標示大樓/華廈/電梯，或屬大樓之共同使用部分
- * 3. walk-up (公寓): 總樓層 <= 5 且 僅持有單一特定樓層 (如 2樓、5樓、5樓頂未登記、之第X層)
+ * 3. walk-up (公寓): 總樓層 <= 5 且 僅持有單一特定樓層 (如 2樓、5樓、頂樓增建的 5、之第X層)
  */
 fun determineBuildingType(totalFloors: Int?, locatedFloor: String, blockText: String, primaryType: String? = null): String =
     determineBuildingTypeWithRule(totalFloors, locatedFloor, blockText, primaryType).first
@@ -2337,7 +2340,7 @@ fun determineBuildingTypeWithRule(totalFloors: Int?, locatedFloor: String, block
         if (distinctAreaFloors > 1 || locatedFloor.contains("~")) {
             return Pair("house", "floors<=5:multi-floor")
         }
-        // 若僅為單一樓層 (例如 5樓, 2樓, B1, 5樓頂未登記) -> 公寓 (walk-up)
+        // 若僅為單一樓層 (例如 5樓, 2樓, B1, 頂樓增建的 5) -> 公寓 (walk-up)
         return Pair("walk-up", "floors<=5:single-floor")
     }
 
@@ -2550,6 +2553,14 @@ fun extractFirstFloorArea(text: String, label: Regex = FIRST_FLOOR_LABEL): BigDe
         .map { it.groups["v"]!!.value.toBigDecimal() }
     return (labelled + neighbor).toList().takeIf { it.isNotEmpty() }?.fold(BigDecimal.ZERO, BigDecimal::add)
 }
+
+/**
+ * 頂樓增建 (頂樓加蓋)：建物列 (建築式樣、樓層面積、門牌) 寫「第五層頂未登記」「5層頂」「第二層頂一層」「頂層:」「五樓頂樓」「頂層增建」。
+ * 「屋頂突出物」不算。只看建物列，不看使用情形 (2026-12-23)。
+ */
+fun isRooftopAddition(rowText: String): Boolean = ROOFTOP_ADDITION.containsMatchIn(rowText.replace(Regex("""[\s　]+"""), ""))
+
+val ROOFTOP_ADDITION = Regex("""(?:\d+|[一二三四五六七八九十]+)[層樓]頂|頂層[:：增]|頂樓(?:加蓋|增建|未登記)""")
 
 /** 建築式樣沒填：「空白、1層」。 */
 val BLANK_STRUCTURE_FLOORS = Regex("""空白[\s　]*[、，,]?[\s　]*(?:\d+|[一二三四五六七八九十]+)[\s　]*層""")
@@ -2940,7 +2951,8 @@ fun parseBuildings(
             ownedAreaSqm = if (isCommonAreaRow) null else floorArea?.add(balcony)?.multiply(scopeRatio(scope) ?: BigDecimal.ONE),
             firstFloorSqm = extractFirstFloorArea(cells?.floorArea ?: rowText),
             unregisteredFirstFloorSqm = extractFirstFloorArea(cells?.floorArea ?: rowText, FIRST_FLOOR_UNREGISTERED_LABEL),
-            unregistered = isUnregistered
+            unregistered = isUnregistered,
+            rooftopAddition = isRooftopAddition(cells?.let { listOf(it.structure, it.floorArea, it.location).joinToString("\n") } ?: rowText)
         )
         if (results.none { it.buildingNumber == item.buildingNumber }) {
             results.add(item)

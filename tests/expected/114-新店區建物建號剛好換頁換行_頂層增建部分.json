@@ -58,7 +58,8 @@
           "commonArea": false,
           "areaSqm": null,
           "unregisteredAreaSqm": 92.82,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": true
         }
       ]
     }

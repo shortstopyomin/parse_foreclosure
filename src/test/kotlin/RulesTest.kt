@@ -1,5 +1,6 @@
 import java.math.BigDecimal
 import org.junit.jupiter.api.Assertions.assertTrue
+import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertNotEquals
 import org.junit.jupiter.api.Test
@@ -342,6 +343,21 @@ class RulesTest {
             "一層： 13.42 三層： 38.27 第一層使用鄰地31-6地號 土地部分 　　　  5.73 第四層使用鄰地86地號土 地部分 　　　 66.53 合計：537.9"
         assertEquals(0, BigDecimal("190.48").compareTo(extractFirstFloorArea(cell, FIRST_FLOOR_UNREGISTERED_LABEL)))
         assertEquals("1~4", extractFloorInfo("第一層使用鄰地86地號土地部分 171.33 第四層使用鄰地86地號土地部分 66.53").second)
+    }
+
+    @Test
+    fun `頂樓增建 - floor is the number below, rooftopAddition marks it`() {
+        // special_case 4598「第五層頂未登記: 81.55」→ 5 (舊版「5樓頂未登記」)；新店 4126「頂層: 74.77」、門牌「5樓暨頂層增建部分」
+        assertEquals("5", extractFloorInfo("第五層頂未登記: 81.55\n合計: 81.55\n新北市永和區雙和街10弄2號五樓頂未登記").second)
+        assertTrue(isRooftopAddition("第五層頂未登記: 81.55 合計: 81.55"))
+        assertTrue(isRooftopAddition("頂層: 74.77\n新北市新店區○○路18號5樓暨頂層增建部分"))
+        assertTrue(isRooftopAddition("第五層頂樓未登記部分：275.10\n政大三街117號五樓頂樓未登記部分"))
+        assertTrue(isRooftopAddition("5層頂: 92.82"))
+        // 114 新莊 1049：一樓增建加上二樓頂上加蓋兩層 (「第二層頂一層未登記部分: 123.33」)，也算頂樓增建
+        assertTrue(isRooftopAddition("第一層未登記部分: 28.4 第二層頂一層未登記部 分: 123.33 第二層頂二層未登記部 分: 63.75"))
+        // 不是頂樓增建：屋頂突出物、一般樓層
+        assertFalse(isRooftopAddition("一層: 50.00 屋頂突出物: 5.61"))
+        assertFalse(isRooftopAddition("五層: 80.00 合計: 80.00\n○○路3號5樓"))
     }
 
     @Test

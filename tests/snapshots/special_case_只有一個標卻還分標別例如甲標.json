@@ -74,7 +74,8 @@
           "areaPing": 38.61,
           "unregisteredAreaSqm": null,
           "unregisteredAreaPing": null,
-          "unregistered": false
+          "unregistered": false,
+          "rooftopAddition": false
         },
         {
           "buNumber": "4598",
@@ -84,7 +85,7 @@
           "shareSale": false,
           "role": "unregistered",
           "totalFloors": 5,
-          "locatedFloor": "5樓頂未登記",
+          "locatedFloor": "5",
           "buildingType": "walk-up",
           "buildingTypeRule": "floors<=5:single-floor",
           "commonArea": false,
@@ -98,7 +99,8 @@
           "areaPing": null,
           "unregisteredAreaSqm": 81.55,
           "unregisteredAreaPing": 24.67,
-          "unregistered": true
+          "unregistered": true,
+          "rooftopAddition": true
         }
       ],
       "property": {

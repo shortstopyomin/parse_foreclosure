@@ -50,11 +50,12 @@
   │   🏠 建物型態 Building Type:     公寓 (Walk-up Apartment / walk-up)
   │   📍 基地坐落 Base Location:     新北市永和區雙和段846地號
   │   🏢 房屋層數 Total Floors:      5 層 (5 Stories)
-  │   🚪 所在樓層 Located Floor:     5樓頂未登記 (Rooftop)
+  │   🚪 所在樓層 Located Floor:     5 樓 (5th Floor)
   │   📐 建物面積 Building Area:     24.67 坪 (81.55 平方公尺)
   │      樓層面積合計 (整筆) Floor Area:    24.67 坪 (81.55 平方公尺)
   │      陽台/平台 (整筆) Balcony/Platform: 0.00 坪 (0.00 平方公尺)
   │      ⚠️ 未登記建物，不算進標別建物面積 Unregistered; not in the batch area
+  │      🏗️ 頂樓增建 Rooftop addition
   │   ⚖️ 權利範圍 Ownership Scope:    全部
   │   💰 最低拍賣價格 Building Minimal Price: 2,467,000元
   │
