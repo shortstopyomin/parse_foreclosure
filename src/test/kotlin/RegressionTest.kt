@@ -131,6 +131,8 @@ class RegressionTest {
         )
         /** 標別的主要建物 (第一筆有登記的建物)。 */
         val PROPERTY_KEYS = setOf("buNumber", "scope", "areaSqm", "areaPing", "totalFloors", "locatedFloor", "buildingType", "buildingTypeRule")
+        /** 點交判定只有這三種；原文整句只能出現在 handoverField。 */
+        val HANDOVERS = setOf("點交", "不點交", "部分點交")
         val ROLES = setOf("main", "registered", "unregistered", "common-area")
         val LAND_KEYS = setOf("diNumber", "scope", "minimalPrice", "sortOrder", "shareSale")
         val BUILDING_KEYS = setOf(
@@ -191,6 +193,11 @@ class RegressionTest {
                 val roles = (batch["buildingUnits"] as? JsonArray)?.map { str(it.jsonObject, "role") }.orEmpty()
                 if (roles.count { it == "main" } > 1) out += "$p: more than one main building"
                 if ("registered" in roles && "main" !in roles) out += "$p: registered buildings but no main building"
+                val handover = str(batch, "handover")
+                if (handover !in HANDOVERS) out += "$p.handover: $handover (want one of $HANDOVERS)"
+                if (str(batch, "handoverField").isNullOrBlank()) out += "$p.handoverField is missing"
+                (batch["warnings"] as? JsonArray)?.mapNotNull { (it as? JsonPrimitive)?.content }
+                    ?.filter { "不認得的點交說法" in it }?.forEach { out += "$p: $it" }
                 val total = (batch["minimalPriceTotal"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
                 val sum = (batch["landBuildingPriceSum"] as? JsonPrimitive)?.content?.toBigDecimalOrNull()
                 if (total != null && (sum == null || total.compareTo(sum) != 0)) out += "$p: land + building prices $sum != minimalPriceTotal $total"

@@ -263,6 +263,68 @@ class RulesTest {
         assertEquals("不點交", r.parking)
     }
 
+    @Test
+    fun `點交 - 不涉及點交 is 不點交, also when the field itself is a wrapped sentence`() {
+        val sentence = "又本件係拍賣系爭土地之應有部分，況本件非屬於強制執行法之拍賣程序，拍定後不涉及點交。"
+        assertEquals("不點交", determineHandover("如備註或使用情形欄所示", sentence).handover)
+
+        // 點交情形欄直接寫整句，折行斷在「點」「交」之間
+        val field = extractHandover("點交情形 點交否: " + sentence.replace("點交。", "點\n交。") + "\n使用情形 一、空地。\n")
+        assertEquals(sentence, field)
+        assertEquals("不點交", determineHandover(field, "一、空地。").handover)
+    }
+
+    /** 欄位寫「如備註或使用情形欄所示」時，內文實際出現過的點交用語 (47 份 fixture 加其他公告，2026-12-29 統計)。 */
+    @Test
+    fun `點交 - every wording seen in real notices`() {
+        val wordings = mapOf(
+            "點交" to listOf(
+                "拍定後點交", "拍後點交", "本件拍定後點交之", "故拍定後點交", "建物於拍定後點交", "故建物部分拍定後點交", "㈠2505建號拍定後點交",
+                "拍定後依現況點交", "拍定後按現況點交", "是本件仍於拍定後依現況點交", "拍定後建物按債務人占有現況點交", "依法仍予點交", "方為點交"
+            ),
+            "不點交" to listOf(
+                "拍定後不點交", "本件於拍定後不點交", "拍定後均不點交", "拍定後仍不點交", "其餘部分不點交", "反之則不點交",
+                "土地：609-8地號土地為坐落基地不點交", "拍定後不涉及點交", "亦不在本公司及臺灣臺南地方法院點交範圍",
+                // 尚未在樣本中看到，但意思明確的否定
+                "拍定後不予點交", "拍定後無法點交", "拍定後無法依現況點交", "本院不負責點交", "拍定後毋庸點交", "拍定後不涉及點交問題"
+            ),
+            "部分點交" to listOf("拍定後僅建物點交", "拍定後部分點交")
+        )
+        for ((verdict, texts) in wordings) for (text in texts) {
+            val r = determineHandover("如備註或使用情形欄所示", "一、$text。")
+            assertEquals(verdict, r.handover, text)
+            assertEquals(emptyList<String>(), r.warnings, text)
+        }
+    }
+
+    @Test
+    fun `點交 - unknown wording is never guessed as 點交`() {
+        val r = determineHandover("如備註或使用情形欄所示", "一、本件拍定後另案處理點交。")
+        assertEquals("", r.handover)
+        assertTrue(r.warnings.any { "不認得的點交說法" in it })
+    }
+
+    @Test
+    fun `點交 - questions, conditions, discretion and nouns are not verdicts`() {
+        for (text in listOf("是否點交請自行查明", "但如有其他依法不能點交之情事", "本院得不點交", "點交與否請自行查明", "拍定後點交費用由拍定人負擔")) {
+            val r = determineHandover("點交", "一、$text。")
+            assertEquals(emptyList<String>(), r.evidence, text)
+            assertEquals(emptyList<String>(), r.warnings, text)
+        }
+    }
+
+    @Test
+    fun `點交 - field without 點交否 is read too`() {
+        // 115板金職324_新北市泰山區_金拍屋_有標別.pdf
+        assertEquals("如備註或使用情形欄所示", extractHandover("備考 含增建\n點交情形 如備註或使用情形欄所示\n使用情形 一、空屋。"))
+    }
+
+    @Test
+    fun `點交 - a plain field does not take in the following lines`() {
+        assertEquals("不點交", extractHandover("點交情形 點交否: 不點交\n第三頁\n(續上頁)\n使用情形 一、空地。"))
+        assertEquals("如備註或使用情形欄所示", extractHandover("點交情形 點交否: 如備註或使用情形欄所示\n第三頁\n使用情形 一、空地。"))
+    }
+
     // ---- 建物面積：透天取一層、未登記另記、主要建物 (2026-12-19) ----
 
     @Test
