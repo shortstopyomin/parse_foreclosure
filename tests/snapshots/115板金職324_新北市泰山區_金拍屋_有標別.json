@@ -26,7 +26,7 @@
       "balconyPing": 3.6,
       "pricePerPing": 917330.4,
       "handover": "點交",
-      "handoverField": "",
+      "handoverField": "如備註或使用情形欄所示",
       "parkingHandover": "不點交",
       "commonAreaHandover": "",
       "handoverEvidence": [
@@ -106,7 +106,7 @@
       "balconyPing": 1.94,
       "pricePerPing": 973668.1,
       "handover": "點交",
-      "handoverField": "",
+      "handoverField": "如備註或使用情形欄所示",
       "parkingHandover": "不點交",
       "commonAreaHandover": "",
       "handoverEvidence": [
@@ -186,7 +186,7 @@
       "balconyPing": 0.0,
       "pricePerPing": 982258.8,
       "handover": "點交",
-      "handoverField": "",
+      "handoverField": "如備註或使用情形欄所示",
       "parkingHandover": "不點交",
       "commonAreaHandover": "",
       "handoverEvidence": [
@@ -266,7 +266,7 @@
       "balconyPing": 3.27,
       "pricePerPing": 919075.1,
       "handover": "點交",
-      "handoverField": "",
+      "handoverField": "如備註或使用情形欄所示",
       "parkingHandover": "不點交",
       "commonAreaHandover": "",
       "handoverEvidence": [
@@ -346,7 +346,7 @@
       "balconyPing": 1.84,
       "pricePerPing": 957813.7,
       "handover": "點交",
-      "handoverField": "",
+      "handoverField": "如備註或使用情形欄所示",
       "parkingHandover": "不點交",
       "commonAreaHandover": "",
       "handoverEvidence": [

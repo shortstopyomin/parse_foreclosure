@@ -1629,9 +1629,25 @@ fun isOwnerContinuation(line: String): Boolean {
     return t.isNotEmpty() && !t.startsWith("編") && t.matches(Regex("""[一-龥A-Za-z、，()（）]+"""))
 }
 
-/** 點交情形欄的原文 (如：「點交情形 點交否: 不點交」→ "不點交")；找不到為 ""。 */
-fun extractHandover(text: String): String =
-    Regex("""點\s*交\s*否\s*[:：]?\s*(?<value>[^\n]+)""").find(text)?.groups?.get("value")?.value?.trim() ?: ""
+/**
+ * 點交情形欄的原文 (如：「點交情形 點交否: 不點交」→ "不點交")；找不到為 ""。
+ * 欄位寫成整句說明 (「…拍定後不涉及點」「交」) 時會折行，接到下一欄或頁尾為止。
+ */
+fun extractHandover(text: String): String {
+    // 金拍屋 PDF 可能沒有「點交否」：「點交情形 如備註或使用情形欄所示」
+    val m = Regex("""點\s*交\s*否\s*[:：]?\s*(?<value>[^\n]+)""").find(text)
+        ?: Regex("""(?m)^\s*點\s*交\s*情\s*形\s*[:：]?[ \t\u3000]*(?<value>[^\n]+)""").find(text)
+        ?: return ""
+    val first = m.groups["value"]!!.value.trim()
+    if (!first.contains(Regex("[，,。；;]")) || HANDOVER_DEFINITE.matches(first)) return first
+    val rest = text.substring(m.range.last + 1).lines().drop(1)
+        .takeWhile { it.isNotBlank() && !HANDOVER_FIELD_END.containsMatchIn(it.trim()) }
+    return first + rest.joinToString("") { it.trim() }
+}
+
+/** 點交情形欄之後的下一欄、下一標別或換頁。 */
+val HANDOVER_FIELD_END =
+    Regex("""^(?:\d{2}\s+)?(?:使\s*用\s*情\s*形|備\s*註|標\s*別|編\s*號|附\s*表|第\s*[一二三四五六七八九十]+\s*頁|[(（]續)""")
 
 /** 點交情形欄本身就有答案 (「點交」「不點交」「部分點交」「部分點交、部分不點交」)，不是「如備註或使用情形欄所示」之類的指引。 */
 val HANDOVER_DEFINITE = Regex("""^(?:不點交|點交|部分點交(?:、?部分不點交)?)$""")
@@ -1639,14 +1655,43 @@ val HANDOVER_DEFINITE = Regex("""^(?:不點交|點交|部分點交(?:、?部分�
 /** 欄位的答案統一成 "點交" / "不點交" / "部分點交"。 */
 fun normalizeHandover(field: String): String = if (field.startsWith("部分")) "部分點交" else field
 
-/**
- * 內文中的點交說法 (「拍定後點交」「依現況點交」「均不點交」「無法點交」「亦不在本公司及臺灣臺南地方法院點交範圍」)；
- * `neg` 有值即為不點交。
- */
-val HANDOVER_STATEMENT = Regex("""(?<neg>不予?|無法|不能|未能|不在[^，,。；;]{0,20}?)?點交""")
+/** 內文中的「點交」；是肯定、否定或都不是，由 [handoverVerdict] 看它前後的字決定。 */
+val HANDOVER_STATEMENT = Regex("""點交""")
+
+/** 「點交」之前緊接著的否定說法 (「不點交」「均不點交」「無法點交」「不涉及點交」「不在本公司及…法院點交範圍」)。 */
+val HANDOVER_NEGATIVE = Regex(
+    """(?:不予?|不再|不為|不得|不能|不負責?|不涉及?|不屬於?|不包[含括]|不在[^，,。；;]{0,20}?|無法|無從|無須|無需|無庸|無涉|毋庸|毋須|未能|未予?|未涉及?|難以|非屬?|免予?)""" +
+        """(?:辦理|進行|執行|負責|依法|[依按]現況)*$"""
+)
+
+/** 「點交」之前緊接著的肯定說法 (「拍定後點交」「依現況點交」「按債務人占有現況點交」「仍予點交」「方為點交」「僅建物點交」)。 */
+val HANDOVER_POSITIVE = Regex("""(?:拍定?後|現況|[仍應准]予?|予以?|方為|始為|均|皆|建物|房屋|土地|部分|標的|不動產|建號|地號)(?:依法)?$""")
+
+/** 「點交」只是名詞的一部分 (「點交與否」「點交後」「點交費用」)，不是判定。 */
+val HANDOVER_NOUN = Regex("""^(?:與否|否|情形|前|後|時|日|期|費|程序|手續|事宜|命令|筆錄|範圍|之[^，,。；;])""")
 
 /** 點交說法之前若有這些字，是詢問或條件而非判定 (「是否點交」「有無點交」)。 */
-val HANDOVER_QUESTION = Regex("""是否|有無|如有|若有""")
+val HANDOVER_QUESTION = Regex("""是否|能否|得否|可否|有無|如有|若有""")
+
+/** 不認得的點交說法；要加警示，不可以猜成點交 (2026-12-29：「不涉及點交」曾被猜成點交)。 */
+const val HANDOVER_UNRECOGNIZED = "?"
+
+/**
+ * 子句中一個「點交」的判定，`before` / `after` 是子句中它前後的字："點交" / "不點交" / "部分點交"；
+ * 詢問、假設、裁量 (「本院得不點交」) 或名詞為 null；不認得的說法為 [HANDOVER_UNRECOGNIZED]。
+ */
+fun handoverVerdict(before: String, after: String): String? {
+    if (HANDOVER_QUESTION.containsMatchIn(before)) return null
+    val negative = HANDOVER_NEGATIVE.find(before)
+    return when {
+        negative != null -> if (before.substring(0, negative.range.first).endsWith("得")) null else "不點交"
+        HANDOVER_NOUN.containsMatchIn(after) || before.endsWith("得") -> null
+        before.endsWith("部分") && Regex("""^(?:[、，,。；;]|$)""").containsMatchIn(after) && before.matches(Regex(""".*(?:拍定?後|^)部分""")) -> "部分點交"
+        before.isNotEmpty() && !HANDOVER_POSITIVE.containsMatchIn(before) -> HANDOVER_UNRECOGNIZED
+        HANDOVER_ONLY.containsMatchIn(before) -> "部分點交"
+        else -> "點交"
+    }
+}
 
 /** 「拍定後僅建物點交」：只有一部分點交。 */
 val HANDOVER_ONLY = Regex("""僅""")
@@ -1686,6 +1731,7 @@ fun combineHandover(verdicts: List<String>): String? = when {
  *
  * 點交情形欄本身有答案時以欄位為準 (內文的整體說法與它不同時加警示)；
  * 欄位只是「如備註或使用情形欄所示」之類時，以內文的整體說法為準。
+ * 欄位自己就寫成整句說明 (「…拍定後不涉及點交」) 時，先看欄位的說法，再看內文。
  * 詢問或假設 (「是否點交」「如有其他依法不能點交之情事」) 與裁量 (「本院得不點交」) 不算判定；
  * 「僅建物點交」或同一主題有點交也有不點交時為部分點交，例如
  * 「拍定後僅建物點交，但如有其他依法不能點交之情事，本院得不點交，其餘部分不點交」→ 部分點交。
@@ -1695,6 +1741,7 @@ fun determineHandover(field: String, bodyText: String): HandoverResult {
     val parking = mutableListOf<String>()
     val common = mutableListOf<String>()
     val evidence = mutableListOf<String>()
+    val unrecognized = mutableListOf<String>()
 
     val joined = bodyText.lines().joinToString("") { it.trim() }
     for (sentence in joined.split(Regex("""(?<=[。；;])"""))) {
@@ -1715,13 +1762,13 @@ fun determineHandover(field: String, bodyText: String): HandoverResult {
                 commonTopic = false
             }
             for (m in HANDOVER_STATEMENT.findAll(clause)) {
-                val before = clause.substring(0, m.range.first)
-                // 詢問、假設 (「如有其他依法不能點交之情事」) 或裁量 (「本院得不點交」) 都不是判定
-                if (HANDOVER_QUESTION.containsMatchIn(before) || before.endsWith("得")) continue
-                val handedOver = when {
-                    m.groups["neg"] != null -> "不點交"
-                    HANDOVER_ONLY.containsMatchIn(before) -> "部分點交"
-                    else -> "點交"
+                val handedOver = handoverVerdict(
+                    clause.substring(0, m.range.first).filterNot { it.isWhitespace() },
+                    clause.substring(m.range.last + 1).filterNot { it.isWhitespace() }
+                ) ?: continue
+                if (handedOver == HANDOVER_UNRECOGNIZED) {
+                    unrecognized.add(sentence.trim())
+                    continue
                 }
                 found = true
                 val isParking = parkingTopic
@@ -1745,7 +1792,9 @@ fun determineHandover(field: String, bodyText: String): HandoverResult {
     }
 
     val fromText = combineHandover(general)
-    val warnings = mutableListOf<String>()
+    // 欄位不是單純的答案，但本身寫了點交說法
+    val fromFieldText = if (!HANDOVER_DEFINITE.matches(field) && field.contains("點交")) determineHandover("", field) else null
+    val warnings = unrecognized.distinct().map { "不認得的點交說法，請人工確認 (Unrecognized handover wording): $it" }.toMutableList()
     val handover = when {
         HANDOVER_DEFINITE.matches(field) -> {
             val fromField = normalizeHandover(field)
@@ -1753,6 +1802,13 @@ fun determineHandover(field: String, bodyText: String): HandoverResult {
                 warnings.add("點交情形欄為「$field」，但內文為「$fromText」 (Handover field says $field, but the text says $fromText)")
             }
             fromField
+        }
+        fromFieldText?.handover?.isNotEmpty() == true -> {
+            evidence.addAll(0, fromFieldText.evidence)
+            if (fromText != null && fromText != fromFieldText.handover) {
+                warnings.add("點交情形欄為「$field」，但內文為「$fromText」 (Handover field says $field, but the text says $fromText)")
+            }
+            fromFieldText.handover
         }
         fromText != null -> fromText
         else -> {
